@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-11-28T13:52:32.315225+00:00",
+  "scraped_at": "2026-11-28T22:01:51.467965+00:00",
   "source": "https://icdb.tv/",
-  "total_matches": 180,
+  "total_matches": 210,
   "matches": [
     {
       "title": "Atlético Mineiro v Vasco da Gama",
@@ -182,9 +182,11 @@
       "tournament": "French Ligue 1",
       "channels": [
         "DAZN Deutsch ($/geo/R)",
-        "DAZN Schweiz [$] (geo/R)"
+        "DAZN Schweiz [$] (geo/R)",
+        "Ligue 1+ ($/geo/R)"
       ],
       "commentators": [
+        "SYLVESTRE",
         "kurtogen"
       ],
       "match_url": "https://icdb.tv/match/337091-Lyon-v-Monaco"
@@ -199,6 +201,7 @@
       "time": "19:00",
       "tournament": "Brazilian Série A",
       "channels": [
+        "105 FM",
         "GE TV",
         "Premiere (Brazil)",
         "TV Globo",
@@ -251,6 +254,7 @@
       ],
       "commentators": [
         "HWP",
+        "Karl98",
         "Mikhail17",
         "kurtogen"
       ],
@@ -341,9 +345,11 @@
       "channels": [
         "DAZN 2 Bar Deutsch HD",
         "DAZN Deutsch ($/geo/R)",
-        "DAZN Schweiz [$] (geo/R)"
+        "DAZN Schweiz [$] (geo/R)",
+        "World Feed"
       ],
       "commentators": [
+        "Karl98",
         "kurtogen"
       ],
       "match_url": "https://icdb.tv/match/337071-Hoffenheim-v-Augsburg"
@@ -358,24 +364,26 @@
       "time": "16:30",
       "tournament": "English Premier League",
       "channels": [
-        "BBC RADIO 5 LIVE",
-        "BBC Sounds APP",
-        "BBC Sport Online (Audio)",
-        "BBC World Service",
+        "USA Network HD",
+        "talkSPORT International",
         "Canal+ France HD",
-        "City+",
-        "Recast: Manchester City [$]",
+        "Canal+ Live 1 France HD",
+        "BBC World Service",
+        "BBC Sport Online (Audio)",
+        "Canal+ Foot HD",
         "SiriusXM FC",
-        "Sky Sport Premier League DE HD",
+        "Recast: Manchester City [$]",
+        "City+",
         "Sky Sports (highlights)",
         "Sky Sports Main Event HD",
-        "Sky Sports Main Event UHD",
-        "Sky Sports News / HD",
-        "Sky Sports Premier League HD",
+        "BBC RADIO 5 LIVE",
         "USA Network App (USA)",
-        "USA Network HD",
+        "Sky Sports Premier League HD",
         "talkSPORT",
-        "talkSPORT International"
+        "BBC Sounds APP",
+        "Sky Sports News / HD",
+        "Sky Sport Premier League DE HD",
+        "Sky Sports Main Event UHD and0more channels"
       ],
       "commentators": [
         "AnthonyB94",
@@ -464,9 +472,11 @@
       "channels": [
         "DAZN 1 Bar Deutsch HD",
         "DAZN Deutsch ($/geo/R)",
-        "DAZN Schweiz [$] (geo/R)"
+        "DAZN Schweiz [$] (geo/R)",
+        "World Feed"
       ],
       "commentators": [
+        "Karl98",
         "kurtogen"
       ],
       "match_url": "https://icdb.tv/match/337053-Freiburg-v-RB-Leipzig"
@@ -757,6 +767,7 @@
         "talkSPORT International"
       ],
       "commentators": [
+        "Cr17",
         "Crowe24",
         "SYLVESTRE",
         "SonnyCorry",
@@ -824,6 +835,42 @@
       "match_url": "https://icdb.tv/match/338582-Japan-v-Brazil"
     },
     {
+      "title": "Instituto Córdoba v River Plate",
+      "teams": [
+        "Instituto Córdoba",
+        "River Plate"
+      ],
+      "date": "29/11/2026",
+      "time": "01:00",
+      "tournament": "Argentinean Primera División",
+      "channels": [
+        "ESPN (South America)",
+        "ESPN 5 (CentroAmérica)",
+        "ESPN Premium (Argentina)"
+      ],
+      "commentators": [
+        "luca80sp"
+      ],
+      "match_url": "https://icdb.tv/match/338941-Instituto-Crdoba-v-River-Plate"
+    },
+    {
+      "title": "Independiente Santa Fé v Atlético Nacional",
+      "teams": [
+        "Independiente Santa Fé",
+        "Atlético Nacional"
+      ],
+      "date": "29/11/2026",
+      "time": "00:30",
+      "tournament": "Colombian Primera A",
+      "channels": [
+        "Win+ Fútbol (Colombia)"
+      ],
+      "commentators": [
+        "luca80sp"
+      ],
+      "match_url": "https://icdb.tv/match/338943-Independiente-Santa-F-v-Atltico-Nacional"
+    },
+    {
       "title": "Botafogo v Bahia",
       "teams": [
         "Botafogo",
@@ -834,6 +881,8 @@
       "tournament": "Brazilian Série A",
       "channels": [
         "Premiere (Brazil)",
+        "Rádio CBN",
+        "Rádio Sociedade da Bahia",
         "Rádio Tupi",
         "SporTV Brazil HD"
       ],
@@ -841,6 +890,61 @@
         "luca80sp"
       ],
       "match_url": "https://icdb.tv/match/338583-Botafogo-v-Bahia"
+    },
+    {
+      "title": "Colo Colo v La Serena",
+      "teams": [
+        "Colo Colo",
+        "La Serena"
+      ],
+      "date": "28/11/2026",
+      "time": "23:30",
+      "tournament": "Chilean Primera División",
+      "channels": [
+        "HBO Max Chile [$/geo/R]",
+        "TNT Sports Premium (Chile)"
+      ],
+      "commentators": [
+        "luca80sp"
+      ],
+      "match_url": "https://icdb.tv/match/338939-Colo-Colo-v-La-Serena"
+    },
+    {
+      "title": "ITV English Football League Highlights",
+      "date": "28/11/2026",
+      "time": "23:10",
+      "tournament": "English Football League",
+      "channels": [
+        "ITV 4 HD",
+        "ITV English Football League Highlights",
+        "ITV X (geo/R)",
+        "ITV1 / HD",
+        "STV (Scotland) / HD",
+        "STV Player (geo/R)"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/338888-ITV-English-Football-League-Highlights"
+    },
+    {
+      "title": "Vélez Sarsfield v Independiente",
+      "teams": [
+        "Vélez Sarsfield",
+        "Independiente"
+      ],
+      "date": "28/11/2026",
+      "time": "23:00",
+      "tournament": "Argentinean Primera División",
+      "channels": [
+        "Disney+ Central America [$]",
+        "ESPN 2 (South America)",
+        "TNT Sports Premium (Argentina)"
+      ],
+      "commentators": [
+        "luca80sp"
+      ],
+      "match_url": "https://icdb.tv/match/338942-Vlez-Sarsfield-v-Independiente"
     },
     {
       "title": "Fortaleza v Criciúma",
@@ -853,7 +957,8 @@
       "tournament": "Brazilian Série B",
       "channels": [
         "Disney+ Brazil [$]",
-        "ESPN (Brazil)"
+        "ESPN (Brazil)",
+        "RedeTV!"
       ],
       "commentators": [
         "luca80sp"
@@ -876,6 +981,60 @@
       "match_url": "https://icdb.tv/match/337497-BBC-Match-of-the-Day"
     },
     {
+      "title": "Quindío v Boca Juniors de Cali",
+      "teams": [
+        "Quindío",
+        "Boca Juniors de Cali"
+      ],
+      "date": "28/11/2026",
+      "time": "21:30",
+      "tournament": "Colombian Categoría Primera B",
+      "channels": [
+        "Win Sports",
+        "Win+ Fútbol (Colombia)"
+      ],
+      "commentators": [
+        "luca80sp"
+      ],
+      "match_url": "https://icdb.tv/match/338944-Quindo-v-Boca-Juniors-de-Cali"
+    },
+    {
+      "title": "Magallanes v San Marcos",
+      "teams": [
+        "Magallanes",
+        "San Marcos"
+      ],
+      "date": "28/11/2026",
+      "time": "21:00",
+      "tournament": "Chilean Primera B",
+      "channels": [
+        "HBO Max Chile [$/geo/R]",
+        "TNT Sports (Chile)"
+      ],
+      "commentators": [
+        "luca80sp"
+      ],
+      "match_url": "https://icdb.tv/match/338938-Magallanes-v-San-Marcos"
+    },
+    {
+      "title": "Coquimbo Unido v Deportes Limache",
+      "teams": [
+        "Coquimbo Unido",
+        "Deportes Limache"
+      ],
+      "date": "28/11/2026",
+      "time": "21:00",
+      "tournament": "Chilean Primera División",
+      "channels": [
+        "HBO Max Chile [$/geo/R]",
+        "TNT Sports Premium (Chile)"
+      ],
+      "commentators": [
+        "luca80sp"
+      ],
+      "match_url": "https://icdb.tv/match/338937-Coquimbo-Unido-v-Deportes-Limache"
+    },
+    {
       "title": "Palmeiras v Estudiantes LP",
       "teams": [
         "Palmeiras",
@@ -885,16 +1044,26 @@
       "time": "20:00",
       "tournament": "CONMEBOL Copa Libertadores",
       "channels": [
-        "Disney+ Brazil [$]",
-        "ESPN (Brazil)",
-        "Energia 97",
-        "GE TV",
         "Rádio Bandeirantes",
+        "Telefe (argentina) / HD",
+        "105 FM",
+        "YouTube: Telefe",
+        "ESPN (Brazil)",
+        "Disney+ Argentina ($/geo/R)",
         "Rádio Gaúcha",
-        "Rádio TMC",
+        "ESPN (South America)",
+        "ESPN 5 (Chile)",
+        "Chilevisión",
+        "Disney+ Brazil [$]",
+        "Rádio BandNews FM",
+        "beIN Sports Español",
+        "ESPN Premium (Chile)",
+        "Energia 97",
         "Sportdigital FUSSBALL HD",
-        "TV Globo",
-        "globoplay"
+        "Rádio CBN SP",
+        "Rádio TMC",
+        "globoplay",
+        "Pluto TV Latin America (geo/R) and4more channels"
       ],
       "commentators": [
         "kurtogen",
@@ -931,12 +1100,14 @@
       "channels": [
         "DAZN 2 Bar Deutsch HD",
         "DAZN Deutsch ($/geo/R)",
+        "DAZN France ($/geo/R)",
         "DAZN Schweiz [$] (geo/R)",
         "Disney+ UK & Ireland (£/€/geo/R)",
         "LaLiga TV International HD",
         "World Feed"
       ],
       "commentators": [
+        "Cr17",
         "ImpactPlayaz",
         "kurtogen"
       ],
@@ -952,8 +1123,8 @@
       "time": "19:45",
       "tournament": "French Ligue 1",
       "channels": [
-        "DAZN Deutsch ($/geo/R)",
-        "DAZN Schweiz [$] (geo/R)"
+        "DAZN Schweiz [$] (geo/R)",
+        "DAZN Deutsch ($/geo/R)"
       ],
       "commentators": [
         "kurtogen"
@@ -971,9 +1142,13 @@
       "tournament": "Italian Serie A",
       "channels": [
         "DAZN Deutsch ($/geo/R)",
+        "DAZN France ($/geo/R)",
+        "DAZN Italia ($/geo/R)",
         "DAZN Schweiz [$] (geo/R)"
       ],
       "commentators": [
+        "Cr17",
+        "Guest-SC",
         "kurtogen"
       ],
       "match_url": "https://icdb.tv/match/336880-Inter-Milan-v-Genoa"
@@ -988,8 +1163,8 @@
       "time": "19:30",
       "tournament": "Swiss Super League",
       "channels": [
-        "RTS 2 Suisse HD",
-        "SRF Info Schweiz HD"
+        "SRF Info Schweiz HD",
+        "RTS 2 Suisse HD"
       ],
       "commentators": [
         "kurtogen"
@@ -1006,10 +1181,10 @@
       "time": "19:30",
       "tournament": "German 2. Bundesliga",
       "channels": [
-        "Nitro (Schweiz)",
         "Nitro Deutschland HD",
         "Nitro Österreich",
-        "Sky Sport Top Event HD"
+        "Sky Sport Top Event HD",
+        "Nitro (Schweiz)"
       ],
       "commentators": [
         "kurtogen"
@@ -1028,9 +1203,44 @@
         "BBC iPlayer (geo/R)"
       ],
       "commentators": [
+        "HWP",
         "SonnyCorry"
       ],
       "match_url": "https://icdb.tv/match/337206-BBC-Sportscene"
+    },
+    {
+      "title": "Nahdat Berkane v Colombe Sportive",
+      "teams": [
+        "Nahdat Berkane",
+        "Colombe Sportive"
+      ],
+      "date": "28/11/2026",
+      "time": "19:00",
+      "tournament": "CAF African Champions League",
+      "channels": [
+        "World Feed"
+      ],
+      "commentators": [
+        "HWP"
+      ],
+      "match_url": "https://icdb.tv/match/338924-Nahdat-Berkane-v-Colombe-Sportive"
+    },
+    {
+      "title": "FAR Rabat v Durban City",
+      "teams": [
+        "FAR Rabat",
+        "Durban City"
+      ],
+      "date": "28/11/2026",
+      "time": "19:00",
+      "tournament": "CAF African Confederation Cup",
+      "channels": [
+        "World Feed"
+      ],
+      "commentators": [
+        "HWP"
+      ],
+      "match_url": "https://icdb.tv/match/338923-FAR-Rabat-v-Durban-City"
     },
     {
       "title": "Austria Lustenau v Rapid Vienna",
@@ -1042,12 +1252,50 @@
       "time": "18:30",
       "tournament": "Austrian Bundesliga",
       "channels": [
-        "Sky Sport 1 Austria HD"
+        "Sky Sport 1 Austria HD",
+        "OneFootball [app] ($/geo/R)"
       ],
       "commentators": [
+        "Mikhail17",
         "kurtogen"
       ],
       "match_url": "https://icdb.tv/match/336875-Austria-Lustenau-v-Rapid-Vienna"
+    },
+    {
+      "title": "Canada v Panama",
+      "teams": [
+        "Canada",
+        "Panama"
+      ],
+      "date": "28/11/2026",
+      "time": "18:00",
+      "tournament": "CONCACAF Women's Championship",
+      "channels": [
+        "Paramount+ USA ($/geo/R)",
+        "World Feed",
+        "YouTube: CONCACAF (geo/R)"
+      ],
+      "commentators": [
+        "AndyRoo_0860"
+      ],
+      "match_url": "https://icdb.tv/match/338945-Canada-v-Panama"
+    },
+    {
+      "title": "Ballymena United v Cliftonville",
+      "teams": [
+        "Ballymena United",
+        "Cliftonville"
+      ],
+      "date": "28/11/2026",
+      "time": "18:00",
+      "tournament": "Northern Ireland Premiership",
+      "channels": [
+        "NIFL TV ($/geo/R)"
+      ],
+      "commentators": [
+        "HWP"
+      ],
+      "match_url": "https://icdb.tv/match/336871-Ballymena-United-v-Cliftonville"
     },
     {
       "title": "PSV Eindhoven v Go Ahead Eagles",
@@ -1059,9 +1307,12 @@
       "time": "17:45",
       "tournament": "Dutch Eredivisie",
       "channels": [
-        "Sportdigital FUSSBALL HD"
+        "Sportdigital FUSSBALL HD",
+        "World Feed",
+        "ESPN+ USA ($/geo/R)"
       ],
       "commentators": [
+        "HWP",
         "kurtogen"
       ],
       "match_url": "https://icdb.tv/match/336870-PSV-Eindhoven-v-Go-Ahead-Eagles"
@@ -1076,10 +1327,12 @@
       "time": "17:45",
       "tournament": "Scottish Premiership",
       "channels": [
+        "BBC (highlights)",
         "BBC Radio Scotland",
         "BBC Radio Scotland Extra",
         "BBC Sounds APP",
         "BBC Sport Online (Audio)",
+        "BBC Sportscene",
         "Hibs TV",
         "Premier Sports 1 HD",
         "Premier Sports Player UK (£/geo/R)",
@@ -1119,13 +1372,13 @@
       "tournament": "Spanish La Liga (Primera)",
       "channels": [
         "DAZN 2 Bar Deutsch HD",
-        "DAZN Deutsch ($/geo/R)",
-        "DAZN Schweiz [$] (geo/R)",
-        "LaLiga TV International HD",
         "Premier Sports 2 HD",
+        "World Feed",
+        "DAZN Schweiz [$] (geo/R)",
         "Premier Sports 2 HD (ROI only)",
+        "LaLiga TV International HD",
         "Premier Sports Player UK (£/geo/R)",
-        "World Feed"
+        "DAZN Deutsch ($/geo/R)"
       ],
       "commentators": [
         "ImpactPlayaz",
@@ -1143,8 +1396,8 @@
       "time": "17:30",
       "tournament": "English National League 1",
       "channels": [
-        "BBC Radio Tees",
         "BBC Sounds APP",
+        "BBC Radio Tees",
         "BBC Sport Online (Audio)"
       ],
       "commentators": [
@@ -1168,11 +1421,15 @@
         "Sky Sport Top Event HD",
         "Sky Sports (highlights)",
         "Sky Sports Football HD",
-        "World Feed"
+        "World Feed",
+        "beIN Sports France 1 HD"
       ],
       "commentators": [
         "Crowe24",
+        "HWP",
+        "Karl98",
         "Mikhail17",
+        "SYLVESTRE",
         "kurtogen"
       ],
       "match_url": "https://icdb.tv/match/336866-Stuttgart-v-Eintracht-Frankfurt"
@@ -1187,28 +1444,130 @@
       "time": "17:30",
       "tournament": "English Premier League",
       "channels": [
-        "BBC RADIO 5 LIVE",
-        "BBC Radio 5 Sports Extra",
-        "BBC Sounds APP",
-        "BBC Sport Online (Audio)",
         "SiriusXM FC",
-        "Sky Sport Premier League DE HD",
-        "Sky Sports Main Event HD",
-        "Sky Sports Main Event UHD",
-        "Sky Sports News / HD",
-        "Sky Sports Premier League HD",
+        "BBC (highlights)",
         "USA Network App (USA)",
-        "USA Network HD",
+        "Sky Sports (highlights)",
+        "Cambodia",
+        "talkSPORT International",
+        "Sky Sports Main Event HD",
+        "BBC Sport Online (Audio)",
+        "SuperSport MáXimo 2A HD",
+        "BBC Radio 5 Sports Extra",
+        "Sky Sport 8 NZ HD",
+        "Premier League+ (Singapore)",
+        "MONOMAX (Thailand",
+        "FlashScore (audio)",
+        "talkSPORT",
         "talkSPORT (Ireland)‎",
-        "talkSPORT International"
+        "Sky Sports News / HD",
+        "Sky Sports Main Event UHD",
+        "USA Network HD",
+        "BBC Final Score and16more channels"
       ],
       "commentators": [
+        "AndyRoo_0860",
         "Crowe24",
+        "HWP",
+        "SYLVESTRE",
         "SonnyCorry",
+        "Xav",
+        "apltle12",
         "bigddan11",
-        "kurtogen"
+        "kurtogen",
+        "mvjr4"
       ],
       "match_url": "https://icdb.tv/match/336865-Ipswich-Town-v-Aston-Villa"
+    },
+    {
+      "title": "Al Ahli v Al Taawoun",
+      "teams": [
+        "Al Ahli",
+        "Al Taawoun"
+      ],
+      "date": "28/11/2026",
+      "time": "17:30",
+      "tournament": "Saudi Pro League",
+      "channels": [
+        "World Feed"
+      ],
+      "commentators": [
+        "HWP"
+      ],
+      "match_url": "https://icdb.tv/match/333193-Al-Ahli-v-Al-Taawoun"
+    },
+    {
+      "title": "Spain v Chile",
+      "teams": [
+        "Spain",
+        "Chile"
+      ],
+      "date": "28/11/2026",
+      "time": "17:00",
+      "tournament": "Friendly International (W)",
+      "channels": [
+        "RTVE La 2Cat",
+        "RTVE Play ($/geo/R)",
+        "TVE La 2"
+      ],
+      "commentators": [
+        "ImpactPlayaz"
+      ],
+      "match_url": "https://icdb.tv/match/338909-Spain-v-Chile"
+    },
+    {
+      "title": "Vaduz v Zürich",
+      "teams": [
+        "Vaduz",
+        "Zürich"
+      ],
+      "date": "28/11/2026",
+      "time": "17:00",
+      "tournament": "Swiss Super League",
+      "channels": [
+        "Blue Sport 2 Live HD",
+        "Blue Sport 2 Live HDR"
+      ],
+      "commentators": [
+        "kurtogen"
+      ],
+      "match_url": "https://icdb.tv/match/338907-Vaduz-v-Zrich"
+    },
+    {
+      "title": "Grasshoppers v Basel",
+      "teams": [
+        "Grasshoppers",
+        "Basel"
+      ],
+      "date": "28/11/2026",
+      "time": "17:00",
+      "tournament": "Swiss Super League",
+      "channels": [
+        "Blue Sport 1 Live UHD",
+        "Blue Sport D 1 HD"
+      ],
+      "commentators": [
+        "kurtogen"
+      ],
+      "match_url": "https://icdb.tv/match/338906-Grasshoppers-v-Basel"
+    },
+    {
+      "title": "Rosenborg v Molde",
+      "teams": [
+        "Rosenborg",
+        "Molde"
+      ],
+      "date": "28/11/2026",
+      "time": "17:00",
+      "tournament": "Norwegian Eliteserien",
+      "channels": [
+        "NRK Sport",
+        "TV2 Play Norge ($/geo/R)"
+      ],
+      "commentators": [
+        "Bksm"
+      ],
+      "match_url": "https://icdb.tv/match/336862-Rosenborg-v-Molde"
     },
     {
       "title": "Torino v Lazio",
@@ -1220,12 +1579,68 @@
       "time": "17:00",
       "tournament": "Italian Serie A",
       "channels": [
+        "DAZN 1 Italia HD",
+        "DAZN France ($/geo/R)",
+        "DAZN Italia ($/geo/R)",
         "World Feed"
       ],
       "commentators": [
-        "Crowe24"
+        "Cr17",
+        "Crowe24",
+        "Guest-SC"
       ],
       "match_url": "https://icdb.tv/match/336861-Torino-v-Lazio"
+    },
+    {
+      "title": "Angers v Lens",
+      "teams": [
+        "Angers",
+        "Lens"
+      ],
+      "date": "28/11/2026",
+      "time": "16:15",
+      "tournament": "French Ligue 1",
+      "channels": [
+        "World Feed"
+      ],
+      "commentators": [
+        "apltle12"
+      ],
+      "match_url": "https://icdb.tv/match/337289-Angers-v-Lens"
+    },
+    {
+      "title": "Espérance ST v Wiliete",
+      "teams": [
+        "Espérance ST",
+        "Wiliete"
+      ],
+      "date": "28/11/2026",
+      "time": "16:00",
+      "tournament": "CAF African Champions League",
+      "channels": [
+        "World Feed"
+      ],
+      "commentators": [
+        "HWP"
+      ],
+      "match_url": "https://icdb.tv/match/338276-Esprance-ST-v-Wiliete"
+    },
+    {
+      "title": "Zamalek v Club Africain",
+      "teams": [
+        "Zamalek",
+        "Club Africain"
+      ],
+      "date": "28/11/2026",
+      "time": "16:00",
+      "tournament": "CAF African Champions League",
+      "channels": [
+        "World Feed"
+      ],
+      "commentators": [
+        "HWP"
+      ],
+      "match_url": "https://icdb.tv/match/337720-Zamalek-v-Club-Africain"
     },
     {
       "title": "Austria Vienna v Wolfsberger AC",
@@ -1305,13 +1720,68 @@
       "time": "15:15",
       "tournament": "Spanish La Liga (Primera)",
       "channels": [
-        "LaLiga TV International HD",
-        "World Feed"
+        "World Feed",
+        "LaLiga TV International HD"
       ],
       "commentators": [
         "ImpactPlayaz"
       ],
       "match_url": "https://icdb.tv/match/336985-Mlaga-v-Athletic-Bilbao"
+    },
+    {
+      "title": "Rochdale v Barnet",
+      "teams": [
+        "Rochdale",
+        "Barnet"
+      ],
+      "date": "28/11/2026",
+      "time": "15:00",
+      "tournament": "English League Two",
+      "channels": [
+        "BBC Radio London"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/338892-Rochdale-v-Barnet"
+    },
+    {
+      "title": "Salford City v Gillingham",
+      "teams": [
+        "Salford City",
+        "Gillingham"
+      ],
+      "date": "28/11/2026",
+      "time": "15:00",
+      "tournament": "English League Two",
+      "channels": [
+        "BBC Final Score",
+        "BBC RADIO 5 LIVE",
+        "Soccer Saturday"
+      ],
+      "commentators": [
+        "Crowe24",
+        "LukeA206",
+        "mvjr4"
+      ],
+      "match_url": "https://icdb.tv/match/338891-Salford-City-v-Gillingham"
+    },
+    {
+      "title": "Rotherham United v Oldham Athletic",
+      "teams": [
+        "Rotherham United",
+        "Oldham Athletic"
+      ],
+      "date": "28/11/2026",
+      "time": "15:00",
+      "tournament": "English League Two",
+      "channels": [
+        "BBC Radio Sheffield"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/338886-Rotherham-United-v-Oldham-Athletic"
     },
     {
       "title": "Wycombe Wanderers v Bradford City",
@@ -1327,7 +1797,8 @@
         "BBC Three Counties Radio (FM)"
       ],
       "commentators": [
-        "Crowe24"
+        "Crowe24",
+        "JACKLUFC"
       ],
       "match_url": "https://icdb.tv/match/338884-Wycombe-Wanderers-v-Bradford-City"
     },
@@ -1341,10 +1812,12 @@
       "time": "15:00",
       "tournament": "English League Two",
       "channels": [
+        "BBC Radio Sheffield",
         "BBC Radio Wiltshire"
       ],
       "commentators": [
-        "Crowe24"
+        "Crowe24",
+        "M7"
       ],
       "match_url": "https://icdb.tv/match/338881-Swindon-Town-v-Chesterfield"
     },
@@ -1358,10 +1831,12 @@
       "time": "15:00",
       "tournament": "English League One",
       "channels": [
+        "BBC Radio Derby (MW)",
         "BBC Radio London"
       ],
       "commentators": [
-        "Crowe24"
+        "Crowe24",
+        "M7"
       ],
       "match_url": "https://icdb.tv/match/338880-Bromley-v-Burton-Albion"
     },
@@ -1394,10 +1869,17 @@
       "time": "15:00",
       "tournament": "English League One",
       "channels": [
-        "BBC Three Counties Radio (DAB)"
+        "BBC Final Score",
+        "BBC RADIO 5 LIVE",
+        "BBC Three Counties Radio (DAB)",
+        "ITV English Football League Highlights",
+        "Soccer Saturday",
+        "talkSPORT"
       ],
       "commentators": [
-        "Crowe24"
+        "Crowe24",
+        "LukeA206",
+        "mvjr4"
       ],
       "match_url": "https://icdb.tv/match/338864-Luton-Town-v-Oxford-United"
     },
@@ -1445,6 +1927,7 @@
       "time": "15:00",
       "tournament": "English League One",
       "channels": [
+        "BBC Radio London",
         "BBC Radio Sheffield (FM)"
       ],
       "commentators": [
@@ -1499,10 +1982,15 @@
       "tournament": "English League One",
       "channels": [
         "BBC Final Score",
+        "BBC Radio Leicester",
+        "Foxes Hub",
+        "Soccer Saturday",
         "iFollow (Mansfield Town)"
       ],
       "commentators": [
-        "Crowe24"
+        "Crowe24",
+        "LukeA206",
+        "Penfold1982"
       ],
       "match_url": "https://icdb.tv/match/338570-Leicester-City-v-Mansfield-Town"
     },
@@ -1516,10 +2004,15 @@
       "time": "15:00",
       "tournament": "English League One",
       "channels": [
-        "Orient Live"
+        "BBC Final Score",
+        "BBC RADIO 5 LIVE",
+        "Orient Live",
+        "Soccer Saturday"
       ],
       "commentators": [
-        "Crowe24"
+        "Crowe24",
+        "LukeA206",
+        "mvjr4"
       ],
       "match_url": "https://icdb.tv/match/338569-Stockport-County-v-Leyton-Orient"
     },
@@ -1533,10 +2026,13 @@
       "time": "15:00",
       "tournament": "English League One",
       "channels": [
-        "Royals TV"
+        "BBC Radio Sheffield",
+        "Royals TV",
+        "Soccer Saturday"
       ],
       "commentators": [
-        "Crowe24"
+        "Crowe24",
+        "LukeA206"
       ],
       "match_url": "https://icdb.tv/match/338568-Sheffield-Wednesday-v-Reading"
     },
@@ -1551,12 +2047,32 @@
       "tournament": "English League One",
       "channels": [
         "Argyle TV ($/geo/R)",
-        "BBC Radio Devon"
+        "BBC Radio Devon",
+        "Latics TV"
       ],
       "commentators": [
         "Crowe24"
       ],
       "match_url": "https://icdb.tv/match/338567-Wigan-Athletic-v-Plymouth-Argyle"
+    },
+    {
+      "title": "Walsall v Northampton Town",
+      "teams": [
+        "Walsall",
+        "Northampton Town"
+      ],
+      "date": "28/11/2026",
+      "time": "15:00",
+      "tournament": "English League Two",
+      "channels": [
+        "World Feed",
+        "Paramount+ USA ($/geo/R)"
+      ],
+      "commentators": [
+        "Crowe24",
+        "HWP"
+      ],
+      "match_url": "https://icdb.tv/match/338521-Walsall-v-Northampton-Town"
     },
     {
       "title": "Crewe Alexandra v Grimsby Town",
@@ -1568,12 +2084,40 @@
       "time": "15:00",
       "tournament": "English League Two",
       "channels": [
-        "BBC Radio Humberside"
+        "BBC Final Score",
+        "BBC RADIO 5 LIVE",
+        "BBC Radio Humberside",
+        "Soccer Saturday"
       ],
       "commentators": [
-        "Crowe24"
+        "Crowe24",
+        "LukeA206",
+        "mvjr4"
       ],
       "match_url": "https://icdb.tv/match/338505-Crewe-Alexandra-v-Grimsby-Town"
+    },
+    {
+      "title": "Aberdeen v Dundee",
+      "teams": [
+        "Aberdeen",
+        "Dundee"
+      ],
+      "date": "28/11/2026",
+      "time": "15:00",
+      "tournament": "Scottish Premiership",
+      "channels": [
+        "BBC (highlights)",
+        "BBC Radio Scotland",
+        "BBC Sportscene",
+        "DeeTV (Dundee)",
+        "Radio Clyde 1",
+        "Red TV ($/geo/R)"
+      ],
+      "commentators": [
+        "HWP",
+        "SonnyCorry"
+      ],
+      "match_url": "https://icdb.tv/match/337619-Aberdeen-v-Dundee"
     },
     {
       "title": "Dundee United v St Johnstone",
@@ -1585,11 +2129,14 @@
       "time": "15:00",
       "tournament": "Scottish Premiership",
       "channels": [
+        "BBC (highlights)",
         "BBC Radio Scotland",
         "BBC Sportscene",
+        "Radio Clyde 1",
         "SaintsTV (St Johnstone)"
       ],
       "commentators": [
+        "HWP",
         "SonnyCorry"
       ],
       "match_url": "https://icdb.tv/match/337618-Dundee-United-v-St-Johnstone"
@@ -1604,13 +2151,18 @@
       "time": "15:00",
       "tournament": "Scottish Premiership",
       "channels": [
+        "BBC (highlights)",
         "BBC Radio Scotland",
         "BBC Sportscene",
         "KillieTV",
+        "Radio Clyde 1",
+        "Sky Sports News / HD",
+        "Soccer Saturday",
         "St Mirren TV ($/geo/R)"
       ],
       "commentators": [
         "HWP",
+        "LukeA206",
         "SonnyCorry"
       ],
       "match_url": "https://icdb.tv/match/337617-St-Mirren-v-Kilmarnock"
@@ -1625,25 +2177,38 @@
       "time": "15:00",
       "tournament": "English Premier League",
       "channels": [
-        "BBC RADIO 5 LIVE",
-        "BBC Radio 5 Sports Extra",
-        "BBC Radio Leeds",
-        "BBC Radio Leeds (FM)",
-        "BBC Sounds APP",
-        "BBC Sport Online (Audio)",
-        "LUTV ($/geo/R)",
-        "Sky Sport MIX Deutsch HD",
-        "Sky Sports News / HD",
-        "USA Network App (USA)",
         "USA Network HD",
+        "USA Network App (USA)",
+        "BBC Sounds APP",
+        "talkSPORT International",
+        "BBC Final Score",
         "talkSPORT",
-        "talkSPORT International"
+        "BBC Sport Online (Audio)",
+        "BBC Radio 5 Sports Extra",
+        "BBC Match of the Day",
+        "Sky Sports News / HD",
+        "LUTV ($/geo/R)",
+        "Sky Sports (highlights)",
+        "FlashScore App",
+        "BBC RADIO 5 LIVE",
+        "BBC CWR",
+        "Soccer Saturday",
+        "Sky Sport MIX Deutsch HD",
+        "BBC (highlights)",
+        "BBC Radio Leeds (FM)",
+        "Flashscore UK and2more channels"
       ],
       "commentators": [
+        "AndyRoo_0860",
         "Crowe24",
+        "HWP",
+        "LukeA206",
+        "Mikhail17",
         "SonnyCorry",
+        "apltle12",
         "bigddan11",
-        "kurtogen"
+        "kurtogen",
+        "mvjr4"
       ],
       "match_url": "https://icdb.tv/match/337460-Leeds-United-v-Coventry-City"
     },
@@ -1657,14 +2222,21 @@
       "time": "15:00",
       "tournament": "English Championship",
       "channels": [
-        "BBC RADIO 5 LIVE",
-        "BBC Radio London (DAB)",
+        "World Feed",
         "talkSPORT 2",
-        "talkSPORT App"
+        "talkSPORT",
+        "BBC RADIO 5 LIVE",
+        "BBC Final Score",
+        "Soccer Saturday",
+        "talkSPORT App",
+        "BBC Radio London (DAB)"
       ],
       "commentators": [
         "Crowe24",
-        "apltle12"
+        "HWP",
+        "LukeA206",
+        "apltle12",
+        "mvjr4"
       ],
       "match_url": "https://icdb.tv/match/337288-West-Ham-United-v-Stoke-City"
     },
@@ -1678,13 +2250,20 @@
       "time": "15:00",
       "tournament": "English Championship",
       "channels": [
+        "World Feed",
+        "talkSPORT",
         "BBC Radio Manchester",
+        "BBC RADIO 5 LIVE",
+        "BBC Final Score",
+        "Soccer Saturday",
         "Bolton FM",
-        "Wanderers TV (Bolton Wanderers)",
-        "talkSPORT"
+        "Wanderers TV (Bolton Wanderers)"
       ],
       "commentators": [
-        "Crowe24"
+        "Crowe24",
+        "HWP",
+        "LukeA206",
+        "mvjr4"
       ],
       "match_url": "https://icdb.tv/match/337287-Birmingham-City-v-Bolton-Wanderers"
     },
@@ -1698,12 +2277,18 @@
       "time": "15:00",
       "tournament": "English Championship",
       "channels": [
-        "BBC Radio Lancashire (FM)",
+        "World Feed",
+        "talkSPORT",
+        "BBC Final Score",
+        "Soccer Saturday",
         "BBC Radio London",
-        "talkSPORT"
+        "BBC Radio Lancashire (FM)"
       ],
       "commentators": [
-        "Crowe24"
+        "Crowe24",
+        "HWP",
+        "LukeA206",
+        "mvjr4"
       ],
       "match_url": "https://icdb.tv/match/337286-Millwall-v-Burnley"
     },
@@ -1717,14 +2302,24 @@
       "time": "15:00",
       "tournament": "English Championship",
       "channels": [
+        "World Feed",
+        "talkSPORT",
+        "BBC RADIO 5 LIVE",
+        "BBC Final Score",
+        "Soccer Saturday",
         "BBC Radio Bristol",
+        "WBA Radio",
+        "beIN Sports Australia 2 HD",
+        "WBA TV ($/geo/R)",
         "BBC Radio Somerset (DAB)",
         "BBC Radio WM (FM)",
-        "WBA Radio",
-        "WBA TV ($/geo/R)"
+        "Paramount+ USA ($/geo/R)"
       ],
       "commentators": [
-        "Crowe24"
+        "Crowe24",
+        "HWP",
+        "LukeA206",
+        "Mikhail17"
       ],
       "match_url": "https://icdb.tv/match/337285-West-Bromwich-Albion-v-Bristol-City"
     },
@@ -1738,10 +2333,17 @@
       "time": "15:00",
       "tournament": "English Championship",
       "channels": [
+        "talkSPORT",
+        "BBC RADIO 5 LIVE",
+        "BBC Final Score",
+        "Soccer Saturday",
+        "BBC Radio Derby",
         "BBC Three Counties Radio (FM)"
       ],
       "commentators": [
-        "Crowe24"
+        "Crowe24",
+        "LukeA206",
+        "M7"
       ],
       "match_url": "https://icdb.tv/match/337284-Derby-County-v-Watford"
     },
@@ -1755,12 +2357,17 @@
       "time": "15:00",
       "tournament": "English Championship",
       "channels": [
+        "World Feed",
+        "talkSPORT",
         "BBC Radio Sheffield",
-        "QPR+",
-        "talkSPORT"
+        "BBC RADIO 5 LIVE",
+        "BBC Final Score",
+        "Soccer Saturday",
+        "QPR+"
       ],
       "commentators": [
         "Crowe24",
+        "HWP",
         "Mikhail17"
       ],
       "match_url": "https://icdb.tv/match/337283-Queens-Park-Rangers-v-Sheffield-United"
@@ -1775,15 +2382,16 @@
       "time": "15:00",
       "tournament": "English Championship",
       "channels": [
+        "World Feed",
+        "talkSPORT",
         "BBC Radio Solent",
-        "Express FM",
-        "Pompey+",
+        "BBC Final Score",
         "Soccer Saturday",
-        "Soccer Special"
+        "Express FM",
+        "Pompey+"
       ],
       "commentators": [
-        "Crowe24",
-        "LukeA206"
+        "Crowe24"
       ],
       "match_url": "https://icdb.tv/match/337282-Wrexham-v-Portsmouth"
     },
@@ -1797,30 +2405,36 @@
       "time": "15:00",
       "tournament": "English Premier League",
       "channels": [
-        "BBC (highlights)",
-        "BBC Final Score",
-        "BBC Match of the Day",
-        "BBC RADIO 5 LIVE",
-        "BBC Radio Manchester",
-        "BBC Sounds APP",
-        "BBC Sport Online (Audio)",
-        "BBC World Service",
-        "NBCSN",
-        "Peacock USA ($/geo/R)",
-        "Premier Sports 1 HD (ROI only)",
-        "SiriusXM FC",
-        "Sky Sport Premier League DE HD",
+        "talkSPORT International",
+        "Soccer Saturday",
         "Sky Sports (highlights)",
+        "BBC Match of the Day",
         "Sky Sports News / HD",
-        "World Feed",
-        "talkSPORT",
+        "Canal+ Foot HD",
+        "BBC Sport Online (Audio)",
+        "NBCSN",
+        "Canal+ Live 7 France HD",
+        "Astro Sports UHD",
         "talkSPORT (Ireland)‎",
-        "talkSPORT International"
+        "World Feed",
+        "BBC (highlights)",
+        "SiriusXM FC",
+        "Flashscore UK",
+        "MUTV (radio commentary)",
+        "talkSPORT",
+        "Premier Sports 1 HD (ROI only)",
+        "beIN Sports MENA English 1 HD",
+        "Astro GO (geo/R) and13more channels"
       ],
       "commentators": [
+        "AndyRoo_0860",
         "Crowe24",
         "ImpactPlayaz",
+        "LukeA206",
+        "Pickford26",
+        "SYLVESTRE",
         "SonnyCorry",
+        "apltle12",
         "bigddan11",
         "kurtogen"
       ],
@@ -1836,14 +2450,27 @@
       "time": "15:00",
       "tournament": "Scottish Premiership",
       "channels": [
+        "BBC (highlights)",
+        "BBC Final Score",
+        "BBC RADIO 5 LIVE",
         "BBC Radio 5 Sports Extra 3",
+        "BBC Radio Scotland",
         "BBC Radio Scotland Extra",
         "BBC Sounds APP",
         "BBC Sport Online (Audio)",
-        "Falkirk TV [$]"
+        "BBC Sportscene",
+        "Falkirk TV [$]",
+        "Radio Clyde 1",
+        "Rangers TV [$] (geo/R)",
+        "Sky Sports News / HD",
+        "Soccer Saturday"
       ],
       "commentators": [
-        "SonnyCorry"
+        "Crowe24",
+        "HWP",
+        "LukeA206",
+        "SonnyCorry",
+        "mvjr4"
       ],
       "match_url": "https://icdb.tv/match/336841-Rangers-v-Falkirk"
     },
@@ -1876,9 +2503,12 @@
       "tournament": "German 1. Bundesliga",
       "channels": [
         "DAZN Bundesliga-Konferenz",
-        "Sky Sport Bundesliga 2 HD"
+        "Sky Sport Bundesliga 2 HD",
+        "World Feed"
       ],
       "commentators": [
+        "HWP",
+        "Karl98",
         "kurtogen"
       ],
       "match_url": "https://icdb.tv/match/336837-FC-Cologne-v-Elversberg"
@@ -1894,9 +2524,12 @@
       "tournament": "German 1. Bundesliga",
       "channels": [
         "DAZN Bundesliga-Konferenz",
-        "Sky Sport Bundesliga 3 HD"
+        "Sky Sport Bundesliga 3 HD",
+        "World Feed"
       ],
       "commentators": [
+        "HWP",
+        "Karl98",
         "kurtogen"
       ],
       "match_url": "https://icdb.tv/match/336836-Mainz-05-v-Union-Berlin"
@@ -1912,9 +2545,23 @@
       "tournament": "German 1. Bundesliga",
       "channels": [
         "DAZN Bundesliga-Konferenz",
-        "Sky Sport Bundesliga HD"
+        "DAZN Canada ($/geo/R)",
+        "Fandango",
+        "FlashScore (audio)",
+        "FlashScore App",
+        "Flashscore UK",
+        "Sky Sport Bundesliga HD",
+        "Sky Sports (highlights)",
+        "World Feed",
+        "beIN Sports Australia 3 HD",
+        "beIN Sports France 4 HD max"
       ],
       "commentators": [
+        "HWP",
+        "Karl98",
+        "Mikhail17",
+        "SYLVESTRE",
+        "apltle12",
         "kurtogen"
       ],
       "match_url": "https://icdb.tv/match/336835-Hamburg-v-Bayern-Munich"
@@ -1935,6 +2582,7 @@
       ],
       "commentators": [
         "HWP",
+        "Karl98",
         "kurtogen"
       ],
       "match_url": "https://icdb.tv/match/336834-Paderborn-v-Schalke-04"
@@ -1949,12 +2597,44 @@
       "time": "14:20",
       "tournament": "Saudi Pro League",
       "channels": [
-        "Sportdigital FUSSBALL HD"
+        "Sportdigital FUSSBALL HD",
+        "World Feed"
       ],
       "commentators": [
+        "HWP",
         "kurtogen"
       ],
       "match_url": "https://icdb.tv/match/333189-Al-Ettifaq-v-Al-Hilal"
+    },
+    {
+      "title": "Clyde 1 Superscoreboard",
+      "date": "28/11/2026",
+      "time": "14:00",
+      "tournament": "Scottish Football",
+      "channels": [
+        "Radio Clyde 1"
+      ],
+      "commentators": [
+        "HWP"
+      ],
+      "match_url": "https://icdb.tv/match/338890-Clyde-1-Superscoreboard"
+    },
+    {
+      "title": "Empoli v Hellas Verona",
+      "teams": [
+        "Empoli",
+        "Hellas Verona"
+      ],
+      "date": "28/11/2026",
+      "time": "14:00",
+      "tournament": "Italian Serie BKT",
+      "channels": [
+        "World Feed"
+      ],
+      "commentators": [
+        "HWP"
+      ],
+      "match_url": "https://icdb.tv/match/337452-Empoli-v-Hellas-Verona"
     },
     {
       "title": "- OPEN ALL MICS -",
@@ -1983,11 +2663,13 @@
       "time": "14:00",
       "tournament": "Italian Serie A",
       "channels": [
-        "DAZN 1 Italia HD",
-        "DAZN Italia ($/geo/R)"
+        "World Feed",
+        "DAZN Italia ($/geo/R)",
+        "DAZN 1 Italia HD"
       ],
       "commentators": [
-        "Guest-SC"
+        "Guest-SC",
+        "apltle12"
       ],
       "match_url": "https://icdb.tv/match/336832-Frosinone-v-Parma"
     },
@@ -2061,6 +2743,23 @@
       "match_url": "https://icdb.tv/match/338357-Las-Palmas-v-FC-Andorra"
     },
     {
+      "title": "Young Africans v MC Alger",
+      "teams": [
+        "Young Africans",
+        "MC Alger"
+      ],
+      "date": "28/11/2026",
+      "time": "13:00",
+      "tournament": "CAF African Champions League",
+      "channels": [
+        "World Feed"
+      ],
+      "commentators": [
+        "HWP"
+      ],
+      "match_url": "https://icdb.tv/match/337712-Young-Africans-v-MC-Alger"
+    },
+    {
       "title": "talkSPORT GameDay Live",
       "date": "28/11/2026",
       "time": "13:00",
@@ -2087,14 +2786,14 @@
       "tournament": "Spanish La Liga (Primera)",
       "channels": [
         "DAZN 2 Bar Deutsch HD",
-        "DAZN Deutsch ($/geo/R)",
+        "Premier Sports 1 HD",
+        "World Feed",
         "DAZN Schweiz [$] (geo/R)",
+        "beIN Sports Indonesia 2 HD",
         "ESPN+ USA ($/geo/R)",
         "LaLiga TV International HD",
-        "Premier Sports 1 HD",
         "Premier Sports Player UK (£/geo/R)",
-        "World Feed",
-        "beIN Sports Indonesia 2 HD"
+        "DAZN Deutsch ($/geo/R)"
       ],
       "commentators": [
         "HWP",
@@ -2201,13 +2900,12 @@
       "tournament": "English Championship",
       "channels": [
         "BBC Radio Lancashire",
-        "BBC Radio London",
         "CharltonTV",
-        "ITV English Football League Highlights",
-        "Rovers TV ($/geo/R)",
+        "BBC Radio London",
         "Sky Sports (highlights)",
-        "Sky Sports+ [via APP]",
-        "World Feed"
+        "Rovers TV ($/geo/R)",
+        "ITV English Football League Highlights",
+        "Sky Sports+ [via APP]"
       ],
       "commentators": [
         "Crowe24",
@@ -2225,15 +2923,17 @@
       "time": "12:30",
       "tournament": "English Championship",
       "channels": [
-        "BBC RADIO 5 LIVE",
-        "ITV English Football League Highlights",
-        "Sky Sports (highlights)",
-        "Sky Sports+ [via APP]",
         "talkSPORT 2",
-        "talkSPORT App"
+        "BBC RADIO 5 LIVE",
+        "BBC Final Score",
+        "talkSPORT App",
+        "Sky Sports (highlights)",
+        "ITV English Football League Highlights",
+        "Sky Sports+ [via APP]"
       ],
       "commentators": [
-        "Crowe24"
+        "Crowe24",
+        "mvjr4"
       ],
       "match_url": "https://icdb.tv/match/336812-Lincoln-City-v-Wolves"
     },
@@ -2247,10 +2947,10 @@
       "time": "12:30",
       "tournament": "English League One",
       "channels": [
+        "Sky Sports (highlights)",
+        "ITV English Football League Highlights",
         "BBC Three Counties Radio (FM)",
         "EFL Goals: Leagues 1 & 2",
-        "ITV English Football League Highlights",
-        "Sky Sports (highlights)",
         "Sky Sports+ [via APP]"
       ],
       "commentators": [
@@ -2270,8 +2970,8 @@
       "tournament": "English League One",
       "channels": [
         "BBC RADIO 5 LIVE",
-        "ITV English Football League Highlights",
         "Sky Sports (highlights)",
+        "ITV English Football League Highlights",
         "Sky Sports+ [via APP]"
       ],
       "commentators": [
@@ -2308,9 +3008,9 @@
       "tournament": "English League Two",
       "channels": [
         "BBC RADIO 5 LIVE",
+        "iFollow (Crawley Town)",
         "BBC Radio Surrey",
-        "BBC Radio Sussex",
-        "iFollow (Crawley Town)"
+        "BBC Radio Sussex"
       ],
       "commentators": [
         "Crowe24"
@@ -2327,19 +3027,24 @@
       "time": "12:30",
       "tournament": "English Championship",
       "channels": [
-        "BBC RADIO 5 LIVE",
-        "BBC Radio Lancashire (FM)",
-        "BBC Radio Norfolk",
-        "ITV English Football League Highlights",
-        "Sky Sports (highlights)",
         "Sky Sports Football HD",
         "Sky Sports Main Event HD",
-        "Sky Sports Main Event UHD",
+        "World Feed",
+        "BBC RADIO 5 LIVE",
         "Sky Sports News / HD",
-        "World Feed"
+        "BBC Radio Norfolk",
+        "beIN Sports Australia 2 HD",
+        "SuperSport Football Plus HD",
+        "beIN Sports MENA English 2 HD",
+        "Sky Sports (highlights)",
+        "ITV English Football League Highlights",
+        "BBC Radio Lancashire (FM)",
+        "Sky Sports Main Event UHD",
+        "Paramount+ USA ($/geo/R)"
       ],
       "commentators": [
         "Crowe24",
+        "Mikhail17",
         "SonnyCorry"
       ],
       "match_url": "https://icdb.tv/match/336807-Preston-NE-v-Norwich-City"
@@ -2354,12 +3059,32 @@
       "time": "12:15",
       "tournament": "Saudi Pro League",
       "channels": [
-        "Sportdigital FUSSBALL HD"
+        "Sportdigital FUSSBALL HD",
+        "World Feed"
       ],
       "commentators": [
+        "HWP",
         "kurtogen"
       ],
       "match_url": "https://icdb.tv/match/333187-Al-Hazem-v-Al-Nassr"
+    },
+    {
+      "title": "Manchester City v Newcastle United",
+      "teams": [
+        "Manchester City",
+        "Newcastle United"
+      ],
+      "date": "28/11/2026",
+      "time": "12:00",
+      "tournament": "English U-18 Premier League",
+      "channels": [
+        "City+",
+        "Recast: Manchester City [$]"
+      ],
+      "commentators": [
+        "apltle12"
+      ],
+      "match_url": "https://icdb.tv/match/338905-Manchester-City-v-Newcastle-United"
     },
     {
       "title": "Sky Soccer Saturday",
@@ -2386,9 +3111,12 @@
       "tournament": "German 2. Bundesliga",
       "channels": [
         "Sky Sport Bundesliga 4 HD",
-        "Sky Sport Germany Konferenz"
+        "World Feed",
+        "Sky Sport Germany Konferenz",
+        "YouTube: Bundesliga"
       ],
       "commentators": [
+        "HWP",
         "kurtogen"
       ],
       "match_url": "https://icdb.tv/match/336806-Dynamo-Dresden-v-St-Pauli"
@@ -2404,9 +3132,12 @@
       "tournament": "German 2. Bundesliga",
       "channels": [
         "Sky Sport Bundesliga 3 HD",
-        "Sky Sport Germany Konferenz"
+        "World Feed",
+        "Sky Sport Germany Konferenz",
+        "YouTube: Bundesliga"
       ],
       "commentators": [
+        "HWP",
         "kurtogen"
       ],
       "match_url": "https://icdb.tv/match/336805-Hertha-Berlin-v-Karlsruhe"
@@ -2422,9 +3153,12 @@
       "tournament": "German 2. Bundesliga",
       "channels": [
         "Sky Sport Bundesliga 5 HD",
-        "Sky Sport Germany Konferenz"
+        "World Feed",
+        "Sky Sport Germany Konferenz",
+        "YouTube: Bundesliga"
       ],
       "commentators": [
+        "HWP",
         "kurtogen"
       ],
       "match_url": "https://icdb.tv/match/336804-Holstein-Kiel-v-Kaiserslautern"
@@ -2474,18 +3208,18 @@
       "time": "08:40",
       "tournament": "Australian A League",
       "channels": [
+        "Sportdigital FUSSBALL HD",
+        "World Feed",
+        "Sky Sport 1 NZ HD",
+        "Paramount+ AUS ($/geo/R)",
         "Coast 963 FM",
-        "ESPN Unlimited (US)",
         "ESPN+ USA ($/geo/R)",
         "FanCode ($/geo/R)",
-        "HBO Max (uk only) [$/geo/R]",
-        "Paramount+ AUS ($/geo/R)",
-        "Sky Sport 1 NZ HD",
-        "Sportdigital FUSSBALL HD",
         "TNT Sports 3 HD (UK)",
         "TNT Sports 5 HD (UK)",
-        "World Feed",
-        "YouTube: A-Leagues (geo/R)"
+        "YouTube: A-Leagues (geo/R)",
+        "ESPN Unlimited (US)",
+        "HBO Max (uk only) [$/geo/R]"
       ],
       "commentators": [
         "HWP",
@@ -2525,9 +3259,9 @@
       "time": "07:30",
       "tournament": "South Korean K-League",
       "channels": [
-        "Stan Sport Australia ($/geo/R)",
         "World Feed",
-        "tv.kleague.com"
+        "tv.kleague.com",
+        "Stan Sport Australia ($/geo/R)"
       ],
       "commentators": [
         "HWP"
@@ -2544,8 +3278,8 @@
       "time": "07:00",
       "tournament": "Japanese J1 League",
       "channels": [
-        "Stan Sport Australia ($/geo/R)",
-        "World Feed"
+        "World Feed",
+        "Stan Sport Australia ($/geo/R)"
       ],
       "commentators": [
         "HWP"
@@ -2562,9 +3296,9 @@
       "time": "05:00",
       "tournament": "South Korean K-League",
       "channels": [
-        "Stan Sport Australia ($/geo/R)",
         "World Feed",
-        "tv.kleague.com"
+        "tv.kleague.com",
+        "Stan Sport Australia ($/geo/R)"
       ],
       "commentators": [
         "HWP"
@@ -2581,8 +3315,8 @@
       "time": "05:00",
       "tournament": "Japanese J1 League",
       "channels": [
-        "Stan Sport Australia ($/geo/R)",
         "World Feed",
+        "Stan Sport Australia ($/geo/R)",
         "YouTube: J.League International"
       ],
       "commentators": [
@@ -2600,8 +3334,8 @@
       "time": "03:00",
       "tournament": "Major League Soccer (MLS)",
       "channels": [
-        "Apple TV",
-        "Fox Sports 1 (US)"
+        "Fox Sports 1 (US)",
+        "Apple TV"
       ],
       "commentators": [
         "apltle12"
@@ -2654,8 +3388,8 @@
       "time": "01:00",
       "tournament": "Major League Soccer (MLS)",
       "channels": [
-        "Apple TV",
-        "Fox Sports 1 (US)"
+        "Fox Sports 1 (US)",
+        "Apple TV"
       ],
       "commentators": [
         "apltle12"
@@ -2864,26 +3598,26 @@
       "time": "20:00",
       "tournament": "English Premier League",
       "channels": [
-        "USA Network App (USA)",
-        "Sky Sports Main Event HD",
-        "Chelsea App",
-        "FlashScore (audio)",
-        "Sky Sports (highlights)",
-        "Sky Sport Premier League DE HD",
-        "Sky Sports News / HD",
+        "Canal+ Foot HD",
+        "Sky Sports Main Event UHD",
+        "talkSPORT International",
+        "SuperSport MáXimo 2A HD",
         "BBC Radio Nottingham",
-        "BBC RADIO 5 LIVE",
+        "FlashScore (audio)",
+        "Sky Sport Premier League DE HD",
         "talkSPORT App",
         "BBC Match of the Day",
-        "SiriusXM FC",
-        "USA Network HD",
-        "ViaPlay Norge HD",
-        "Flashscore UK",
-        "Sky Sports Audio Description",
-        "World Feed",
-        "Chelsea TV (Radio)",
         "BBC (highlights)",
-        "GB Vision Europe and7more channels"
+        "Premier League TV",
+        "SiriusXM FC",
+        "talkSPORT",
+        "Sky Sports Premier League HD",
+        "Chelsea App",
+        "ViaPlay Norge HD",
+        "Sky Sports Audio Description",
+        "FlashScore App",
+        "Sky Sports Main Event HD",
+        "USA Network HD and10more channels"
       ],
       "commentators": [
         "AndyRoo_0860",
@@ -2891,7 +3625,6 @@
         "Crowe24",
         "HWP",
         "M7",
-        "RussVMedia",
         "SYLVESTRE",
         "SonnyCorry",
         "apltle12",
@@ -2949,10 +3682,12 @@
       "time": "19:45",
       "tournament": "French Ligue 1",
       "channels": [
+        "Ligue 1+ ($/geo/R)",
         "Sky Switzerland",
         "World Feed"
       ],
       "commentators": [
+        "SYLVESTRE",
         "apltle12",
         "kurtogen"
       ],
@@ -3039,11 +3774,14 @@
         "Sky Sport Top Event HD",
         "Vision+ ($/geo/R)",
         "World Feed",
-        "YouTube: Bundesliga"
+        "YouTube: Bundesliga",
+        "beIN Sports France 4 HD max"
       ],
       "commentators": [
         "Johnny17",
+        "Karl98",
         "Mikhail17",
+        "SYLVESTRE",
         "apltle12",
         "kurtogen"
       ],
@@ -3437,6 +4175,23 @@
         "apltle12"
       ],
       "match_url": "https://icdb.tv/match/336705-Costa-Rica-U17-v-Brazil-U17"
+    },
+    {
+      "title": "Azam v Al Ahli",
+      "teams": [
+        "Azam",
+        "Al Ahli"
+      ],
+      "date": "27/11/2026",
+      "time": "13:00",
+      "tournament": "CAF African Confederation Cup",
+      "channels": [
+        "World Feed"
+      ],
+      "commentators": [
+        "HWP"
+      ],
+      "match_url": "https://icdb.tv/match/338922-Azam-v-Al-Ahli"
     },
     {
       "title": "Honduras U-17 v Japan U-17",
