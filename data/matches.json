@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-07T01:44:14.882312+00:00",
+  "scraped_at": "2026-12-07T16:39:10.392408+00:00",
   "source": "https://icdb.tv/",
-  "total_matches": 98,
+  "total_matches": 110,
   "matches": [
     {
       "title": "Aston Villa v Paris St Germain",
@@ -14,17 +14,22 @@
       "tournament": "UEFA Champions League",
       "channels": [
         "BBC *RED Button HD",
-        "BBC iPlayer (geo/R)",
-        "BBC RADIO 5 LIVE",
         "BBC Final Score",
+        "BBC RADIO 5 LIVE",
         "BBC Sounds APP",
-        "Canal+ Live 1 France HD",
+        "BBC Sport Online (Audio)",
+        "BBC iPlayer (geo/R)",
         "Canal+ Foot HD",
-        "BBC Sport Online (Audio)"
+        "Canal+ Live 1 France HD",
+        "FlashScore App",
+        "HBO Max (uk only) [$/geo/R]",
+        "TNT Sports 1 HD (UK)",
+        "TNT Sports Ultimate 4K (UK)"
       ],
       "commentators": [
         "Cr17",
-        "Crowe24"
+        "Crowe24",
+        "apltle12"
       ],
       "match_url": "https://icdb.tv/match/338219-Aston-Villa-v-Paris-St-Germain"
     },
@@ -38,13 +43,14 @@
       "time": "20:00",
       "tournament": "UEFA Champions League",
       "channels": [
-        "talkSPORT 2",
         "Amazon Prime UK [$]",
-        "talkSPORT App",
+        "Amazon Prime Video Sport UK (Highlights)",
         "City+",
+        "FlashScore App",
         "Recast: Manchester City [$]",
         "YouTube: Man City",
-        "Amazon Prime Video Sport UK (Highlights)"
+        "talkSPORT 2",
+        "talkSPORT App"
       ],
       "commentators": [
         "Crowe24",
@@ -79,6 +85,7 @@
       "time": "20:00",
       "tournament": "UEFA Champions League",
       "channels": [
+        "FlashScore App",
         "talkSPORT",
         "talkSPORT App"
       ],
@@ -98,13 +105,45 @@
       "time": "19:45",
       "tournament": "English Championship",
       "channels": [
-        "Wolves TV ($/geo/R)",
-        "Wolves App (English)"
+        "Wolves App (English)",
+        "Wolves TV ($/geo/R)"
       ],
       "commentators": [
         "Crowe24"
       ],
       "match_url": "https://icdb.tv/match/338208-Queens-Park-Rangers-v-Wolves"
+    },
+    {
+      "title": "Sky Soccer Special",
+      "date": "08/12/2026",
+      "time": "19:00",
+      "tournament": "British Football",
+      "channels": [
+        "Sky Sports News / HD",
+        "Soccer Special"
+      ],
+      "commentators": [
+        "SonnyCorry"
+      ],
+      "match_url": "https://icdb.tv/match/340094-Sky-Soccer-Special"
+    },
+    {
+      "title": "AC Carpi v Cittadella",
+      "teams": [
+        "AC Carpi",
+        "Cittadella"
+      ],
+      "date": "08/12/2026",
+      "time": "14:00",
+      "tournament": "Italian Serie C Cup (Coppa Italia Serie C)",
+      "channels": [
+        "Sky Sport 254 Italia HD",
+        "Sky Sport MIX Italia HD"
+      ],
+      "commentators": [
+        "gio_cristiano"
+      ],
+      "match_url": "https://icdb.tv/match/340089-AC-Carpi-v-Cittadella"
     },
     {
       "title": "Sevilla v Málaga",
@@ -119,13 +158,16 @@
         "Premier Sports 1 HD",
         "Premier Sports 1 HD (ROI only)",
         "World Feed",
+        "D Sports (South America)",
         "LaLiga TV International HD",
         "DAZN Italia ($/geo/R)",
-        "Premier Sports Player UK (£/geo/R)"
+        "Premier Sports Player UK (£/geo/R)",
+        "TyC Sports (Paraguay)"
       ],
       "commentators": [
         "Guest-SC",
-        "ImpactPlayaz"
+        "ImpactPlayaz",
+        "luca80sp"
       ],
       "match_url": "https://icdb.tv/match/338058-Sevilla-v-Mlaga"
     },
@@ -140,7 +182,11 @@
       "tournament": "Scottish Premiership",
       "channels": [
         "Hibs TV",
-        "Radio Clyde 1"
+        "Radio Clyde 1",
+        "Sky Sports Football HD",
+        "Sky Sports Main Event HD",
+        "Sky Sports Main Event UHD",
+        "Sky Sports News / HD"
       ],
       "commentators": [
         "HWP",
@@ -178,13 +224,17 @@
       "tournament": "Italian Serie A",
       "channels": [
         "Sky Sport Italia 4K UHD",
+        "ESPN 2 (South America)",
+        "ESPN 2 (CentroAmérica)",
+        "ESPN (Chile)",
         "DAZN Italia ($/geo/R)",
         "Sky Sport Calcio HD",
         "Sky Sport 251 Italia HD",
         "Sky Sport Business Italia / HD"
       ],
       "commentators": [
-        "Guest-SC"
+        "Guest-SC",
+        "luca80sp"
       ],
       "match_url": "https://icdb.tv/match/338056-Fiorentina-v-Cagliari"
     },
@@ -198,9 +248,13 @@
       "time": "19:30",
       "tournament": "English FA Cup",
       "channels": [
+        "BBC Radio Leeds",
+        "BBC Sounds APP",
+        "BBC Radio 5 Sports Extra",
         "TNT Sports 1 HD (UK)",
         "TNT Sports Ultimate 4K (UK)",
         "TNT Sports (highlights)",
+        "BBC Sport Online (Audio)",
         "HBO Max (uk only) [$/geo/R]"
       ],
       "commentators": [
@@ -265,14 +319,158 @@
       "time": "17:30",
       "tournament": "Italian Serie A",
       "channels": [
+        "ESPN 2 (South America)",
+        "ESPN 2 (CentroAmérica)",
+        "ESPN (Chile)",
         "DAZN Italia ($/geo/R)",
         "DAZN 1 Italia HD",
         "Sky Sport Business Italia / HD"
       ],
       "commentators": [
-        "Guest-SC"
+        "Guest-SC",
+        "luca80sp"
       ],
       "match_url": "https://icdb.tv/match/338050-Venezia-v-Sassuolo"
+    },
+    {
+      "title": "Spain U-17 v Argentina U-17",
+      "teams": [
+        "Spain U-17",
+        "Argentina U-17"
+      ],
+      "date": "07/12/2026",
+      "time": "16:00",
+      "tournament": "FIFA U-17 World Cup 2026",
+      "channels": [
+        "D Sports+ (South America)",
+        "TyC Sports"
+      ],
+      "commentators": [
+        "luca80sp"
+      ],
+      "match_url": "https://icdb.tv/match/340090-Spain-U17-v-Argentina-U17"
+    },
+    {
+      "title": "Spain U-17 v Argentina U-17",
+      "teams": [
+        "Spain U-17",
+        "Argentina U-17"
+      ],
+      "date": "07/12/2026",
+      "time": "16:00",
+      "tournament": "FIFA U-17 World Cup 2026",
+      "channels": [
+        "RTVE Play ($/geo/R)",
+        "Teledeporte España",
+        "World Feed"
+      ],
+      "commentators": [
+        "ImpactPlayaz",
+        "apltle12"
+      ],
+      "match_url": "https://icdb.tv/match/339943-Spain-U17-v-Argentina-U17"
+    },
+    {
+      "title": "Burgos v Cádiz",
+      "teams": [
+        "Burgos",
+        "Cádiz"
+      ],
+      "date": "07/12/2026",
+      "time": "15:15",
+      "tournament": "Spanish La Liga 2",
+      "channels": [
+        "World Feed"
+      ],
+      "commentators": [
+        "apltle12"
+      ],
+      "match_url": "https://icdb.tv/match/339528-Burgos-v-Cdiz"
+    },
+    {
+      "title": "Mali U-17 v Senegal U-17",
+      "teams": [
+        "Mali U-17",
+        "Senegal U-17"
+      ],
+      "date": "07/12/2026",
+      "time": "15:00",
+      "tournament": "FIFA U-17 World Cup 2026",
+      "channels": [
+        "World Feed"
+      ],
+      "commentators": [
+        "apltle12"
+      ],
+      "match_url": "https://icdb.tv/match/339942-Mali-U17-v-Senegal-U17"
+    },
+    {
+      "title": "Italy U-17 v Brazil U-17",
+      "teams": [
+        "Italy U-17",
+        "Brazil U-17"
+      ],
+      "date": "07/12/2026",
+      "time": "14:00",
+      "tournament": "FIFA U-17 World Cup 2026",
+      "channels": [
+        "D Sports (South America)"
+      ],
+      "commentators": [
+        "luca80sp"
+      ],
+      "match_url": "https://icdb.tv/match/340091-Italy-U17-v-Brazil-U17"
+    },
+    {
+      "title": "Italy U-17 v Brazil U-17",
+      "teams": [
+        "Italy U-17",
+        "Brazil U-17"
+      ],
+      "date": "07/12/2026",
+      "time": "14:00",
+      "tournament": "FIFA U-17 World Cup 2026",
+      "channels": [
+        "World Feed"
+      ],
+      "commentators": [
+        "apltle12"
+      ],
+      "match_url": "https://icdb.tv/match/339941-Italy-U17-v-Brazil-U17"
+    },
+    {
+      "title": "Japan U-17 v France U-17",
+      "teams": [
+        "Japan U-17",
+        "France U-17"
+      ],
+      "date": "07/12/2026",
+      "time": "13:00",
+      "tournament": "FIFA U-17 World Cup 2026",
+      "channels": [
+        "D Sports 2 (South America)"
+      ],
+      "commentators": [
+        "luca80sp"
+      ],
+      "match_url": "https://icdb.tv/match/340092-Japan-U17-v-France-U17"
+    },
+    {
+      "title": "Japan U-17 v France U-17",
+      "teams": [
+        "Japan U-17",
+        "France U-17"
+      ],
+      "date": "07/12/2026",
+      "time": "13:00",
+      "tournament": "FIFA U-17 World Cup 2026",
+      "channels": [
+        "World Feed"
+      ],
+      "commentators": [
+        "apltle12"
+      ],
+      "match_url": "https://icdb.tv/match/339940-Japan-U17-v-France-U17"
     },
     {
       "title": "Chivas Guadalajara v Monterrey",
@@ -306,9 +504,11 @@
         "ESPN (South America)",
         "ESPN 3 (México)",
         "ESPN Premium (Argentina)",
-        "TNT Sports Premium (Argentina)"
+        "TNT Sports Premium (Argentina)",
+        "World Feed"
       ],
       "commentators": [
+        "apltle12",
         "luca80sp"
       ],
       "match_url": "https://icdb.tv/match/340030-Rosario-Central-v-Boca-Juniors"
@@ -412,9 +612,11 @@
         "ESPN 3 (Brazil)",
         "ESPN 3 (México)",
         "ESPN Premium (Argentina)",
-        "TNT Sports Premium (Argentina)"
+        "TNT Sports Premium (Argentina)",
+        "World Feed"
       ],
       "commentators": [
+        "apltle12",
         "luca80sp"
       ],
       "match_url": "https://icdb.tv/match/340028-River-Plate-v-Independiente"
@@ -565,19 +767,22 @@
       "time": "19:45",
       "tournament": "Italian Serie A",
       "channels": [
-        "World Feed",
-        "TNT Sports 2 HD (UK)",
-        "TNT Sports (highlights)",
-        "DAZN UK [$] (geo/R)",
-        "DAZN Italia ($/geo/R)",
+        "DAZN (highlights)",
         "DAZN 1 Italia HD",
-        "Sky Sport Business Italia / HD",
+        "DAZN Ireland ($/geo/R)",
+        "DAZN Italia ($/geo/R)",
+        "DAZN UK [$] (geo/R)",
+        "FlashScore App",
         "HBO Max (uk only) [$/geo/R]",
-        "FlashScore App"
+        "Sky Sport Business Italia / HD",
+        "TNT Sports (highlights)",
+        "TNT Sports 2 HD (UK)",
+        "World Feed"
       ],
       "commentators": [
         "Crowe24",
         "Guest-SC",
+        "Mikhail17",
         "apltle12",
         "liama0704"
       ],
@@ -607,26 +812,26 @@
       "time": "19:00",
       "tournament": "Brazilian Cup (Copa do Brasil)",
       "channels": [
-        "globoplay",
-        "Rede 98",
-        "Rádio Gaúcha",
-        "Rádio Itatiaia",
-        "Rádio BandNews FM",
-        "Prime Vídeo Brasil",
-        "Rádio NovaBrasil",
-        "OneFootball [app] ($/geo/R)",
-        "Rádio TMC",
-        "TV Globo",
-        "Rádio Bandeirantes",
         "SporTV 4K (Brazil)",
-        "SporTV Brazil HD",
-        "Premiere (Brazil)",
-        "Rádio CBN SP",
-        "Energia 97",
+        "Rede 98",
+        "Charla Podcast",
         "105 FM",
+        "Globo Internacional",
+        "SporTV Brazil HD",
+        "Rádio Bandeirantes",
+        "Premiere (Brazil)",
+        "Prime Vídeo Brasil",
+        "Rádio Itatiaia",
+        "Rádio TMC",
+        "Energia 97",
+        "Rádio BandNews FM",
+        "TV Globo",
+        "Rádio CBN SP",
+        "globoplay",
+        "D Sports (South America)",
         "Rádio Jovem Pan",
-        "World Feed",
-        "D Sports (South America) and4more channels"
+        "OneFootball [app] ($/geo/R)",
+        "TV Globo Portugal and4more channels"
       ],
       "commentators": [
         "Mikhail17",
@@ -668,6 +873,23 @@
         "Crowe24"
       ],
       "match_url": "https://icdb.tv/match/338493-BBC-Match-of-the-Day"
+    },
+    {
+      "title": "Ceuta v Albacete",
+      "teams": [
+        "Ceuta",
+        "Albacete"
+      ],
+      "date": "06/12/2026",
+      "time": "17:30",
+      "tournament": "Spanish La Liga 2",
+      "channels": [
+        "World Feed"
+      ],
+      "commentators": [
+        "apltle12"
+      ],
+      "match_url": "https://icdb.tv/match/339525-Ceuta-v-Albacete"
     },
     {
       "title": "Sporting Gijón v Granada",
@@ -770,18 +992,18 @@
       "time": "17:00",
       "tournament": "Italian Serie A",
       "channels": [
-        "Sky Sport Uno Italia HD",
-        "Sky Sport Italia 4K UHD",
-        "World Feed",
-        "DAZN Worldwide ($/geo/R)",
-        "DAZN UK [$] (geo/R)",
+        "DAZN (highlights)",
+        "DAZN Ireland ($/geo/R)",
         "DAZN Italia ($/geo/R)",
-        "Sky Sport Calcio HD",
+        "DAZN UK [$] (geo/R)",
+        "DAZN Worldwide ($/geo/R)",
+        "FlashScore App",
         "Sky Sport 251 Italia HD",
         "Sky Sport Business Italia / HD",
-        "DAZN (highlights)",
-        "FlashScore App",
-        "DAZN Ireland ($/geo/R)"
+        "Sky Sport Calcio HD",
+        "Sky Sport Italia 4K UHD",
+        "Sky Sport Uno Italia HD",
+        "World Feed"
       ],
       "commentators": [
         "Guest-SC",
@@ -936,26 +1158,26 @@
       "time": "16:30",
       "tournament": "English Premier League",
       "channels": [
+        "Stan Sport Australia ($/geo/R)",
+        "SuperSport Premier League HD",
+        "SiriusXM FC",
+        "Astro Sports UHD",
+        "talkSPORT International",
         "ViaPlay Danmark HD",
-        "Sky Sports (highlights)",
-        "Sport 24 At Sea HD",
-        "USA Network App (USA)",
-        "Sky Sport Arena Italia HD",
-        "Sport 24 In Flight HD",
-        "See HD Denmark",
-        "Hub Premier 1 HD",
-        "ViaPlay Sverige HD",
         "USA Network HD",
-        "ViaPlay Nederland HD",
-        "Astro Premier League HD",
+        "Premier League+ (Singapore)",
+        "ViaPlay Norge HD",
         "V Sport Premium / HD (Sweden)",
-        "Sky Sports Main Event HD",
-        "FuboTV Canada ($/geo/R)",
-        "BBC World Service",
-        "Astro GO (geo/R)",
+        "Disney+ Caribbean [$]",
+        "Sky Sports (highlights)",
+        "Flashscore UK",
+        "Laos) [$] (geo/R)",
         "Canal+ France HD",
         "Star Sports Select HD1",
-        "SiriusXM FC and35more channels"
+        "See HD Denmark",
+        "Hub Premier 1 HD",
+        "Cambodia",
+        "ViaPlay Nederland HD and35more channels"
       ],
       "commentators": [
         "AndyRoo_0860",
@@ -1078,6 +1300,23 @@
         "apltle12"
       ],
       "match_url": "https://icdb.tv/match/337923-Trabzonspor-v-Corum-FK"
+    },
+    {
+      "title": "St Gallen v Grasshoppers",
+      "teams": [
+        "St Gallen",
+        "Grasshoppers"
+      ],
+      "date": "06/12/2026",
+      "time": "15:30",
+      "tournament": "Swiss Super League",
+      "channels": [
+        "Blue Sport D 1 HD"
+      ],
+      "commentators": [
+        "Johnny17"
+      ],
+      "match_url": "https://icdb.tv/match/338723-St-Gallen-v-Grasshoppers"
     },
     {
       "title": "Castellón v Almería",
@@ -1301,18 +1540,20 @@
       "time": "14:00",
       "tournament": "Italian Serie A",
       "channels": [
-        "TSN Malta 3 HD",
-        "World Feed",
-        "beIN Sports Australia 3 HD",
         "CBS Sports Network USA",
-        "VG+ Sport Norge ($/geo/R)",
-        "DAZN Italia ($/geo/R)",
         "DAZN 1 Italia HD",
-        "Sky Sport Business Italia / HD",
+        "DAZN Italia ($/geo/R)",
+        "DAZN UK [$] (geo/R)",
+        "FlashScore App",
         "Paramount+ USA ($/geo/R)",
-        "FlashScore App"
+        "Sky Sport Business Italia / HD",
+        "TSN Malta 3 HD",
+        "VG+ Sport Norge ($/geo/R)",
+        "World Feed",
+        "beIN Sports Australia 3 HD"
       ],
       "commentators": [
+        "AndyRoo_0860",
         "Guest-SC",
         "HWP",
         "apltle12"
@@ -1329,26 +1570,26 @@
       "time": "14:00",
       "tournament": "English Premier League",
       "channels": [
-        "BBC Radio Merseyside",
-        "talkSPORT",
-        "Flashscore UK",
-        "Canal+ Sport 360 HD",
-        "Sky Sports News / HD",
-        "BBC Sport Online (Audio)",
-        "World Feed",
-        "Sky Sports Premier League HD",
-        "BBC Radio 5 Sports Extra",
-        "Sky Sports (highlights)",
-        "NBCSN",
-        "BBC (highlights)",
-        "BBC RADIO 5 LIVE",
-        "FlashScore App",
         "Sky Sport 257 Italia HD",
+        "BBC Sounds APP",
+        "NBCSN",
+        "BBC Radio 5 Sports Extra 2",
+        "Sky Sports (highlights)",
         "talkSPORT International",
+        "BBC Sport Online (Audio)",
+        "Flashscore UK",
+        "FlashScore App",
         "BBC Match of the Day",
-        "Peacock USA ($/geo/R)",
+        "Canal+ Sport 360 HD",
+        "BBC Radio Merseyside",
+        "Sky Sports Premier League HD",
         "FlashScore (audio)",
-        "BBC Radio 5 Sports Extra 2 and1more channels"
+        "Sky Sports News / HD",
+        "BBC Radio 5 Sports Extra",
+        "World Feed",
+        "BBC RADIO 5 LIVE",
+        "Peacock USA ($/geo/R)",
+        "talkSPORT and1more channels"
       ],
       "commentators": [
         "Crowe24",
@@ -1372,26 +1613,26 @@
       "time": "14:00",
       "tournament": "English Premier League",
       "channels": [
-        "SiriusXM FC",
-        "Sky Sports (highlights)",
-        "talkSPORT International",
-        "World Feed",
-        "BBC Radio Newcastle (FM)",
-        "beIN Sports MENA English 1 HD",
-        "NUFC TV",
-        "BBC Match of the Day",
-        "FlashScore App",
-        "BBC Sport Online (Audio)",
-        "Flashscore UK",
-        "BBC Sounds APP",
-        "Canal+ Foot HD",
         "FlashScore (audio)",
-        "Sky Sports Main Event UHD",
-        "talkSPORT",
-        "Peacock USA ($/geo/R)",
-        "Sky Sports Main Event HD",
         "BBC (highlights)",
-        "BBC Radio Newcastle (DAB) and3more channels"
+        "BBC Radio Newcastle (DAB)",
+        "beIN Sports MENA English 1 HD",
+        "Sky Sports News / HD",
+        "SiriusXM FC",
+        "talkSPORT International",
+        "Sky Sports Main Event HD",
+        "Flashscore UK",
+        "Sky Sport Arena Italia HD",
+        "BBC Radio Newcastle (FM)",
+        "BBC Sounds APP",
+        "BBC RADIO 5 LIVE",
+        "Sky Sports (highlights)",
+        "FlashScore App",
+        "talkSPORT",
+        "World Feed",
+        "Canal+ Foot HD",
+        "NUFC TV",
+        "Sky Sports Main Event UHD and3more channels"
       ],
       "commentators": [
         "AndyRoo_0860",
