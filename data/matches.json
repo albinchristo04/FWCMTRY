@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-08T06:39:43.092542+00:00",
+  "scraped_at": "2026-12-08T21:44:27.213751+00:00",
   "source": "https://icdb.tv/",
-  "total_matches": 43,
+  "total_matches": 91,
   "matches": [
     {
       "title": "Southampton v Burnley",
@@ -34,28 +34,71 @@
       "time": "20:00",
       "tournament": "UEFA Champions League",
       "channels": [
+        "BBC *RED Button HD",
+        "BBC Final Score",
+        "BBC RADIO 5 LIVE",
+        "BBC Sounds APP",
+        "BBC Sport Online (Audio)",
+        "BBC iPlayer (geo/R)",
+        "DAZN Deutsch ($/geo/R)",
+        "DAZN Deutsch Konferenz",
+        "FlashScore App",
+        "HBO Max (uk only) [$/geo/R]",
+        "Premier Sports 1 HD (ROI only)",
         "RTÉ 2 Ireland / HD",
         "RTÉ Player (geo/R)",
-        "BBC *RED Button HD",
-        "BBC iPlayer (geo/R)",
-        "talkSPORT",
-        "BBC RADIO 5 LIVE",
-        "BBC Final Score",
-        "talkSPORT App",
-        "BBC Sounds APP",
+        "TNT Sports (highlights)",
         "TNT Sports 1 HD (UK)",
         "TNT Sports Ultimate 4K (UK)",
-        "TNT Sports (highlights)",
-        "BBC Sport Online (Audio)",
-        "HBO Max (uk only) [$/geo/R]",
-        "FlashScore App"
+        "talkSPORT",
+        "talkSPORT App"
       ],
       "commentators": [
         "Crowe24",
         "ImpactPlayaz",
-        "apltle12"
+        "apltle12",
+        "kurtogen"
       ],
       "match_url": "https://icdb.tv/match/338352-Arsenal-v-Real-Madrid"
+    },
+    {
+      "title": "Borussia Dortmund v Inter Milan",
+      "teams": [
+        "Borussia Dortmund",
+        "Inter Milan"
+      ],
+      "date": "09/12/2026",
+      "time": "20:00",
+      "tournament": "UEFA Champions League",
+      "channels": [
+        "DAZN 1 Bar Deutsch HD",
+        "DAZN Deutsch ($/geo/R)",
+        "DAZN Deutsch Konferenz",
+        "RTS 2 Suisse HD",
+        "SRF Zwei Schweiz HD"
+      ],
+      "commentators": [
+        "kurtogen"
+      ],
+      "match_url": "https://icdb.tv/match/338351-Borussia-Dortmund-v-Inter-Milan"
+    },
+    {
+      "title": "LASK Linz v Fenerbahçe",
+      "teams": [
+        "LASK Linz",
+        "Fenerbahçe"
+      ],
+      "date": "09/12/2026",
+      "time": "20:00",
+      "tournament": "UEFA Champions League",
+      "channels": [
+        "DAZN Deutsch ($/geo/R)",
+        "DAZN Deutsch Konferenz"
+      ],
+      "commentators": [
+        "kurtogen"
+      ],
+      "match_url": "https://icdb.tv/match/338350-LASK-Linz-v-Fenerbahe"
     },
     {
       "title": "Lens v Bodø/Glimt",
@@ -67,11 +110,14 @@
       "time": "20:00",
       "tournament": "UEFA Champions League",
       "channels": [
+        "Canal+ Live 3 France HD",
         "Canal+ Sport France HD",
-        "Canal+ Live 3 France HD"
+        "DAZN Deutsch ($/geo/R)",
+        "DAZN Deutsch Konferenz"
       ],
       "commentators": [
-        "Cr17"
+        "Cr17",
+        "kurtogen"
       ],
       "match_url": "https://icdb.tv/match/338349-Lens-v-BodGlimt"
     },
@@ -85,12 +131,17 @@
       "time": "20:00",
       "tournament": "UEFA Champions League",
       "channels": [
-        "World Feed",
         "BBC (highlights)",
-        "HBO Max (uk only) [$/geo/R]"
+        "DAZN Deutsch ($/geo/R)",
+        "DAZN Deutsch Konferenz",
+        "HBO Max (uk only) [$/geo/R]",
+        "TNT Sports 6 HD (UK)",
+        "World Feed"
       ],
       "commentators": [
-        "Crowe24"
+        "Crowe24",
+        "ImpactPlayaz",
+        "kurtogen"
       ],
       "match_url": "https://icdb.tv/match/338347-PSV-Eindhoven-v-Atltico-Madrid"
     },
@@ -104,11 +155,14 @@
       "time": "20:00",
       "tournament": "UEFA Champions League",
       "channels": [
+        "Canal+ Foot HD",
         "Canal+ Live 2 France HD",
-        "Canal+ Foot HD"
+        "DAZN Deutsch ($/geo/R)",
+        "DAZN Deutsch Konferenz"
       ],
       "commentators": [
-        "Cr17"
+        "Cr17",
+        "kurtogen"
       ],
       "match_url": "https://icdb.tv/match/338346-Stuttgart-v-Lille"
     },
@@ -122,6 +176,8 @@
       "time": "20:00",
       "tournament": "UEFA Champions League",
       "channels": [
+        "DAZN Deutsch ($/geo/R)",
+        "DAZN Deutsch Konferenz",
         "FlashScore App",
         "HBO Max (uk only) [$/geo/R]",
         "TNT Sports (highlights)",
@@ -131,7 +187,8 @@
       ],
       "commentators": [
         "Crowe24",
-        "apltle12"
+        "apltle12",
+        "kurtogen"
       ],
       "match_url": "https://icdb.tv/match/337590-Liverpool-v-FC-Porto"
     },
@@ -145,22 +202,363 @@
       "time": "20:00",
       "tournament": "Spanish La Liga (Primera)",
       "channels": [
-        "beIN Sports MENA 5 HD",
-        "World Feed",
-        "DAZN Schweiz [$] (geo/R)",
         "** ABANDONED **",
-        "LaLiga TV International HD",
-        "Premier Sports Player UK (£/geo/R)",
+        "DAZN Italia ($/geo/R)",
         "Disney+ Danmark ($/geo/R)",
-        "DAZN Deutsch ($/geo/R)"
+        "LaLiga TV International HD",
+        "Premier Sports 1 HD",
+        "Premier Sports Player UK (£/geo/R)",
+        "World Feed",
+        "beIN Sports MENA 5 HD"
       ],
       "commentators": [
+        "Guest-SC",
         "ImpactPlayaz",
         "Vallis",
-        "kurtogen",
         "ysscores"
       ],
       "match_url": "https://icdb.tv/match/328798-Rayo-Vallecano-v-Athletic-Bilbao"
+    },
+    {
+      "title": "Lincoln City v Stoke City",
+      "teams": [
+        "Lincoln City",
+        "Stoke City"
+      ],
+      "date": "09/12/2026",
+      "time": "19:45",
+      "tournament": "English Championship",
+      "channels": [
+        "Soccer Special"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/338344-Lincoln-City-v-Stoke-City"
+    },
+    {
+      "title": "Sky Soccer Special",
+      "date": "09/12/2026",
+      "time": "19:00",
+      "tournament": "British Football",
+      "channels": [
+        "Sky Sports News / HD",
+        "Soccer Special"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/340250-Sky-Soccer-Special"
+    },
+    {
+      "title": "Arezzo v Cesena",
+      "teams": [
+        "Arezzo",
+        "Cesena"
+      ],
+      "date": "09/12/2026",
+      "time": "19:00",
+      "tournament": "Italian Serie BKT",
+      "channels": [
+        "DAZN Italia ($/geo/R)",
+        "Zona Gol Serie B - DAZN Italia"
+      ],
+      "commentators": [
+        "Guest-SC"
+      ],
+      "match_url": "https://icdb.tv/match/338738-Arezzo-v-Cesena"
+    },
+    {
+      "title": "- DAZN IT - v - ZONA SERIE B -",
+      "teams": [
+        "- DAZN IT -",
+        "- ZONA SERIE B -"
+      ],
+      "date": "09/12/2026",
+      "time": "18:55",
+      "tournament": "Italian Serie BKT",
+      "channels": [
+        "DAZN Italia ($/geo/R)",
+        "Zona Gol Serie B - DAZN Italia"
+      ],
+      "commentators": [
+        "Guest-SC"
+      ],
+      "match_url": "https://icdb.tv/match/340252-DAZN-IT-v-ZONA-SERIE-B"
+    },
+    {
+      "title": "Hellas Verona v Avellino",
+      "teams": [
+        "Hellas Verona",
+        "Avellino"
+      ],
+      "date": "09/12/2026",
+      "time": "18:00",
+      "tournament": "Italian Serie BKT",
+      "channels": [
+        "DAZN Italia ($/geo/R)"
+      ],
+      "commentators": [
+        "Guest-SC"
+      ],
+      "match_url": "https://icdb.tv/match/338732-Hellas-Verona-v-Avellino"
+    },
+    {
+      "title": "- DAZN DE - v - KONFERENZ -",
+      "teams": [
+        "- DAZN DE -",
+        "- KONFERENZ -"
+      ],
+      "date": "09/12/2026",
+      "time": "17:45",
+      "tournament": "UEFA Champions League",
+      "channels": [
+        "DAZN Deutsch ($/geo/R)"
+      ],
+      "commentators": [
+        "kurtogen"
+      ],
+      "match_url": "https://icdb.tv/match/340255-DAZN-DE-v-KONFERENZ"
+    },
+    {
+      "title": "Real Betis v Como 1907",
+      "teams": [
+        "Real Betis",
+        "Como 1907"
+      ],
+      "date": "09/12/2026",
+      "time": "17:45",
+      "tournament": "UEFA Champions League",
+      "channels": [
+        "Como TV ($/geo/R)",
+        "DAZN 1 Bar Deutsch HD",
+        "DAZN Deutsch ($/geo/R)",
+        "DAZN Deutsch Konferenz",
+        "HBO Max (uk only) [$/geo/R]",
+        "TNT Sports 3 HD (UK)"
+      ],
+      "commentators": [
+        "ImpactPlayaz",
+        "Mikhail17",
+        "kurtogen"
+      ],
+      "match_url": "https://icdb.tv/match/338340-Real-Betis-v-Como-1907"
+    },
+    {
+      "title": "Slovan Bratislava v Shakhtar Donetsk",
+      "teams": [
+        "Slovan Bratislava",
+        "Shakhtar Donetsk"
+      ],
+      "date": "09/12/2026",
+      "time": "17:45",
+      "tournament": "UEFA Champions League",
+      "channels": [
+        "DAZN Deutsch ($/geo/R)",
+        "DAZN Deutsch Konferenz"
+      ],
+      "commentators": [
+        "kurtogen"
+      ],
+      "match_url": "https://icdb.tv/match/338339-Slovan-Bratislava-v-Shakhtar-Donetsk"
+    },
+    {
+      "title": "Palmeiras v Toluca",
+      "teams": [
+        "Palmeiras",
+        "Toluca"
+      ],
+      "date": "09/12/2026",
+      "time": "17:00",
+      "tournament": "FIFA Intercontinental Cup",
+      "channels": [
+        "DAZN Italia ($/geo/R)",
+        "GE TV",
+        "SporTV Brazil HD",
+        "TV Globo",
+        "globoplay"
+      ],
+      "commentators": [
+        "Guest-SC",
+        "luca80sp"
+      ],
+      "match_url": "https://icdb.tv/match/340251-Palmeiras-v-Toluca"
+    },
+    {
+      "title": "Millonarios v Deportivo Cali",
+      "teams": [
+        "Millonarios",
+        "Deportivo Cali"
+      ],
+      "date": "09/12/2026",
+      "time": "01:15",
+      "tournament": "Colombian Primera A",
+      "channels": [
+        "Win+ Fútbol (Colombia)"
+      ],
+      "commentators": [
+        "luca80sp"
+      ],
+      "match_url": "https://icdb.tv/match/340267-Millonarios-v-Deportivo-Cali"
+    },
+    {
+      "title": "America Cali v Bucaramanga",
+      "teams": [
+        "America Cali",
+        "Bucaramanga"
+      ],
+      "date": "09/12/2026",
+      "time": "01:15",
+      "tournament": "Colombian Primera A",
+      "channels": [
+        "Win Sports"
+      ],
+      "commentators": [
+        "luca80sp"
+      ],
+      "match_url": "https://icdb.tv/match/340266-America-Cali-v-Bucaramanga"
+    },
+    {
+      "title": "Universitario v Alianza Lima",
+      "teams": [
+        "Universitario",
+        "Alianza Lima"
+      ],
+      "date": "08/12/2026",
+      "time": "23:00",
+      "tournament": "Peruvian Liga 1",
+      "channels": [
+        "L1Max (Peru)"
+      ],
+      "commentators": [
+        "luca80sp"
+      ],
+      "match_url": "https://icdb.tv/match/340254-Universitario-v-Alianza-Lima"
+    },
+    {
+      "title": "Real Cartagena v Envigado",
+      "teams": [
+        "Real Cartagena",
+        "Envigado"
+      ],
+      "date": "08/12/2026",
+      "time": "22:45",
+      "tournament": "Colombian Categoría Primera B",
+      "channels": [
+        "Win Sports",
+        "Win+ Fútbol (Colombia)"
+      ],
+      "commentators": [
+        "luca80sp"
+      ],
+      "match_url": "https://icdb.tv/match/340265-Real-Cartagena-v-Envigado"
+    },
+    {
+      "title": "- Blue Sport CH - Champions League Konferenz",
+      "date": "08/12/2026",
+      "time": "20:00",
+      "tournament": "UEFA Champions League",
+      "channels": [
+        "Blue Sport 8 Live HD"
+      ],
+      "commentators": [
+        "Johnny17"
+      ],
+      "match_url": "https://icdb.tv/match/340269-Blue-Sport-CH-Champions-League-Konferenz"
+    },
+    {
+      "title": "Birmingham City v Watford",
+      "teams": [
+        "Birmingham City",
+        "Watford"
+      ],
+      "date": "08/12/2026",
+      "time": "20:00",
+      "tournament": "English Championship",
+      "channels": [
+        "ITV English Football League Highlights",
+        "Sky Sports (highlights)",
+        "Sky Sports+ [via APP]",
+        "Soccer Special"
+      ],
+      "commentators": [
+        "Crowe24",
+        "SonnyCorry"
+      ],
+      "match_url": "https://icdb.tv/match/338222-Birmingham-City-v-Watford"
+    },
+    {
+      "title": "West Ham United v Middlesbrough",
+      "teams": [
+        "West Ham United",
+        "Middlesbrough"
+      ],
+      "date": "08/12/2026",
+      "time": "20:00",
+      "tournament": "English Championship",
+      "channels": [
+        "BBC RADIO 5 LIVE",
+        "BBC Radio London (FM)",
+        "ITV English Football League Highlights",
+        "Paramount+ USA ($/geo/R)",
+        "Sky Sports (highlights)",
+        "Sky Sports Football HD",
+        "Sky Sports Main Event HD",
+        "Sky Sports Main Event UHD",
+        "Sky Sports News / HD",
+        "Soccer Special",
+        "World Feed",
+        "beIN Connect Australia",
+        "beIN Sports MENA English 2 HD",
+        "talkSPORT"
+      ],
+      "commentators": [
+        "AnthonyB94",
+        "Crowe24",
+        "HWP",
+        "M7",
+        "Mikhail17",
+        "SonnyCorry",
+        "apltle12"
+      ],
+      "match_url": "https://icdb.tv/match/338221-West-Ham-United-v-Middlesbrough"
+    },
+    {
+      "title": "AEK Athens v Galatasaray",
+      "teams": [
+        "AEK Athens",
+        "Galatasaray"
+      ],
+      "date": "08/12/2026",
+      "time": "20:00",
+      "tournament": "UEFA Champions League",
+      "channels": [
+        "BBC RADIO 5 LIVE",
+        "Blue Sport 6 Live HD",
+        "DAZN Canada ($/geo/R)",
+        "DAZN Deutsch ($/geo/R)",
+        "DAZN Deutsch Konferenz",
+        "Flashscore Konferenz",
+        "HBO Max (uk only) [$/geo/R]",
+        "Paramount+ USA ($/geo/R)",
+        "SonyLIV ($/geo/R)",
+        "Stan Sport Australia ($/geo/R)",
+        "SuperSport Extra HD",
+        "TNT Sports (highlights)",
+        "TNT Sports 7 HD (UK)",
+        "TSN Malta 2 HD",
+        "World Feed"
+      ],
+      "commentators": [
+        "AndyRoo_0860",
+        "Crowe24",
+        "HWP",
+        "Johnny17",
+        "Mikhail17",
+        "ethanh05",
+        "kurtogen"
+      ],
+      "match_url": "https://icdb.tv/match/338220-AEK-Athens-v-Galatasaray"
     },
     {
       "title": "Aston Villa v Paris St Germain",
@@ -172,24 +570,40 @@
       "time": "20:00",
       "tournament": "UEFA Champions League",
       "channels": [
+        "Stan Sport Australia ($/geo/R)",
+        "SuperSport MáXimo 3A HD",
+        "FlashScore App",
+        "TSN Malta 4 HD",
+        "World Feed",
+        "talkSPORT",
         "BBC *RED Button HD",
-        "BBC iPlayer (geo/R)",
+        "FlashScore (audio)",
         "BBC RADIO 5 LIVE",
-        "BBC Final Score",
+        "SuperSport PSL HD",
         "BBC Sounds APP",
-        "Canal+ Live 1 France HD",
+        "Flashscore Konferenz",
+        "FlashScore Poland",
+        "Sony Sports TEN 5 India HD",
+        "BBC iPlayer (geo/R)",
+        "Paramount+ USA ($/geo/R)",
+        "DAZN Canada ($/geo/R)",
         "Canal+ Foot HD",
-        "TNT Sports 1 HD (UK)",
-        "TNT Sports Ultimate 4K (UK)",
-        "TNT Sports (highlights)",
-        "BBC Sport Online (Audio)",
-        "HBO Max (uk only) [$/geo/R]",
-        "FlashScore App"
+        "DAZN Deutsch ($/geo/R)",
+        "YouTube: TNT Sports Brasil and14more channels"
       ],
       "commentators": [
+        "AndyRoo_0860",
+        "AnthonyB94",
         "Cr17",
         "Crowe24",
-        "apltle12"
+        "ImpactPlayaz",
+        "Johnny17",
+        "Mikhail17",
+        "ZC2020",
+        "apltle12",
+        "ethanh05",
+        "kurtogen",
+        "luca80sp"
       ],
       "match_url": "https://icdb.tv/match/338219-Aston-Villa-v-Paris-St-Germain"
     },
@@ -203,18 +617,38 @@
       "time": "20:00",
       "tournament": "UEFA Champions League",
       "channels": [
-        "talkSPORT 2",
-        "Amazon Prime UK [$]",
-        "talkSPORT App",
-        "City+",
+        "Sport 24 At Sea HD",
+        "BBC RADIO 5 LIVE",
+        "TSN Malta 5 HD",
+        "FlashScore (audio)",
+        "SuperSport Football Plus HD",
+        "TNT Sports (highlights)",
         "Recast: Manchester City [$]",
-        "YouTube: Man City",
+        "DAZN Deutsch Konferenz",
+        "Flashscore UK",
+        "talkSPORT App",
         "FlashScore App",
-        "Amazon Prime Video Sport UK (Highlights)"
+        "HBO Max Brasil [geo/r] [$]",
+        "talkSPORT 2",
+        "Sony Sports TEN 3 India HD",
+        "Paramount+ USA ($/geo/R)",
+        "Blue Sport D 1 HD",
+        "Sony Sports TEN 2 India HD",
+        "DAZN Deutsch ($/geo/R)",
+        "SBT (Brazil)",
+        "TNT (brazil) and16more channels"
       ],
       "commentators": [
+        "AndyRoo_0860",
         "Crowe24",
-        "apltle12"
+        "ImpactPlayaz",
+        "Johnny17",
+        "Mikhail17",
+        "SYLVESTRE",
+        "apltle12",
+        "ethanh05",
+        "kurtogen",
+        "luca80sp"
       ],
       "match_url": "https://icdb.tv/match/338218-Barcelona-v-Manchester-City"
     },
@@ -228,10 +662,34 @@
       "time": "20:00",
       "tournament": "UEFA Champions League",
       "channels": [
+        "BBC RADIO 5 LIVE",
+        "Canal+ Live 3 France HD",
+        "DAZN Canada ($/geo/R)",
+        "FlashScore (audio)",
+        "FlashScore Poland",
+        "Flashscore Konferenz",
+        "Flashscore UK",
+        "HBO Max (uk only) [$/geo/R]",
+        "Paramount+ USA ($/geo/R)",
+        "Prime Video Deutsch [$]",
+        "SonyLIV ($/geo/R)",
+        "Stan Sport Australia ($/geo/R)",
+        "SuperSport Football HD",
+        "TNT Sports (highlights)",
+        "TNT Sports 4 HD (UK)",
+        "TNT Sports 9 HD (UK)",
+        "TNT Sports Goals Show Xtra",
+        "TSN Malta 6 HD",
         "World Feed"
       ],
       "commentators": [
-        "Crowe24"
+        "AndyRoo_0860",
+        "Cr17",
+        "Crowe24",
+        "Mikhail17",
+        "apltle12",
+        "ethanh05",
+        "kurtogen"
       ],
       "match_url": "https://icdb.tv/match/338217-Bayern-Munich-v-Slavia-Prague"
     },
@@ -245,18 +703,179 @@
       "time": "20:00",
       "tournament": "UEFA Champions League",
       "channels": [
-        "talkSPORT",
-        "talkSPORT App",
-        "TNT Sports 2 HD (UK)",
+        "Premier Sports 1 HD (ROI only)",
         "TNT Sports (highlights)",
+        "FlashScore Poland",
+        "BBC RADIO 5 LIVE",
+        "FlashScore App",
+        "Paramount+ USA ($/geo/R)",
+        "DAZN Deutsch ($/geo/R)",
+        "MUTV / HD (radio commentary)",
+        "TNT Sports Goals Show Xtra",
+        "SuperSport MáXimo 2A HD",
+        "Virgin Media Two / HD (Highlights)",
+        "SuperSport Premier League HD",
+        "Vidio",
+        "Sony Sports TEN 1 India HD",
+        "Stan Sport Australia ($/geo/R)",
+        "DAZN Canada ($/geo/R)",
+        "HBO Max Brasil [geo/r] [$]",
+        "Space (Brazil)",
+        "MUTV / HD (highlights)",
+        "DAZN Deutsch Konferenz and12more channels"
+      ],
+      "commentators": [
+        "AndyRoo_0860",
+        "AnthonyB94",
+        "Crowe24",
+        "ImpactPlayaz",
+        "Mikhail17",
+        "apltle12",
+        "ethanh05",
+        "kurtogen",
+        "luca80sp"
+      ],
+      "match_url": "https://icdb.tv/match/338216-Manchester-United-v-RB-Leipzig"
+    },
+    {
+      "title": "Napoli v Club Brugge",
+      "teams": [
+        "Napoli",
+        "Club Brugge"
+      ],
+      "date": "08/12/2026",
+      "time": "20:00",
+      "tournament": "UEFA Champions League",
+      "channels": [
+        "BBC RADIO 5 LIVE",
+        "DAZN Canada ($/geo/R)",
+        "DAZN Deutsch ($/geo/R)",
+        "DAZN Deutsch Konferenz",
+        "Flashscore Konferenz",
         "HBO Max (uk only) [$/geo/R]",
-        "FlashScore App"
+        "Paramount+ USA ($/geo/R)",
+        "SonyLIV ($/geo/R)",
+        "Stan Sport Australia ($/geo/R)",
+        "SuperSport LaLiga HD",
+        "TNT Sports (highlights)",
+        "TNT Sports 6 HD (UK)",
+        "TSN Malta 8 HD",
+        "World Feed"
       ],
       "commentators": [
         "Crowe24",
+        "HWP",
+        "Mikhail17",
+        "ethanh05",
+        "kurtogen"
+      ],
+      "match_url": "https://icdb.tv/match/338215-Napoli-v-Club-Brugge"
+    },
+    {
+      "title": "Roma v Sporting Lisbon",
+      "teams": [
+        "Roma",
+        "Sporting Lisbon"
+      ],
+      "date": "08/12/2026",
+      "time": "20:00",
+      "tournament": "UEFA Champions League",
+      "channels": [
+        "BBC (highlights)",
+        "BBC Match of the Day",
+        "BBC RADIO 5 LIVE",
+        "Blue Sport 4 Live HD",
+        "DAZN Canada ($/geo/R)",
+        "DAZN Deutsch ($/geo/R)",
+        "DAZN Deutsch Konferenz",
+        "Flashscore Konferenz",
+        "HBO Max (uk only) [$/geo/R]",
+        "Paramount+ USA ($/geo/R)",
+        "SonyLIV ($/geo/R)",
+        "Stan Sport Australia ($/geo/R)",
+        "SuperSport Kickoff HD",
+        "SuperSport MáXimo 360",
+        "TNT Sports (highlights)",
+        "TNT Sports 5 HD (UK)",
+        "TSN Malta 3 HD",
+        "World Feed"
+      ],
+      "commentators": [
+        "AndyRoo_0860",
+        "Crowe24",
+        "HWP",
+        "Johnny17",
+        "Mikhail17",
+        "ethanh05",
+        "kurtogen"
+      ],
+      "match_url": "https://icdb.tv/match/338214-Roma-v-Sporting-Lisbon"
+    },
+    {
+      "title": "Horsham v Torquay United",
+      "teams": [
+        "Horsham",
+        "Torquay United"
+      ],
+      "date": "08/12/2026",
+      "time": "19:45",
+      "tournament": "English National League South",
+      "channels": [
+        "BBC Radio Devon",
+        "BBC Sounds APP",
+        "BBC Sport Online (Audio)"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/340273-Horsham-v-Torquay-United"
+    },
+    {
+      "title": "Blackburn Rovers v Norwich City",
+      "teams": [
+        "Blackburn Rovers",
+        "Norwich City"
+      ],
+      "date": "08/12/2026",
+      "time": "19:45",
+      "tournament": "English Championship",
+      "channels": [
+        "BBC Radio Lancashire",
+        "ITV English Football League Highlights",
+        "Sky Sports (highlights)",
+        "Sky Sports+ [via APP]",
+        "Soccer Special"
+      ],
+      "commentators": [
+        "AnthonyB94",
+        "Crowe24",
+        "HWP"
+      ],
+      "match_url": "https://icdb.tv/match/338210-Blackburn-Rovers-v-Norwich-City"
+    },
+    {
+      "title": "Millwall v Sheffield United",
+      "teams": [
+        "Millwall",
+        "Sheffield United"
+      ],
+      "date": "08/12/2026",
+      "time": "19:45",
+      "tournament": "English Championship",
+      "channels": [
+        "BBC Radio Sheffield",
+        "ITV English Football League Highlights",
+        "Sky Sports (highlights)",
+        "Sky Sports+ [via APP]",
+        "Soccer Special"
+      ],
+      "commentators": [
+        "Crowe24",
+        "HWP",
+        "SonnyCorry",
         "apltle12"
       ],
-      "match_url": "https://icdb.tv/match/338216-Manchester-United-v-RB-Leipzig"
+      "match_url": "https://icdb.tv/match/338209-Millwall-v-Sheffield-United"
     },
     {
       "title": "Queens Park Rangers v Wolves",
@@ -268,13 +887,112 @@
       "time": "19:45",
       "tournament": "English Championship",
       "channels": [
-        "Wolves TV ($/geo/R)",
-        "Wolves App (English)"
+        "BBC RADIO 5 LIVE",
+        "ITV English Football League Highlights",
+        "QPR+",
+        "Sky Sports (highlights)",
+        "Sky Sports+ [via APP]",
+        "Soccer Special",
+        "Wolves App (English)",
+        "Wolves TV ($/geo/R)"
       ],
       "commentators": [
-        "Crowe24"
+        "AnthonyB94",
+        "Crowe24",
+        "HWP",
+        "SonnyCorry"
       ],
       "match_url": "https://icdb.tv/match/338208-Queens-Park-Rangers-v-Wolves"
+    },
+    {
+      "title": "Swansea City v Bolton Wanderers",
+      "teams": [
+        "Swansea City",
+        "Bolton Wanderers"
+      ],
+      "date": "08/12/2026",
+      "time": "19:45",
+      "tournament": "English Championship",
+      "channels": [
+        "BBC Radio Manchester",
+        "Bolton FM",
+        "ITV English Football League Highlights",
+        "Sky Sports (highlights)",
+        "Sky Sports+ [via APP]",
+        "Soccer Special",
+        "Wanderers TV (Bolton Wanderers)"
+      ],
+      "commentators": [
+        "AnthonyB94",
+        "Crowe24",
+        "HWP",
+        "SonnyCorry"
+      ],
+      "match_url": "https://icdb.tv/match/338207-Swansea-City-v-Bolton-Wanderers"
+    },
+    {
+      "title": "West Bromwich Albion v Cardiff City",
+      "teams": [
+        "West Bromwich Albion",
+        "Cardiff City"
+      ],
+      "date": "08/12/2026",
+      "time": "19:45",
+      "tournament": "English Championship",
+      "channels": [
+        "BBC RADIO 5 LIVE",
+        "BBC Radio WM",
+        "ITV English Football League Highlights",
+        "Sky Sports (highlights)",
+        "Sky Sports+ Channel",
+        "Sky Sports+ [via APP]",
+        "Soccer Special"
+      ],
+      "commentators": [
+        "AnthonyB94",
+        "Crowe24",
+        "HWP",
+        "SonnyCorry"
+      ],
+      "match_url": "https://icdb.tv/match/338206-West-Bromwich-Albion-v-Cardiff-City"
+    },
+    {
+      "title": "Wrexham v Charlton Athletic",
+      "teams": [
+        "Wrexham",
+        "Charlton Athletic"
+      ],
+      "date": "08/12/2026",
+      "time": "19:45",
+      "tournament": "English Championship",
+      "channels": [
+        "BBC Radio London",
+        "ITV English Football League Highlights",
+        "Sky Sports (highlights)",
+        "Sky Sports+ [via APP]",
+        "Soccer Special"
+      ],
+      "commentators": [
+        "Crowe24",
+        "HWP",
+        "SonnyCorry"
+      ],
+      "match_url": "https://icdb.tv/match/338205-Wrexham-v-Charlton-Athletic"
+    },
+    {
+      "title": "TNT Goals Show Xtra",
+      "date": "08/12/2026",
+      "time": "19:30",
+      "tournament": "UEFA Champions League",
+      "channels": [
+        "HBO Max (uk only) [$/geo/R]",
+        "TNT Sports 3 HD (UK)",
+        "TNT Sports Goals Show Xtra"
+      ],
+      "commentators": [
+        "AndyRoo_0860"
+      ],
+      "match_url": "https://icdb.tv/match/340270-TNT-Goals-Show-Xtra"
     },
     {
       "title": "Sky Soccer Special",
@@ -289,6 +1007,23 @@
         "SonnyCorry"
       ],
       "match_url": "https://icdb.tv/match/340094-Sky-Soccer-Special"
+    },
+    {
+      "title": "Stevenage v Gillingham",
+      "teams": [
+        "Stevenage",
+        "Gillingham"
+      ],
+      "date": "08/12/2026",
+      "time": "19:00",
+      "tournament": "English League Trophy",
+      "channels": [
+        "Sky Sports+ [via APP]"
+      ],
+      "commentators": [
+        "AndyRoo_0860"
+      ],
+      "match_url": "https://icdb.tv/match/339413-Stevenage-v-Gillingham"
     },
     {
       "title": "Stockport County v Port Vale",
@@ -306,6 +1041,295 @@
         "Crowe24"
       ],
       "match_url": "https://icdb.tv/match/339412-Stockport-County-v-Port-Vale"
+    },
+    {
+      "title": "Chesterfield v Oldham Athletic",
+      "teams": [
+        "Chesterfield",
+        "Oldham Athletic"
+      ],
+      "date": "08/12/2026",
+      "time": "19:00",
+      "tournament": "English League Trophy",
+      "channels": [
+        "BBC Radio Sheffield"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/339409-Chesterfield-v-Oldham-Athletic"
+    },
+    {
+      "title": "Wigan Athletic v Doncaster Rovers",
+      "teams": [
+        "Wigan Athletic",
+        "Doncaster Rovers"
+      ],
+      "date": "08/12/2026",
+      "time": "19:00",
+      "tournament": "English League Trophy",
+      "channels": [
+        "BBC Radio Sheffield",
+        "Rovers+"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/339407-Wigan-Athletic-v-Doncaster-Rovers"
+    },
+    {
+      "title": "Sampdoria v Modena",
+      "teams": [
+        "Sampdoria",
+        "Modena"
+      ],
+      "date": "08/12/2026",
+      "time": "18:30",
+      "tournament": "Italian Serie BKT",
+      "channels": [
+        "DAZN Italia ($/geo/R)"
+      ],
+      "commentators": [
+        "Guest-SC"
+      ],
+      "match_url": "https://icdb.tv/match/338733-Sampdoria-v-Modena"
+    },
+    {
+      "title": "Al Ahli v Shabab Al Ahli",
+      "teams": [
+        "Al Ahli",
+        "Shabab Al Ahli"
+      ],
+      "date": "08/12/2026",
+      "time": "18:15",
+      "tournament": "AFC Champions League Elite",
+      "channels": [
+        "World Feed",
+        "Azam Sports 2 HD",
+        "YouTube: The AFC Hub",
+        "Paramount+ AUS ($/geo/R)",
+        "Astro GO (geo/R)",
+        "Astro Football HD",
+        "FanCode ($/geo/R)",
+        "AFC (Asian Football Confederation) (Highlights)"
+      ],
+      "commentators": [
+        "HWP",
+        "Mikhail17"
+      ],
+      "match_url": "https://icdb.tv/match/338204-Al-Ahli-v-Shabab-Al-Ahli"
+    },
+    {
+      "title": "- DAZN DE - v - KONFERENZ -",
+      "teams": [
+        "- DAZN DE -",
+        "- KONFERENZ -"
+      ],
+      "date": "08/12/2026",
+      "time": "17:45",
+      "tournament": "UEFA Champions League",
+      "channels": [
+        "DAZN Deutsch ($/geo/R)"
+      ],
+      "commentators": [
+        "kurtogen"
+      ],
+      "match_url": "https://icdb.tv/match/340253-DAZN-DE-v-KONFERENZ"
+    },
+    {
+      "title": "Viking v Feyenoord",
+      "teams": [
+        "Viking",
+        "Feyenoord"
+      ],
+      "date": "08/12/2026",
+      "time": "17:45",
+      "tournament": "UEFA Champions League",
+      "channels": [
+        "Stan Sport Australia ($/geo/R)",
+        "DAZN Deutsch Konferenz",
+        "World Feed",
+        "Paramount+ USA ($/geo/R)",
+        "HBO Max (uk only) [$/geo/R]",
+        "Vidio",
+        "beIN Sports MENA English 1 HD",
+        "SuperSport Premier League HD",
+        "TNT Sports (highlights)",
+        "FlashScore",
+        "DAZN Canada ($/geo/R)",
+        "Sony Sports TEN 2 India HD",
+        "HBO Max Brasil [geo/r] [$]",
+        "TNT Sports 4 HD (UK)",
+        "DAZN Deutsch ($/geo/R)",
+        "SuperSport MáXimo 2A HD",
+        "TSN Malta 6 HD",
+        "Sony Sports TEN 1 India HD",
+        "TNT Sports 8 HD (UK)",
+        "Space (Brazil) and1more channels"
+      ],
+      "commentators": [
+        "AndyRoo_0860",
+        "Crowe24",
+        "Mikhail17",
+        "apltle12",
+        "kurtogen",
+        "luca80sp"
+      ],
+      "match_url": "https://icdb.tv/match/338200-Viking-v-Feyenoord"
+    },
+    {
+      "title": "Villarreal v Sabah",
+      "teams": [
+        "Villarreal",
+        "Sabah"
+      ],
+      "date": "08/12/2026",
+      "time": "17:45",
+      "tournament": "UEFA Champions League",
+      "channels": [
+        "Paramount+ USA ($/geo/R)",
+        "Stan Sport Australia ($/geo/R)",
+        "TNT Sports (highlights)",
+        "DAZN Canada ($/geo/R)",
+        "SuperSport Football Plus HD",
+        "TSN Malta 7 HD",
+        "Virgin Media Play (geo/R)",
+        "Sony Sports TEN 2 India HD",
+        "HBO Max Brasil [geo/r] [$]",
+        "SuperSport Grandstand HD",
+        "SuperSport MáXimo 1 HD",
+        "beIN Sports MENA English 2 HD",
+        "TNT Sports 4 HD (UK)",
+        "DAZN Deutsch ($/geo/R)",
+        "Virgin Media Two HD",
+        "DAZN Deutsch Konferenz",
+        "World Feed",
+        "Blue Sport 10 Live HD",
+        "FlashScore App",
+        "HBO Max (uk only) [$/geo/R] and2more channels"
+      ],
+      "commentators": [
+        "AndyRoo_0860",
+        "Crowe24",
+        "ImpactPlayaz",
+        "Johnny17",
+        "Mikhail17",
+        "apltle12",
+        "kurtogen",
+        "luca80sp"
+      ],
+      "match_url": "https://icdb.tv/match/338199-Villarreal-v-Sabah"
+    },
+    {
+      "title": "Barcelona v Espanyol",
+      "teams": [
+        "Barcelona",
+        "Espanyol"
+      ],
+      "date": "08/12/2026",
+      "time": "17:00",
+      "tournament": "Spanish Liga F Femenino",
+      "channels": [
+        "TV3 Catalunya HD",
+        "RTVE Play ($/geo/R)",
+        "DAZN España ($/geo/R)",
+        "Teledeporte España",
+        "3Cat (geo/R)",
+        "RTVE La 2Cat"
+      ],
+      "commentators": [
+        "ImpactPlayaz"
+      ],
+      "match_url": "https://icdb.tv/match/340104-Barcelona-v-Espanyol"
+    },
+    {
+      "title": "Ascoli v Juve Stabia",
+      "teams": [
+        "Ascoli",
+        "Juve Stabia"
+      ],
+      "date": "08/12/2026",
+      "time": "16:15",
+      "tournament": "Italian Serie BKT",
+      "channels": [
+        "DAZN Italia ($/geo/R)",
+        "DAZN Free Italia (geo/r)"
+      ],
+      "commentators": [
+        "Guest-SC"
+      ],
+      "match_url": "https://icdb.tv/match/338735-Ascoli-v-Juve-Stabia"
+    },
+    {
+      "title": "Al Shorta v East Bengal",
+      "teams": [
+        "Al Shorta",
+        "East Bengal"
+      ],
+      "date": "08/12/2026",
+      "time": "16:00",
+      "tournament": "AFC Champions League 2",
+      "channels": [
+        "World Feed",
+        "YouTube: The AFC Hub"
+      ],
+      "commentators": [
+        "HWP"
+      ],
+      "match_url": "https://icdb.tv/match/339533-Al-Shorta-v-East-Bengal"
+    },
+    {
+      "title": "Al Gharafa v Al Nassr",
+      "teams": [
+        "Al Gharafa",
+        "Al Nassr"
+      ],
+      "date": "08/12/2026",
+      "time": "16:00",
+      "tournament": "AFC Champions League Elite",
+      "channels": [
+        "Sport 24 At Sea HD",
+        "Sportdigital 1+ Deutsch HD",
+        "World Feed",
+        "Astro Grandstand HD",
+        "Azam Sports 2 HD",
+        "YouTube: The AFC Hub",
+        "Paramount+ AUS ($/geo/R)",
+        "Astro GO (geo/R)",
+        "FanCode ($/geo/R)",
+        "Sport 24 In Flight HD",
+        "AFC (Asian Football Confederation) (Highlights)"
+      ],
+      "commentators": [
+        "HWP",
+        "Mikhail17",
+        "apltle12",
+        "kurtogen"
+      ],
+      "match_url": "https://icdb.tv/match/338198-Al-Gharafa-v-Al-Nassr"
+    },
+    {
+      "title": "Bayern Munich U-19 v Slavia Prague U-19",
+      "teams": [
+        "Bayern Munich U-19",
+        "Slavia Prague U-19"
+      ],
+      "date": "08/12/2026",
+      "time": "15:00",
+      "tournament": "UEFA Youth League (U-19)",
+      "channels": [
+        "DAZN 1 Bar Deutsch HD",
+        "World Feed",
+        "beIN Sports MENA English 2 HD",
+        "DAZN Deutsch ($/geo/R)",
+        "YouTube: TNT Sports Brasil"
+      ],
+      "commentators": [
+        "HWP",
+        "kurtogen",
+        "luca80sp"
+      ],
+      "match_url": "https://icdb.tv/match/338742-Bayern-Munich-U19-v-Slavia-Prague-U19"
     },
     {
       "title": "AC Carpi v Cittadella",
@@ -326,6 +1350,97 @@
       "match_url": "https://icdb.tv/match/340089-AC-Carpi-v-Cittadella"
     },
     {
+      "title": "LR Vicenza v Mantova",
+      "teams": [
+        "LR Vicenza",
+        "Mantova"
+      ],
+      "date": "08/12/2026",
+      "time": "14:00",
+      "tournament": "Italian Serie BKT",
+      "channels": [
+        "World Feed",
+        "DAZN Italia ($/geo/R)"
+      ],
+      "commentators": [
+        "Guest-SC",
+        "HWP"
+      ],
+      "match_url": "https://icdb.tv/match/338740-LR-Vicenza-v-Mantova"
+    },
+    {
+      "title": "Carrarese v Pisa",
+      "teams": [
+        "Carrarese",
+        "Pisa"
+      ],
+      "date": "08/12/2026",
+      "time": "14:00",
+      "tournament": "Italian Serie BKT",
+      "channels": [
+        "DAZN Italia ($/geo/R)"
+      ],
+      "commentators": [
+        "Guest-SC"
+      ],
+      "match_url": "https://icdb.tv/match/338739-Carrarese-v-Pisa"
+    },
+    {
+      "title": "Napoli U-19 v Club Brugge U-19",
+      "teams": [
+        "Napoli U-19",
+        "Club Brugge U-19"
+      ],
+      "date": "08/12/2026",
+      "time": "13:00",
+      "tournament": "UEFA Youth League (U-19)",
+      "channels": [
+        "World Feed",
+        "beIN Sports MENA English 1 HD"
+      ],
+      "commentators": [
+        "HWP"
+      ],
+      "match_url": "https://icdb.tv/match/339530-Napoli-U19-v-Club-Brugge-U19"
+    },
+    {
+      "title": "Badalona v Valencia",
+      "teams": [
+        "Badalona",
+        "Valencia"
+      ],
+      "date": "08/12/2026",
+      "time": "12:00",
+      "tournament": "Spanish Liga F Femenino",
+      "channels": [
+        "Esport3 (Catalunya)",
+        "3Cat (geo/R)"
+      ],
+      "commentators": [
+        "ImpactPlayaz"
+      ],
+      "match_url": "https://icdb.tv/match/340101-Badalona-v-Valencia"
+    },
+    {
+      "title": "Benevento v Padova",
+      "teams": [
+        "Benevento",
+        "Padova"
+      ],
+      "date": "08/12/2026",
+      "time": "11:30",
+      "tournament": "Italian Serie BKT",
+      "channels": [
+        "World Feed",
+        "DAZN Italia ($/geo/R)"
+      ],
+      "commentators": [
+        "Guest-SC",
+        "HWP"
+      ],
+      "match_url": "https://icdb.tv/match/338734-Benevento-v-Padova"
+    },
+    {
       "title": "Sevilla v Málaga",
       "teams": [
         "Sevilla",
@@ -335,8 +1450,12 @@
       "time": "20:00",
       "tournament": "Spanish La Liga (Primera)",
       "channels": [
+        "Canal+ Sport 6 Polska HD",
         "D Sports (South America)",
+        "DAZN 1 Bar Deutsch HD",
+        "DAZN Deutsch ($/geo/R)",
         "DAZN Italia ($/geo/R)",
+        "DAZN Schweiz [$] (geo/R)",
         "FlashScore App",
         "LaLiga TV International HD",
         "Premier Sports 1 HD",
@@ -349,6 +1468,8 @@
         "Guest-SC",
         "ImpactPlayaz",
         "apltle12",
+        "ethanh05",
+        "kurtogen",
         "luca80sp"
       ],
       "match_url": "https://icdb.tv/match/338058-Sevilla-v-Mlaga"
@@ -363,27 +1484,32 @@
       "time": "20:00",
       "tournament": "Scottish Premiership",
       "channels": [
-        "BBC (highlights)",
-        "BBC RADIO 5 LIVE",
-        "BBC Radio 5 Sports Extra 2",
-        "BBC Radio Scotland Extra",
-        "BBC Sounds APP",
-        "BBC Sport Online (Audio)",
-        "BBC Sportscene",
-        "Hibs TV",
-        "Radio Clyde 1",
+        "Sky Sports Football HD",
         "Rangers TV [$] (geo/R)",
         "STV News",
-        "Sky Sports (highlights)",
-        "Sky Sports Football HD",
-        "Sky Sports Main Event HD",
+        "BBC Sport Online (Audio)",
+        "beIN Sports Australia 2 HD",
         "Sky Sports Main Event UHD",
-        "Sky Sports News / HD",
-        "World Feed"
+        "Sky Sports (highlights)",
+        "ESPN Africa",
+        "World Feed",
+        "BBC Sounds APP",
+        "Radio Clyde 1",
+        "BBC Sportscene",
+        "Sky Sports Main Event HD",
+        "BBC Radio 5 Sports Extra 2",
+        "Hibs TV",
+        "SuperSport ESPN HD",
+        "CBS Sports Network USA",
+        "BBC (highlights)",
+        "beIN Connect Australia",
+        "Polsat Sport 3 HD and5more channels"
       ],
       "commentators": [
         "HWP",
-        "SonnyCorry"
+        "SonnyCorry",
+        "ethanh05",
+        "kurtogen"
       ],
       "match_url": "https://icdb.tv/match/338057-Hibernian-v-Rangers"
     },
@@ -420,6 +1546,7 @@
         "ESPN (Chile)",
         "ESPN 2 (CentroAmérica)",
         "ESPN 2 (South America)",
+        "Eleven Sports 1 Polska HD",
         "FlashScore App",
         "Sky Sport 251 Italia HD",
         "Sky Sport Business Italia / HD",
@@ -430,6 +1557,7 @@
       "commentators": [
         "Guest-SC",
         "apltle12",
+        "ethanh05",
         "luca80sp"
       ],
       "match_url": "https://icdb.tv/match/338056-Fiorentina-v-Cagliari"
@@ -444,23 +1572,31 @@
       "time": "19:30",
       "tournament": "English FA Cup",
       "channels": [
+        "Astro GO (geo/R)",
+        "Astro Grandstand HD",
+        "BBC (highlights)",
         "BBC Look North",
         "BBC Radio 5 Sports Extra",
         "BBC Radio Leeds",
         "BBC Radio Nottingham",
         "BBC Sounds APP",
         "BBC Sport Online (Audio)",
+        "ESPN+ USA ($/geo/R)",
         "HBO Max (uk only) [$/geo/R]",
         "ITV News Calendar",
+        "SportsNet World HD",
+        "Stan Sport Australia ($/geo/R)",
         "TNT Sports (highlights)",
         "TNT Sports 1 HD (UK)",
         "TNT Sports Ultimate 4K (UK)",
+        "TSN Malta 6 HD",
         "World Feed"
       ],
       "commentators": [
         "Crowe24",
         "JACKLUFC",
         "M7",
+        "Mikhail17",
         "apltle12"
       ],
       "match_url": "https://icdb.tv/match/338055-Guiseley-v-Notts-County"
@@ -523,15 +1659,19 @@
       "time": "18:15",
       "tournament": "AFC Champions League Elite",
       "channels": [
-        "World Feed",
-        "beIN Sports MENA English 2 HD",
-        "YouTube: The AFC Hub",
-        "Astro GO (geo/R)",
         "Astro Football HD",
-        "Sporty TV Africa HD"
+        "Astro GO (geo/R)",
+        "Azam Sports 2 HD",
+        "FanCode ($/geo/R)",
+        "Paramount+ AUS ($/geo/R)",
+        "Sporty TV Africa HD",
+        "World Feed",
+        "YouTube: The AFC Hub",
+        "beIN Sports MENA English 2 HD"
       ],
       "commentators": [
-        "HWP"
+        "HWP",
+        "Mikhail17"
       ],
       "match_url": "https://icdb.tv/match/338053-Al-Hilal-v-Al-Ain"
     },
@@ -545,16 +1685,41 @@
       "time": "18:15",
       "tournament": "AFC Champions League Elite",
       "channels": [
-        "World Feed",
-        "beIN Sports MENA English 1 HD",
-        "YouTube: The AFC Hub",
+        "Astro Arena Bola HD",
         "Astro GO (geo/R)",
-        "Astro Arena Bola HD"
+        "FanCode ($/geo/R)",
+        "Paramount+ AUS ($/geo/R)",
+        "World Feed",
+        "YouTube: The AFC Hub",
+        "beIN Sports MENA English 1 HD"
       ],
       "commentators": [
-        "HWP"
+        "HWP",
+        "Mikhail17"
       ],
       "match_url": "https://icdb.tv/match/338052-Al-Sadd-v-Air-Force-Club"
+    },
+    {
+      "title": "Esteghlal Tehran v Neftchi Fergana",
+      "teams": [
+        "Esteghlal Tehran",
+        "Neftchi Fergana"
+      ],
+      "date": "07/12/2026",
+      "time": "18:15",
+      "tournament": "AFC Champions League Elite",
+      "channels": [
+        "Astro Arena Bola 2 HD",
+        "Astro GO (geo/R)",
+        "FanCode ($/geo/R)",
+        "Paramount+ AUS ($/geo/R)",
+        "World Feed",
+        "YouTube: The AFC Hub"
+      ],
+      "commentators": [
+        "Mikhail17"
+      ],
+      "match_url": "https://icdb.tv/match/338051-Esteghlal-Tehran-v-Neftchi-Fergana"
     },
     {
       "title": "BBC Humberside Sport",
@@ -602,6 +1767,7 @@
         "ESPN (Chile)",
         "ESPN 2 (CentroAmérica)",
         "ESPN 2 (South America)",
+        "Eleven Sports 1 Polska HD",
         "FlashScore App",
         "Sky Sport Business Italia / HD",
         "World Feed"
@@ -609,9 +1775,27 @@
       "commentators": [
         "Guest-SC",
         "apltle12",
+        "ethanh05",
         "luca80sp"
       ],
       "match_url": "https://icdb.tv/match/338050-Venezia-v-Sassuolo"
+    },
+    {
+      "title": "Polonia Bytom v Termalica Nieciecza",
+      "teams": [
+        "Polonia Bytom",
+        "Termalica Nieciecza"
+      ],
+      "date": "07/12/2026",
+      "time": "16:30",
+      "tournament": "Polish 1. Liga",
+      "channels": [
+        "Sport TVP ($/geo/R)"
+      ],
+      "commentators": [
+        "ethanh05"
+      ],
+      "match_url": "https://icdb.tv/match/338195-Polonia-Bytom-v-Termalica-Nieciecza"
     },
     {
       "title": "Spain U-17 v Argentina U-17",
@@ -663,14 +1847,18 @@
       "time": "16:00",
       "tournament": "AFC Champions League Elite",
       "channels": [
-        "World Feed",
-        "beIN Sports MENA English 2 HD",
-        "YouTube: The AFC Hub",
+        "Astro Football HD",
         "Astro GO (geo/R)",
-        "Astro Football HD"
+        "Azam Sports 1 HD",
+        "FanCode ($/geo/R)",
+        "Paramount+ AUS ($/geo/R)",
+        "World Feed",
+        "YouTube: The AFC Hub",
+        "beIN Sports MENA English 2 HD"
       ],
       "commentators": [
-        "HWP"
+        "HWP",
+        "Mikhail17"
       ],
       "match_url": "https://icdb.tv/match/338047-Al-Qadisiyah-v-Al-Shamal"
     },
@@ -684,13 +1872,16 @@
       "time": "16:00",
       "tournament": "AFC Champions League Elite",
       "channels": [
+        "Astro GO (geo/R)",
+        "Azam Sports 2 HD",
+        "Sporty TV Africa HD",
         "World Feed",
-        "beIN Sports MENA English 1 HD",
         "YouTube: The AFC Hub",
-        "Sporty TV Africa HD"
+        "beIN Sports MENA English 1 HD"
       ],
       "commentators": [
-        "HWP"
+        "HWP",
+        "Mikhail17"
       ],
       "match_url": "https://icdb.tv/match/338046-Al-Wasl-v-Al-Ittihad"
     },
@@ -788,14 +1979,17 @@
       "time": "13:45",
       "tournament": "AFC Champions League Elite",
       "channels": [
-        "World Feed",
-        "beIN Sports MENA English 2 HD",
-        "YouTube: The AFC Hub",
+        "Astro Arena Bola HD",
         "Astro GO (geo/R)",
-        "Astro Arena Bola HD"
+        "FanCode ($/geo/R)",
+        "Paramount+ AUS ($/geo/R)",
+        "World Feed",
+        "YouTube: The AFC Hub",
+        "beIN Sports MENA English 2 HD"
       ],
       "commentators": [
-        "HWP"
+        "HWP",
+        "Mikhail17"
       ],
       "match_url": "https://icdb.tv/match/338045-Pakhtakor-v-Tractor-Sazi"
     },
@@ -867,11 +2061,13 @@
         "ESPN (South America)",
         "ESPN 3 (México)",
         "ESPN Premium (Argentina)",
+        "Sportdigital FUSSBALL HD",
         "TNT Sports Premium (Argentina)",
         "World Feed"
       ],
       "commentators": [
         "apltle12",
+        "kurtogen",
         "luca80sp"
       ],
       "match_url": "https://icdb.tv/match/340030-Rosario-Central-v-Boca-Juniors"
