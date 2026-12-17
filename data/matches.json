@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-17T01:17:18.471981+00:00",
+  "scraped_at": "2026-12-17T11:27:15.613366+00:00",
   "source": "https://icdb.tv/",
-  "total_matches": 48,
+  "total_matches": 51,
   "matches": [
     {
       "title": "Oberlauterbach v Strasbourg",
@@ -174,6 +174,24 @@
       "match_url": "https://icdb.tv/match/339591-Fleetwood-Town-v-Everton"
     },
     {
+      "title": "Ajax v Getafe",
+      "teams": [
+        "Ajax",
+        "Getafe"
+      ],
+      "date": "17/12/2026",
+      "time": "20:00",
+      "tournament": "UEFA Conference League",
+      "channels": [
+        "HBO Max (uk only) [$/geo/R]",
+        "TNT Sports 3 HD (UK)"
+      ],
+      "commentators": [
+        "ImpactPlayaz"
+      ],
+      "match_url": "https://icdb.tv/match/339588-Ajax-v-Getafe"
+    },
+    {
       "title": "Inter Escaldes v AGF Aarhus",
       "teams": [
         "Inter Escaldes",
@@ -217,8 +235,9 @@
       "time": "20:00",
       "tournament": "UEFA Conference League",
       "channels": [
-        "TNT Sports 1 HD (UK)",
-        "HBO Max (uk only) [$/geo/R]"
+        "HBO Max (uk only) [$/geo/R]",
+        "TNT Sports (highlights)",
+        "TNT Sports 1 HD (UK)"
       ],
       "commentators": [
         "Crowe24"
@@ -291,10 +310,15 @@
       "time": "20:45",
       "tournament": "Portuguese Cup (Taça de Portugal)",
       "channels": [
+        "SBS On Demand (AUS)",
+        "ST Sports Premium HD",
         "Win+ Fútbol (Colombia)",
-        "World Feed"
+        "World Feed",
+        "beIN Sports Canada HD",
+        "beIN Sports US HD"
       ],
       "commentators": [
+        "Mikhail17",
         "apltle12",
         "luca80sp"
       ],
@@ -310,6 +334,8 @@
       "time": "20:00",
       "tournament": "Spanish Cup (Copa del Rey)",
       "channels": [
+        "RTVE Play ($/geo/R)",
+        "Teledeporte España",
         "World Feed"
       ],
       "commentators": [
@@ -361,9 +387,12 @@
       "time": "20:00",
       "tournament": "Dutch Cup (KNVB Beker)",
       "channels": [
+        "ESPN+ USA ($/geo/R)",
+        "OneFootball [app] ($/geo/R)",
         "World Feed"
       ],
       "commentators": [
+        "Mikhail17",
         "apltle12"
       ],
       "match_url": "https://icdb.tv/match/340425-PSV-Eindhoven-v-Vitesse-Arnhem"
@@ -403,10 +432,10 @@
       "time": "20:00",
       "tournament": "UEFA Womens Champions League",
       "channels": [
-        "World Feed",
-        "Disney+ UK & Ireland (£/€/geo/R)",
         "Disney+ Europe (€/geo/R)",
-        "Paramount+ USA ($/geo/R)"
+        "Disney+ UK & Ireland (£/€/geo/R)",
+        "Paramount+ USA ($/geo/R)",
+        "World Feed"
       ],
       "commentators": [
         "AndyRoo_0860",
@@ -514,14 +543,15 @@
       "time": "20:00",
       "tournament": "UEFA Womens Champions League",
       "channels": [
-        "World Feed",
         "BBC RADIO 5 LIVE",
+        "Disney+ Europe (€/geo/R)",
+        "Disney+ UK & Ireland (£/€/geo/R)",
         "NRK 2 Norge HD",
         "NRK TV ($/geo/R)",
-        "Disney+ UK & Ireland (£/€/geo/R)",
-        "Disney+ Europe (€/geo/R)"
+        "World Feed"
       ],
       "commentators": [
+        "AndyRoo_0860",
         "Bksm",
         "Crowe24",
         "ImpactPlayaz",
@@ -539,11 +569,12 @@
       "time": "20:00",
       "tournament": "UEFA Womens Champions League",
       "channels": [
-        "World Feed",
+        "Disney+ Europe (€/geo/R)",
         "Disney+ UK & Ireland (£/€/geo/R)",
-        "Disney+ Europe (€/geo/R)"
+        "World Feed"
       ],
       "commentators": [
+        "AndyRoo_0860",
         "ImpactPlayaz",
         "apltle12"
       ],
@@ -561,15 +592,19 @@
       "channels": [
         "BBC RADIO 5 LIVE",
         "City+",
+        "Disney+ Deutsch (€/geo/R)",
         "Disney+ Europe (€/geo/R)",
         "Disney+ UK & Ireland (£/€/geo/R)",
+        "ORF On ($/geo/R)",
+        "ORF Sport+ Austria HD",
         "Recast: Manchester City [$]",
         "World Feed"
       ],
       "commentators": [
         "AndyRoo_0860",
         "Crowe24",
-        "ImpactPlayaz"
+        "ImpactPlayaz",
+        "kmw"
       ],
       "match_url": "https://icdb.tv/match/339562-Manchester-City-v-Austria-Vienna"
     },
@@ -585,9 +620,12 @@
       "channels": [
         "3Cat (geo/R)",
         "ARD-Hörfunk",
+        "CBS Sports Network USA",
+        "Disney+ Deutsch (€/geo/R)",
         "Disney+ España (€/geo/R)",
         "Disney+ Europe (€/geo/R)",
         "Disney+ UK & Ireland (£/€/geo/R)",
+        "Paramount+ USA ($/geo/R)",
         "TV3 Catalunya HD",
         "TVP Sport Polska HD",
         "World Feed",
@@ -597,6 +635,7 @@
         "AndyRoo_0860",
         "ImpactPlayaz",
         "ethanh05",
+        "kmw",
         "kurtogen"
       ],
       "match_url": "https://icdb.tv/match/339435-Bayern-Munich-v-Barcelona"
@@ -611,12 +650,20 @@
       "time": "20:00",
       "tournament": "Italian Cup (Coppa Italia)",
       "channels": [
+        "Azam Sports 3 HD",
         "DAZN 1 Bar Deutsch HD",
-        "World Feed",
+        "DAZN Deutsch ($/geo/R)",
         "DAZN Schweiz [$] (geo/R)",
-        "DAZN Deutsch ($/geo/R)"
+        "Paramount+ USA ($/geo/R)",
+        "Premier Sports 2 HD",
+        "Premier Sports 2 HD (ROI only)",
+        "Premier Sports Player UK (£/geo/R)",
+        "TLN Canada",
+        "TSN Malta 3 HD",
+        "World Feed"
       ],
       "commentators": [
+        "Mikhail17",
         "apltle12",
         "kurtogen"
       ],
@@ -632,31 +679,32 @@
       "time": "20:00",
       "tournament": "English League Cup",
       "channels": [
-        "BBC RADIO 5 LIVE",
-        "talkSPORT App",
-        "FlashScore (audio)",
-        "talkSPORT",
         "BBC Sounds APP",
-        "STV (Scotland) / HD",
+        "SuperSport Grandstand HD",
         "FlashScore App",
-        "Sky Sports Main Event HD",
-        "All Red Video",
-        "Sport TVP ($/geo/R)",
-        "Sky Sports News / HD",
-        "ITV1 / HD",
-        "BBC Sport Online (Audio)",
-        "Sky Sports Football HD",
-        "LFC TV HD",
-        "LFC TV HD (radio commentary)",
+        "talkSPORT App",
+        "Vidio",
+        "Azam Sports 1 HD",
+        "ST World Football HD",
+        "SuperSport Premier League HD",
+        "STV (Scotland) / HD",
         "Flashscore UK",
-        "ESPN 2 (CentroAmérica)",
-        "Paramount+ USA ($/geo/R)",
-        "Sky Sports Main Event UHD and5more channels"
+        "TSN Malta 7 HD",
+        "BBC RADIO 5 LIVE",
+        "World Feed",
+        "FlashScore (audio)",
+        "beIN Sports MENA English 2 HD",
+        "Sky Sports Football HD",
+        "Sport TVP ($/geo/R)",
+        "talkSPORT",
+        "Sporty TV Africa HD",
+        "LFC TV HD (highlights) and19more channels"
       ],
       "commentators": [
         "AndyRoo_0860",
         "Crowe24",
         "HWP",
+        "Mikhail17",
         "SonnyCorry",
         "apltle12",
         "ethanh05",
@@ -708,32 +756,57 @@
       "time": "19:30",
       "tournament": "English League Cup",
       "channels": [
-        "World Feed",
+        "DAZN Canada ($/geo/R)",
         "talkSPORT 2",
-        "BBC RADIO 5 LIVE",
-        "Sky Sports News / HD",
-        "BBC Radio Newcastle",
-        "talkSPORT App",
-        "Sky Sports (highlights)",
-        "Sport TVP ($/geo/R)",
-        "CBS Sports Golazo Network (US)",
-        "ESPN 5 (South America)",
-        "Disney+ Central America [$]",
-        "Sky Sports+ Channel",
         "Disney+ Argentina ($/geo/R)",
         "Paramount+ USA ($/geo/R)",
-        "FlashScore App"
+        "ESPN 5 (South America)",
+        "BBC Sounds APP",
+        "FlashScore App",
+        "World Feed",
+        "Sport TVP ($/geo/R)",
+        "Azam Sports 2 HD",
+        "Sky Sports (highlights)",
+        "CBS Sports Golazo Network (US)",
+        "TSN Malta 6 HD",
+        "Sky Sports+ Channel",
+        "BBC Radio London (DAB)",
+        "BBC RADIO 5 LIVE",
+        "BBC Radio Newcastle",
+        "Sky Sports News / HD",
+        "SuperSport Football HD",
+        "BBC Radio 5 Sports Extra and6more channels"
       ],
       "commentators": [
         "Crowe24",
         "Geoff Downs",
         "HWP",
+        "JACKLUFC",
+        "Mikhail17",
         "SonnyCorry",
         "apltle12",
         "ethanh05",
         "luca80sp"
       ],
       "match_url": "https://icdb.tv/match/339432-Crystal-Palace-v-Sunderland"
+    },
+    {
+      "title": "Southampton v Brighton H.A.",
+      "teams": [
+        "Southampton",
+        "Brighton H.A."
+      ],
+      "date": "16/12/2026",
+      "time": "19:00",
+      "tournament": "English WSL PLayers Cup",
+      "channels": [
+        "MyAlbion TV",
+        "MyAlbion TV (highlights)"
+      ],
+      "commentators": [
+        "AndyRoo_0860"
+      ],
+      "match_url": "https://icdb.tv/match/341257-Southampton-v-Brighton-HA"
     },
     {
       "title": "London City Lionesses v Bristol City",
@@ -766,6 +839,23 @@
         "ImpactPlayaz"
       ],
       "match_url": "https://icdb.tv/match/341221-Disney-UWCL-The-Hangout"
+    },
+    {
+      "title": "Ipswich Town v Tottenham Hotspur",
+      "teams": [
+        "Ipswich Town",
+        "Tottenham Hotspur"
+      ],
+      "date": "16/12/2026",
+      "time": "19:00",
+      "tournament": "English WSL PLayers Cup",
+      "channels": [
+        "SpursPlay ($/geo/R)"
+      ],
+      "commentators": [
+        "AndyRoo_0860"
+      ],
+      "match_url": "https://icdb.tv/match/341154-Ipswich-Town-v-Tottenham-Hotspur"
     },
     {
       "title": "Newcastle United v Manchester United",
@@ -866,9 +956,12 @@
       "time": "17:45",
       "tournament": "Dutch Cup (KNVB Beker)",
       "channels": [
+        "ESPN+ USA ($/geo/R)",
+        "OneFootball [app] ($/geo/R)",
         "World Feed"
       ],
       "commentators": [
+        "Mikhail17",
         "apltle12"
       ],
       "match_url": "https://icdb.tv/match/340420-GVVV-v-Feyenoord"
@@ -883,31 +976,34 @@
       "time": "16:00",
       "tournament": "FIFA Intercontinental Cup",
       "channels": [
-        "beIN Sports France 1 HD",
-        "M6 France HD",
-        "M6 Suisse HD",
-        "SporTV Brazil HD",
         "World Feed",
-        "beIN Sports MENA English 1 HD",
-        "TV Globo",
-        "globoplay",
-        "CazéTV",
-        "DAZN UK [$] (geo/R)",
-        "DAZN Italia ($/geo/R)",
-        "SuperSport MáXimo 360",
-        "SuperSport Kickoff HD",
-        "FIFA (Highlights)",
         "GE TV",
-        "DAZN (highlights)",
         "FIFA+ on DAZN (geo/R)",
         "DAZN Ireland ($/geo/R)",
-        "beIN Sports 2 HD (Asia)"
+        "SporTV Brazil HD",
+        "M6 France HD",
+        "DAZN Italia ($/geo/R)",
+        "DAZN UK [$] (geo/R)",
+        "beIN Sports MENA English 1 HD",
+        "DAZN (highlights)",
+        "DAZN Österreich [$] (geo/R)",
+        "TV Globo",
+        "SuperSport MáXimo 360",
+        "FIFA (Highlights)",
+        "beIN Sports 2 HD (Asia)",
+        "globoplay",
+        "SuperSport Kickoff HD",
+        "DAZN Deutsch ($/geo/R)",
+        "CazéTV",
+        "M6 Suisse HD and2more channels"
       ],
       "commentators": [
+        "AndyRoo_0860",
         "Guest-SC",
         "HWP",
         "Mikhail17",
         "SYLVESTRE",
+        "kmw",
         "luca80sp"
       ],
       "match_url": "https://icdb.tv/match/340419-Paris-St-Germain-v-Mamelodi-Sundowns"
