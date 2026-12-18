@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-18T03:53:54.303070+00:00",
+  "scraped_at": "2026-12-18T10:56:34.278630+00:00",
   "source": "https://icdb.tv/",
-  "total_matches": 64,
+  "total_matches": 65,
   "matches": [
     {
       "title": "BBC Match of the Day",
@@ -197,6 +197,23 @@
         "Guest-SC"
       ],
       "match_url": "https://icdb.tv/match/340605-Lannion-v-Le-Mans"
+    },
+    {
+      "title": "AC Milan v Como 1907",
+      "teams": [
+        "AC Milan",
+        "Como 1907"
+      ],
+      "date": "19/12/2026",
+      "time": "17:00",
+      "tournament": "Italian Serie A",
+      "channels": [
+        "Como TV ($/geo/R)"
+      ],
+      "commentators": [
+        "Mikhail17"
+      ],
+      "match_url": "https://icdb.tv/match/339856-AC-Milan-v-Como-1907"
     },
     {
       "title": "Valencia v Espanyol",
@@ -416,16 +433,20 @@
       "time": "12:30",
       "tournament": "English Premier League",
       "channels": [
-        "World Feed",
-        "talkSPORT",
         "BBC Radio Newcastle",
-        "talkSPORT App",
+        "HBO Max (uk only) [$/geo/R]",
+        "TNT Sports 1 HD (UK)",
+        "TNT Sports Ultimate 4K (UK)",
+        "USA Network App (USA)",
         "USA Network HD",
+        "World Feed",
         "talkRadio",
-        "USA Network App (USA)"
+        "talkSPORT",
+        "talkSPORT App"
       ],
       "commentators": [
-        "Crowe24"
+        "Crowe24",
+        "SonnyCorry"
       ],
       "match_url": "https://icdb.tv/match/339792-Brentford-v-Newcastle-United"
     },
@@ -630,16 +651,19 @@
       "time": "20:00",
       "tournament": "Spanish Cup (Copa del Rey)",
       "channels": [
-        "Premier Sports 1 HD",
-        "World Feed",
-        "DAZN Schweiz [$] (geo/R)",
-        "Premier Sports Player UK (£/geo/R)",
         "DAZN Deutsch ($/geo/R)",
-        "FlashScore España"
+        "DAZN Schweiz [$] (geo/R)",
+        "FlashScore España",
+        "M+ LaLiga HD",
+        "Movistar Plus+ HD",
+        "Premier Sports 1 HD",
+        "Premier Sports Player UK (£/geo/R)",
+        "World Feed"
       ],
       "commentators": [
         "ImpactPlayaz",
         "ethanh05",
+        "kmw",
         "kurtogen"
       ],
       "match_url": "https://icdb.tv/match/340428-Real-vila-v-Real-Madrid"
@@ -672,26 +696,26 @@
       "time": "20:00",
       "tournament": "English League Cup",
       "channels": [
-        "DAZN Canada ($/geo/R)",
-        "ITV1 / HD",
-        "ST Sports Premium HD",
-        "talkSPORT",
-        "BBC Sounds APP",
-        "Paramount+ USA ($/geo/R)",
-        "Vidio",
-        "SuperSport Premier League HD",
         "beIN Sports Australia 3 HD",
-        "Sky Sports News / HD",
-        "talkSPORT App",
+        "ITV X (geo/R)",
+        "Sky Sports Main Event HD",
+        "Vidio",
+        "SuperSport MáXimo 1 HD",
         "beIN Sports MENA English 1 HD",
+        "SuperSport Premier League HD",
         "Sky Sports (highlights)",
-        "BBC RADIO 5 LIVE",
+        "World Feed",
+        "BBC Radio Merseyside",
+        "ITV (highlights)",
+        "ITV1 / HD",
+        "DAZN Canada ($/geo/R)",
+        "TSN Malta 2 HD",
         "Azam Sports 2 HD",
+        "BBC Sounds APP",
         "STV Player (geo/R)",
-        "SuperSport Grandstand HD",
-        "BBC Radio Lancashire",
-        "BBC Sport Online (Audio)",
-        "BBC Radio Merseyside and11more channels"
+        "Sky Sport Premier League DE HD",
+        "Paramount+ USA ($/geo/R)",
+        "Sky Sports News / HD and11more channels"
       ],
       "commentators": [
         "Crowe24",
@@ -1102,26 +1126,26 @@
       "time": "20:00",
       "tournament": "UEFA Conference League",
       "channels": [
-        "TSN Malta 7 HD",
         "FlashScore App",
-        "Flashscore UK",
-        "FlashScore (audio)",
-        "TNT Sports (highlights)",
-        "Vidio",
-        "TNT Sports 2 HD (UK)",
-        "BBC Sport Online (Audio)",
-        "BBC RADIO 5 LIVE",
-        "Stan Sport Australia ($/geo/R)",
         "SonyLIV ($/geo/R)",
-        "Megogo Futbol 8 ($/geo/R)",
         "BBC Radio Scotland Extra",
-        "Premier Sports 2 HD (ROI only)",
-        "DAZN Canada ($/geo/R)",
+        "TNT Sports 2 HD (UK)",
         "Megogo Sport Ukraine HD",
-        "BBC Sounds APP",
-        "Paramount+ USA ($/geo/R)",
+        "TSN Malta 7 HD",
+        "BBC Radio 5 Sports Extra",
+        "Premier Sports 2 HD (ROI only)",
+        "Vidio",
+        "Flashscore UK",
         "HBO Max (uk only) [$/geo/R]",
-        "BBC Radio 5 Sports Extra and1more channels"
+        "DAZN Canada ($/geo/R)",
+        "Stan Sport Australia ($/geo/R)",
+        "FlashScore (audio)",
+        "Paramount+ USA ($/geo/R)",
+        "BBC Sport Online (Audio)",
+        "BBC Sounds APP",
+        "World Feed",
+        "BBC RADIO 5 LIVE",
+        "TNT Sports (highlights) and1more channels"
       ],
       "commentators": [
         "Crowe24",
@@ -1144,24 +1168,24 @@
       "tournament": "UEFA Conference League",
       "channels": [
         "Canal+ Sport 360 HD",
-        "RTL+ Deutschland Konferenz",
-        "Vidio",
-        "World Feed",
-        "FlashScore App",
-        "FlashScore (audio)",
-        "HBO Max (uk only) [$/geo/R]",
-        "BBC RADIO 5 LIVE",
-        "TNT Sports (highlights)",
-        "Stan Sport Australia ($/geo/R)",
-        "BBC Radio Surrey",
-        "SuperSport Kickoff HD",
-        "Paramount+ USA ($/geo/R)",
-        "DAZN Canada ($/geo/R)",
-        "BBC Radio Sussex",
-        "FlashScore Italia",
-        "Flashscore UK",
+        "SonyLIV ($/geo/R)",
         "RTL+ Deutschland (geo/R)",
+        "TNT Sports 1 HD (UK)",
+        "DAZN Canada ($/geo/R)",
         "Blue Sport 2 Live HD",
+        "Premier Sports 1 HD (ROI only)",
+        "TNT Sports (highlights)",
+        "Flashscore UK",
+        "FlashScore Italia",
+        "World Feed",
+        "HBO Max (uk only) [$/geo/R]",
+        "FlashScore (audio)",
+        "Paramount+ USA ($/geo/R)",
+        "beIN Sports 1 HD (Asia)",
+        "Canal+ Österreich [€]",
+        "BBC Radio Sussex",
+        "Stan Sport Australia ($/geo/R)",
+        "BBC RADIO 5 LIVE",
         "TSN Malta 8 HD and6more channels"
       ],
       "commentators": [
