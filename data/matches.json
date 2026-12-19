@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-19T03:50:07.378742+00:00",
+  "scraped_at": "2026-12-19T10:28:04.282158+00:00",
   "source": "https://icdb.tv/",
-  "total_matches": 100,
+  "total_matches": 116,
   "matches": [
     {
       "title": "BBC Match of the Day",
@@ -45,13 +45,15 @@
       "time": "20:00",
       "tournament": "Spanish La Liga (Primera)",
       "channels": [
+        "DAZN Italia ($/geo/R)",
+        "LaLiga TV International HD",
         "Premier Sports 1 HD",
         "Premier Sports 1 HD (ROI only)",
-        "World Feed",
-        "LaLiga TV International HD",
-        "Premier Sports Player UK (£/geo/R)"
+        "Premier Sports Player UK (£/geo/R)",
+        "World Feed"
       ],
       "commentators": [
+        "Guest-SC",
         "ImpactPlayaz"
       ],
       "match_url": "https://icdb.tv/match/340233-Deportivo-A-Corua-v-Real-Madrid"
@@ -66,9 +68,12 @@
       "time": "19:45",
       "tournament": "Italian Serie A",
       "channels": [
+        "DAZN 1 Italia HD",
+        "DAZN Italia ($/geo/R)",
         "World Feed"
       ],
       "commentators": [
+        "Guest-SC",
         "apltle12"
       ],
       "match_url": "https://icdb.tv/match/340006-Atalanta-v-Napoli"
@@ -117,12 +122,14 @@
       "time": "17:30",
       "tournament": "Spanish La Liga (Primera)",
       "channels": [
+        "DAZN Italia ($/geo/R)",
+        "LaLiga TV International HD",
         "Premier Sports 1 HD",
         "Premier Sports 1 HD (ROI only)",
-        "LaLiga TV International HD",
         "Premier Sports Player UK (£/geo/R)"
       ],
       "commentators": [
+        "Guest-SC",
         "ImpactPlayaz"
       ],
       "match_url": "https://icdb.tv/match/340232-Alavs-v-Elche"
@@ -137,12 +144,48 @@
       "time": "17:30",
       "tournament": "Spanish La Liga (Primera)",
       "channels": [
+        "DAZN Italia ($/geo/R)",
         "Premier Sports Player UK (£/geo/R)"
       ],
       "commentators": [
+        "Guest-SC",
         "ImpactPlayaz"
       ],
       "match_url": "https://icdb.tv/match/340231-Getafe-v-Levante"
+    },
+    {
+      "title": "Union St Gilloise v Club Brugge",
+      "teams": [
+        "Union St Gilloise",
+        "Club Brugge"
+      ],
+      "date": "20/12/2026",
+      "time": "17:30",
+      "tournament": "Belgian Pro League",
+      "channels": [
+        "DAZN Italia ($/geo/R)"
+      ],
+      "commentators": [
+        "Guest-SC"
+      ],
+      "match_url": "https://icdb.tv/match/340001-Union-St-Gilloise-v-Club-Brugge"
+    },
+    {
+      "title": "Genoa v Udinese",
+      "teams": [
+        "Genoa",
+        "Udinese"
+      ],
+      "date": "20/12/2026",
+      "time": "17:00",
+      "tournament": "Italian Serie A",
+      "channels": [
+        "DAZN Italia ($/geo/R)"
+      ],
+      "commentators": [
+        "Guest-SC"
+      ],
+      "match_url": "https://icdb.tv/match/340000-Genoa-v-Udinese"
     },
     {
       "title": "Arsenal v Manchester United",
@@ -181,6 +224,23 @@
       "match_url": "https://icdb.tv/match/339995-Arsenal-v-Manchester-United"
     },
     {
+      "title": "Palermo v Virtus Entella",
+      "teams": [
+        "Palermo",
+        "Virtus Entella"
+      ],
+      "date": "20/12/2026",
+      "time": "16:15",
+      "tournament": "Italian Serie BKT",
+      "channels": [
+        "DAZN Italia ($/geo/R)"
+      ],
+      "commentators": [
+        "Guest-SC"
+      ],
+      "match_url": "https://icdb.tv/match/339821-Palermo-v-Virtus-Entella"
+    },
+    {
       "title": "Tenerife v Real Oviedo",
       "teams": [
         "Tenerife",
@@ -207,13 +267,15 @@
       "time": "15:15",
       "tournament": "Spanish La Liga (Primera)",
       "channels": [
+        "DAZN Italia ($/geo/R)",
+        "LaLiga TV International HD",
         "Premier Sports 1 HD",
         "Premier Sports 1 HD (ROI only)",
-        "World Feed",
-        "LaLiga TV International HD",
-        "Premier Sports Player UK (£/geo/R)"
+        "Premier Sports Player UK (£/geo/R)",
+        "World Feed"
       ],
       "commentators": [
+        "Guest-SC",
         "ImpactPlayaz"
       ],
       "match_url": "https://icdb.tv/match/340229-Celta-Vigo-v-Atltico-Madrid"
@@ -245,17 +307,58 @@
       "time": "14:30",
       "tournament": "Scottish Premiership",
       "channels": [
-        "Sky Sports Football HD",
+        "BBC Radio 5 Sports Extra 3",
         "BBC Radio Scotland",
-        "Sky Sports News / HD",
         "BBC Sounds APP",
         "BBC Sport Online (Audio)",
-        "BBC Radio 5 Sports Extra 3"
+        "Sky Sports (highlights)",
+        "Sky Sports Football HD",
+        "Sky Sports News / HD",
+        "World Feed"
       ],
       "commentators": [
+        "HWP",
         "SonnyCorry"
       ],
       "match_url": "https://icdb.tv/match/339987-Rangers-v-Hearts"
+    },
+    {
+      "title": "Venezia v Monza",
+      "teams": [
+        "Venezia",
+        "Monza"
+      ],
+      "date": "20/12/2026",
+      "time": "14:00",
+      "tournament": "Italian Serie A",
+      "channels": [
+        "DAZN 2 Italia HD",
+        "DAZN Italia ($/geo/R)",
+        "Zona Gol Serie A - DAZN Italia"
+      ],
+      "commentators": [
+        "Guest-SC"
+      ],
+      "match_url": "https://icdb.tv/match/339982-Venezia-v-Monza"
+    },
+    {
+      "title": "Torino v Cagliari",
+      "teams": [
+        "Torino",
+        "Cagliari"
+      ],
+      "date": "20/12/2026",
+      "time": "14:00",
+      "tournament": "Italian Serie A",
+      "channels": [
+        "DAZN 1 Italia HD",
+        "DAZN Italia ($/geo/R)",
+        "Zona Gol Serie A - DAZN Italia"
+      ],
+      "commentators": [
+        "Guest-SC"
+      ],
+      "match_url": "https://icdb.tv/match/339981-Torino-v-Cagliari"
     },
     {
       "title": "Nottingham Forest v Everton",
@@ -352,6 +455,23 @@
       "match_url": "https://icdb.tv/match/339974-Sunderland-v-Crystal-Palace"
     },
     {
+      "title": "Catanzaro v Arezzo",
+      "teams": [
+        "Catanzaro",
+        "Arezzo"
+      ],
+      "date": "20/12/2026",
+      "time": "14:00",
+      "tournament": "Italian Serie BKT",
+      "channels": [
+        "DAZN Italia ($/geo/R)"
+      ],
+      "commentators": [
+        "Guest-SC"
+      ],
+      "match_url": "https://icdb.tv/match/339826-Catanzaro-v-Arezzo"
+    },
+    {
       "title": "Sablé-sur-Sarthe v Rennes",
       "teams": [
         "Sablé-sur-Sarthe",
@@ -446,12 +566,14 @@
       "time": "13:00",
       "tournament": "Spanish La Liga (Primera)",
       "channels": [
+        "DAZN Italia ($/geo/R)",
+        "LaLiga TV International HD",
         "Premier Sports 1 HD",
         "Premier Sports 1 HD (ROI only)",
-        "LaLiga TV International HD",
         "Premier Sports Player UK (£/geo/R)"
       ],
       "commentators": [
+        "Guest-SC",
         "ImpactPlayaz"
       ],
       "match_url": "https://icdb.tv/match/340227-Rayo-Vallecano-v-Mlaga"
@@ -493,6 +615,24 @@
         "SonnyCorry"
       ],
       "match_url": "https://icdb.tv/match/339957-Aberdeen-v-Celtic"
+    },
+    {
+      "title": "Fiorentina v Bologna",
+      "teams": [
+        "Fiorentina",
+        "Bologna"
+      ],
+      "date": "20/12/2026",
+      "time": "11:30",
+      "tournament": "Italian Serie A",
+      "channels": [
+        "DAZN 1 Italia HD",
+        "DAZN Italia ($/geo/R)"
+      ],
+      "commentators": [
+        "Guest-SC"
+      ],
+      "match_url": "https://icdb.tv/match/339954-Fiorentina-v-Bologna"
     },
     {
       "title": "BBC Match of the Day",
@@ -554,10 +694,13 @@
       "time": "20:00",
       "tournament": "Spanish La Liga (Primera)",
       "channels": [
-        "LaLiga TV International HD",
-        "Disney+ UK & Ireland (£/€/geo/R)"
+        "DAZN 1 Italia HD",
+        "DAZN Italia ($/geo/R)",
+        "Disney+ UK & Ireland (£/€/geo/R)",
+        "LaLiga TV International HD"
       ],
       "commentators": [
+        "Guest-SC",
         "ImpactPlayaz"
       ],
       "match_url": "https://icdb.tv/match/340224-Barcelona-v-Real-Sociedad"
@@ -572,9 +715,11 @@
       "time": "19:45",
       "tournament": "Italian Serie A",
       "channels": [
+        "DAZN Italia ($/geo/R)",
         "World Feed"
       ],
       "commentators": [
+        "Guest-SC",
         "apltle12"
       ],
       "match_url": "https://icdb.tv/match/339867-Roma-v-Juventus"
@@ -656,12 +801,14 @@
       "time": "17:30",
       "tournament": "Spanish La Liga (Primera)",
       "channels": [
+        "DAZN Italia ($/geo/R)",
+        "LaLiga TV International HD",
         "Premier Sports 2 HD",
         "Premier Sports 2 HD (ROI only)",
-        "LaLiga TV International HD",
         "Premier Sports Player UK (£/geo/R)"
       ],
       "commentators": [
+        "Guest-SC",
         "ImpactPlayaz"
       ],
       "match_url": "https://icdb.tv/match/340223-Osasuna-v-Villarreal"
@@ -782,12 +929,33 @@
       "time": "17:00",
       "tournament": "Italian Serie A",
       "channels": [
-        "Como TV ($/geo/R)"
+        "Como TV ($/geo/R)",
+        "DAZN 1 Italia HD",
+        "DAZN Free Italia (geo/r)",
+        "DAZN Italia ($/geo/R)"
       ],
       "commentators": [
+        "Guest-SC",
         "Mikhail17"
       ],
       "match_url": "https://icdb.tv/match/339856-AC-Milan-v-Como-1907"
+    },
+    {
+      "title": "Empoli v Sampdoria",
+      "teams": [
+        "Empoli",
+        "Sampdoria"
+      ],
+      "date": "19/12/2026",
+      "time": "16:15",
+      "tournament": "Italian Serie BKT",
+      "channels": [
+        "DAZN Italia ($/geo/R)"
+      ],
+      "commentators": [
+        "Guest-SC"
+      ],
+      "match_url": "https://icdb.tv/match/339820-Empoli-v-Sampdoria"
     },
     {
       "title": "Ceuta v Eibar",
@@ -816,10 +984,12 @@
       "time": "15:15",
       "tournament": "Spanish La Liga (Primera)",
       "channels": [
-        "World Feed",
-        "LaLiga TV International HD"
+        "DAZN Italia ($/geo/R)",
+        "LaLiga TV International HD",
+        "World Feed"
       ],
       "commentators": [
+        "Guest-SC",
         "ImpactPlayaz"
       ],
       "match_url": "https://icdb.tv/match/340216-Valencia-v-Espanyol"
@@ -1158,6 +1328,96 @@
       "match_url": "https://icdb.tv/match/340362-OPEN-ALL-MICS"
     },
     {
+      "title": "LR Vicenza v SüdTirol",
+      "teams": [
+        "LR Vicenza",
+        "SüdTirol"
+      ],
+      "date": "19/12/2026",
+      "time": "14:00",
+      "tournament": "Italian Serie BKT",
+      "channels": [
+        "DAZN Italia ($/geo/R)",
+        "Zona Gol Serie B - DAZN Italia"
+      ],
+      "commentators": [
+        "Guest-SC"
+      ],
+      "match_url": "https://icdb.tv/match/339825-LR-Vicenza-v-SdTirol"
+    },
+    {
+      "title": "Carrarese v Avellino",
+      "teams": [
+        "Carrarese",
+        "Avellino"
+      ],
+      "date": "19/12/2026",
+      "time": "14:00",
+      "tournament": "Italian Serie BKT",
+      "channels": [
+        "DAZN Italia ($/geo/R)",
+        "Zona Gol Serie B - DAZN Italia"
+      ],
+      "commentators": [
+        "Guest-SC"
+      ],
+      "match_url": "https://icdb.tv/match/339824-Carrarese-v-Avellino"
+    },
+    {
+      "title": "Padova v Cesena",
+      "teams": [
+        "Padova",
+        "Cesena"
+      ],
+      "date": "19/12/2026",
+      "time": "14:00",
+      "tournament": "Italian Serie BKT",
+      "channels": [
+        "DAZN Italia ($/geo/R)",
+        "Zona Gol Serie B - DAZN Italia"
+      ],
+      "commentators": [
+        "Guest-SC"
+      ],
+      "match_url": "https://icdb.tv/match/339823-Padova-v-Cesena"
+    },
+    {
+      "title": "Juve Stabia v Mantova",
+      "teams": [
+        "Juve Stabia",
+        "Mantova"
+      ],
+      "date": "19/12/2026",
+      "time": "14:00",
+      "tournament": "Italian Serie BKT",
+      "channels": [
+        "DAZN Italia ($/geo/R)",
+        "Zona Gol Serie B - DAZN Italia"
+      ],
+      "commentators": [
+        "Guest-SC"
+      ],
+      "match_url": "https://icdb.tv/match/339822-Juve-Stabia-v-Mantova"
+    },
+    {
+      "title": "Benevento v Pisa",
+      "teams": [
+        "Benevento",
+        "Pisa"
+      ],
+      "date": "19/12/2026",
+      "time": "14:00",
+      "tournament": "Italian Serie BKT",
+      "channels": [
+        "DAZN Italia ($/geo/R)",
+        "Zona Gol Serie B - DAZN Italia"
+      ],
+      "commentators": [
+        "Guest-SC"
+      ],
+      "match_url": "https://icdb.tv/match/339818-Benevento-v-Pisa"
+    },
+    {
       "title": "Sassuolo v Parma",
       "teams": [
         "Sassuolo",
@@ -1167,13 +1427,34 @@
       "time": "14:00",
       "tournament": "Italian Serie A",
       "channels": [
-        "Vidio",
-        "ANTV / HD"
+        "ANTV / HD",
+        "DAZN 1 Italia HD",
+        "DAZN Italia ($/geo/R)",
+        "Vidio"
       ],
       "commentators": [
+        "Guest-SC",
         "Mikhail17"
       ],
       "match_url": "https://icdb.tv/match/339816-Sassuolo-v-Parma"
+    },
+    {
+      "title": "- DAZN IT - v - ZONA SERIE B -",
+      "teams": [
+        "- DAZN IT -",
+        "- ZONA SERIE B -"
+      ],
+      "date": "19/12/2026",
+      "time": "13:55",
+      "tournament": "Italian Serie BKT",
+      "channels": [
+        "DAZN Italia ($/geo/R)",
+        "Zona Gol Serie B - DAZN Italia"
+      ],
+      "commentators": [
+        "Guest-SC"
+      ],
+      "match_url": "https://icdb.tv/match/341473-DAZN-IT-v-ZONA-SERIE-B"
     },
     {
       "title": "Sabadell v Las Palmas",
@@ -1202,10 +1483,12 @@
       "time": "13:00",
       "tournament": "Spanish La Liga (Primera)",
       "channels": [
+        "DAZN Italia ($/geo/R)",
         "LaLiga TV International HD",
         "Premier Sports Player UK (£/geo/R)"
       ],
       "commentators": [
+        "Guest-SC",
         "ImpactPlayaz"
       ],
       "match_url": "https://icdb.tv/match/340213-Sevilla-v-Racing-Santander"
@@ -1301,18 +1584,18 @@
       "time": "12:30",
       "tournament": "English Premier League",
       "channels": [
-        "World Feed",
-        "talkSPORT",
-        "Sky Sports News / HD",
         "BBC Radio Newcastle",
-        "talkSPORT App",
-        "USA Network HD",
+        "HBO Max (uk only) [$/geo/R]",
+        "Sky Sports News / HD",
+        "TNT Sports (highlights)",
         "TNT Sports 1 HD (UK)",
         "TNT Sports Ultimate 4K (UK)",
-        "TNT Sports (highlights)",
-        "talkRadio",
         "USA Network App (USA)",
-        "HBO Max (uk only) [$/geo/R]"
+        "USA Network HD",
+        "World Feed",
+        "talkRadio",
+        "talkSPORT",
+        "talkSPORT App"
       ],
       "commentators": [
         "Crowe24",
@@ -1345,12 +1628,36 @@
       "time": "08:40",
       "tournament": "Australian A League",
       "channels": [
+        "10 Drama (AUS)",
+        "10 Streaming (geo/R)",
+        "1116 SEN",
+        "Paramount+ AUS ($/geo/R)",
+        "SEN app",
+        "Ten Network Australia",
         "The Collective AU"
       ],
       "commentators": [
+        "HWP",
         "JMD"
       ],
       "match_url": "https://icdb.tv/match/340442-Melbourne-City-v-Melbourne-Victory"
+    },
+    {
+      "title": "Brisbane Roar v Western Sydney",
+      "teams": [
+        "Brisbane Roar",
+        "Western Sydney"
+      ],
+      "date": "19/12/2026",
+      "time": "06:00",
+      "tournament": "Australian A League",
+      "channels": [
+        "Paramount+ AUS ($/geo/R)"
+      ],
+      "commentators": [
+        "HWP"
+      ],
+      "match_url": "https://icdb.tv/match/340440-Brisbane-Roar-v-Western-Sydney"
     },
     {
       "title": "Kyoto Sanga v Fagiano Okayama",
@@ -1379,9 +1686,11 @@
       "time": "04:00",
       "tournament": "Australian A League",
       "channels": [
+        "Sky Sport 2 NZ HD",
         "The Collective AU"
       ],
       "commentators": [
+        "HWP",
         "JMD"
       ],
       "match_url": "https://icdb.tv/match/340438-Wellington-Phoenix-v-Auckland-FC"
@@ -1400,6 +1709,8 @@
         "FOX Deportes",
         "FOX ONE (USA) [$] (geo/R)",
         "Fox (USA)",
+        "RDS 2 Canada",
+        "SiriusXM FC",
         "TSN Canada 1 HD",
         "TSN Canada 5 HD"
       ],
@@ -1577,9 +1888,12 @@
       "time": "19:30",
       "tournament": "Italian Serie BKT",
       "channels": [
+        "DAZN Free Italia (geo/r)",
+        "DAZN Italia ($/geo/R)",
         "World Feed"
       ],
       "commentators": [
+        "Guest-SC",
         "apltle12"
       ],
       "match_url": "https://icdb.tv/match/339817-Hellas-Verona-v-Cremonese"
@@ -1594,26 +1908,26 @@
       "time": "19:30",
       "tournament": "German 1. Bundesliga",
       "channels": [
-        "SAT.1 Schweiz HD",
-        "Vision+ ($/geo/R)",
-        "RCTI / HD",
-        "TSN Malta 5 HD",
-        "FlashScore (audio)",
-        "beIN Sports Australia 1 HD",
-        "Puls 4 Österreich HD",
-        "BBC iPlayer (geo/R)",
-        "Sky Sport Top Event HD",
-        "Sky Sport Bundesliga HD",
+        "YouTube: Bundesliga",
         "DAZN Canada ($/geo/R)",
-        "SAT.1 Deutschland HD",
-        "MaxStream TV",
-        "SAT.1 Österreich HD",
-        "BBC Sport Online",
-        "Flashscore UK",
-        "Unite8 Sports 1 HD",
-        "ST World Football HD",
         "SABC Sport HD",
-        "FlashScore App and7more channels"
+        "Sky Sport Top Event HD",
+        "RCTI / HD",
+        "FlashScore App",
+        "Azam Sports 4 HD",
+        "beIN Sports Australia 1 HD",
+        "SAT.1 Österreich HD",
+        "ZEE5",
+        "FlashScore (audio)",
+        "MaxStream TV",
+        "SAT.1 Deutschland HD",
+        "Flashscore UK",
+        "SAT.1 Schweiz HD",
+        "BBC (highlights)",
+        "TSN Malta 5 HD",
+        "Unite8 Sports 1 HD",
+        "Fandango",
+        "World Feed and7more channels"
       ],
       "commentators": [
         "Johnny17",
@@ -1672,7 +1986,7 @@
         "World Feed"
       ],
       "commentators": [
-        "apltle12"
+        "HWP"
       ],
       "match_url": "https://icdb.tv/match/341166-CR-Belouizdad-v-Maniema-Union"
     },
@@ -1696,6 +2010,23 @@
         "apltle12"
       ],
       "match_url": "https://icdb.tv/match/341071-Arsenal-U21-v-Manchester-City-U21"
+    },
+    {
+      "title": "Espérance ST v Petro de Luanda",
+      "teams": [
+        "Espérance ST",
+        "Petro de Luanda"
+      ],
+      "date": "18/12/2026",
+      "time": "19:00",
+      "tournament": "CAF African Champions League",
+      "channels": [
+        "World Feed"
+      ],
+      "commentators": [
+        "HWP"
+      ],
+      "match_url": "https://icdb.tv/match/340585-Esprance-ST-v-Petro-de-Luanda"
     },
     {
       "title": "Southampton U-21 v Manchester United U-21",
