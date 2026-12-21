@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-21T03:55:18.342847+00:00",
+  "scraped_at": "2026-12-21T12:34:54.984286+00:00",
   "source": "https://icdb.tv/",
-  "total_matches": 84,
+  "total_matches": 90,
   "matches": [
     {
       "title": "Sporting Lisbon v Estoril",
@@ -19,6 +19,23 @@
         "Guest-SC"
       ],
       "match_url": "https://icdb.tv/match/341001-Sporting-Lisbon-v-Estoril"
+    },
+    {
+      "title": "Inter Milan v Lazio",
+      "teams": [
+        "Inter Milan",
+        "Lazio"
+      ],
+      "date": "22/12/2026",
+      "time": "20:00",
+      "tournament": "Italian Super Cup (Supercoppa)",
+      "channels": [
+        "World Feed"
+      ],
+      "commentators": [
+        "apltle12"
+      ],
+      "match_url": "https://icdb.tv/match/340624-Inter-Milan-v-Lazio"
     },
     {
       "title": "BBC Euro Leagues",
@@ -61,16 +78,18 @@
       "time": "20:00",
       "tournament": "Spanish La Liga (Primera)",
       "channels": [
+        "DAZN Italia ($/geo/R)",
+        "LaLiga TV International HD",
         "Premier Sports 1 HD",
         "Premier Sports 1 HD (ROI only)",
+        "Premier Sports Player UK (£/geo/R)",
         "World Feed",
-        "LaLiga TV International HD",
-        "DAZN Italia ($/geo/R)",
-        "Premier Sports Player UK (£/geo/R)"
+        "beIN Sports MENA 2 HD"
       ],
       "commentators": [
         "Guest-SC",
-        "ImpactPlayaz"
+        "ImpactPlayaz",
+        "ysscores"
       ],
       "match_url": "https://icdb.tv/match/340234-Athletic-Bilbao-v-Real-Betis"
     },
@@ -84,20 +103,22 @@
       "time": "20:00",
       "tournament": "English Premier League",
       "channels": [
-        "Sky Sports Main Event HD",
-        "Sky Sports Premier League HD",
-        "talkSPORT",
-        "Sky Sports News / HD",
-        "talkSPORT App",
-        "USA Network HD",
         "Sky Sports (highlights)",
+        "Sky Sports Main Event HD",
         "Sky Sports Main Event UHD",
-        "USA Network App (USA)"
+        "Sky Sports News / HD",
+        "Sky Sports Premier League HD",
+        "USA Network App (USA)",
+        "USA Network HD",
+        "beIN Sports MENA 1 HD",
+        "talkSPORT",
+        "talkSPORT App"
       ],
       "commentators": [
         "Crowe24",
         "HWP",
-        "SonnyCorry"
+        "SonnyCorry",
+        "ysscores"
       ],
       "match_url": "https://icdb.tv/match/340088-Chelsea-v-Aston-Villa"
     },
@@ -384,6 +405,23 @@
       "match_url": "https://icdb.tv/match/341740-Ferroviria-v-Palmeiras"
     },
     {
+      "title": "Fortuna Düsseldorf v Rot-Weiss Essen",
+      "teams": [
+        "Fortuna Düsseldorf",
+        "Rot-Weiss Essen"
+      ],
+      "date": "20/12/2026",
+      "time": "18:30",
+      "tournament": "German 3. Liga",
+      "channels": [
+        "WDR (Audio)"
+      ],
+      "commentators": [
+        "ethanh05"
+      ],
+      "match_url": "https://icdb.tv/match/340005-Fortuna-Dsseldorf-v-RotWeiss-Essen"
+    },
+    {
       "title": "Schalke 04 v Mönchengladbach",
       "teams": [
         "Schalke 04",
@@ -393,11 +431,14 @@
       "time": "18:30",
       "tournament": "German 1. Bundesliga",
       "channels": [
-        "Sky Sport Arena Italia HD",
-        "World Feed",
-        "Sky Sport 257 Italia HD",
+        "ARD Audiothek",
+        "ARD-Hörfunk",
         "DAZN Deutsch ($/geo/R)",
-        "Sky Bundesliga (delayed)"
+        "Sky Bundesliga (delayed)",
+        "Sky Sport 257 Italia HD",
+        "Sky Sport Arena Italia HD",
+        "Sportschau Live (Audio)",
+        "World Feed"
       ],
       "commentators": [
         "Guest-SC",
@@ -560,11 +601,14 @@
       "time": "16:30",
       "tournament": "German 1. Bundesliga",
       "channels": [
-        "World Feed",
-        "Sky Sport 256 Italia HD",
+        "ARD Audiothek",
+        "ARD-Hörfunk",
         "DAZN Deutsch ($/geo/R)",
+        "MBC Action",
         "Sky Bundesliga (delayed)",
-        "MBC Action"
+        "Sky Sport 256 Italia HD",
+        "Sportschau Live (Audio)",
+        "World Feed"
       ],
       "commentators": [
         "Guest-SC",
@@ -585,26 +629,26 @@
       "time": "16:30",
       "tournament": "English Premier League",
       "channels": [
-        "Sky Sport Uno Italia HD",
-        "Sky Sports Audio Description",
-        "TSN Malta 2 HD",
-        "Astro Grandstand HD",
-        "SuperSport Kickoff HD",
-        "Sky Sports News / HD",
-        "Persiana Sport HD",
-        "SuperSport MáXimo 2A HD",
-        "Sky Sports (highlights)",
-        "NBC USA HD",
-        "Sky Sports Main Event UHD",
-        "BBC Match of the Day",
+        "ViaPlay Norge HD",
         "Canal+ Foot HD",
-        "Sky Sport Business 2 Italia / HD",
-        "Flashscore UK",
+        "Peacock USA ($/geo/R)",
+        "Cambodia",
+        "Sky Sports (highlights)",
+        "Astro GO (geo/R)",
+        "Canal+ Live 1 France HD",
         "talkSPORT",
-        "Laos)  [$] (geo/R)",
-        "World Feed",
+        "Sky Sport Uno Italia HD",
         "Canal+ France UHD HDR",
-        "BBC Radio London and43more channels"
+        "beIN Sports MENA 1 HD",
+        "ViaPlay Sverige HD",
+        "Persiana Sport HD",
+        "V Sport Premier League HD",
+        "BBC Sport Online (Audio)",
+        "SuperSport Swahili HD",
+        "Sky Sports Premier League HD",
+        "Sport 1 Israel HD",
+        "BBC World Service",
+        "Sky Sports Audio Description and43more channels"
       ],
       "commentators": [
         "AndyRoo_0860",
@@ -758,6 +802,24 @@
       "match_url": "https://icdb.tv/match/340835-Al-Ahly-v-Raja-Casablanca"
     },
     {
+      "title": "Carlisle United v Aldershot",
+      "teams": [
+        "Carlisle United",
+        "Aldershot"
+      ],
+      "date": "20/12/2026",
+      "time": "16:00",
+      "tournament": "English National League 1",
+      "channels": [
+        "DAZN Ireland ($/geo/R)",
+        "DAZN UK [$] (geo/R)"
+      ],
+      "commentators": [
+        "AndyRoo_0860"
+      ],
+      "match_url": "https://icdb.tv/match/340617-Carlisle-United-v-Aldershot"
+    },
+    {
       "title": "Besiktas v Caykur Rizespor",
       "teams": [
         "Besiktas",
@@ -828,6 +890,23 @@
       "match_url": "https://icdb.tv/match/340462-Thun-v-Sion"
     },
     {
+      "title": "SC Verl v TSV Havelse",
+      "teams": [
+        "SC Verl",
+        "TSV Havelse"
+      ],
+      "date": "20/12/2026",
+      "time": "15:30",
+      "tournament": "German 3. Liga",
+      "channels": [
+        "WDR (Audio)"
+      ],
+      "commentators": [
+        "ethanh05"
+      ],
+      "match_url": "https://icdb.tv/match/339992-SC-Verl-v-TSV-Havelse"
+    },
+    {
       "title": "Tenerife v Real Oviedo",
       "teams": [
         "Tenerife",
@@ -879,10 +958,14 @@
       "time": "15:00",
       "tournament": "German Frauen Bundesliga",
       "channels": [
+        "NDR 2",
+        "NDR 90.3",
+        "NDR 90.3 (Online)",
         "World Feed"
       ],
       "commentators": [
-        "HWP"
+        "HWP",
+        "ethanh05"
       ],
       "match_url": "https://icdb.tv/match/340616-Hamburg-v-Bayern-Munich"
     },
@@ -913,18 +996,21 @@
       "time": "14:30",
       "tournament": "German 1. Bundesliga",
       "channels": [
-        "DAZN Canada ($/geo/R)",
-        "TSN Malta 5 HD",
-        "World Feed",
+        "ARD Audiothek",
+        "ARD-Hörfunk",
         "Amazon Prime UK [$]",
-        "ST World Football HD",
-        "Sky Sport MIX Italia HD",
-        "DAZN Deutsch ($/geo/R)",
-        "Sky Bundesliga (delayed)",
-        "MBC Action",
-        "Fandango",
         "Amazon Prime Video Sport UK (Highlights)",
-        "Azam Sports 5 HD"
+        "Azam Sports 5 HD",
+        "DAZN Canada ($/geo/R)",
+        "DAZN Deutsch ($/geo/R)",
+        "Fandango",
+        "MBC Action",
+        "ST World Football HD",
+        "Sky Bundesliga (delayed)",
+        "Sky Sport MIX Italia HD",
+        "Sportschau Live (Audio)",
+        "TSN Malta 5 HD",
+        "World Feed"
       ],
       "commentators": [
         "Guest-SC",
@@ -1116,26 +1202,26 @@
       "time": "14:00",
       "tournament": "English Premier League",
       "channels": [
-        "FlashScore (audio)",
-        "NBCSN",
-        "BBC RADIO 5 LIVE",
-        "Sky Sports Main Event HD",
         "beIN Sports MENA 4 HD",
-        "Flashscore UK",
-        "talkSPORT",
         "Sky Sports (highlights)",
-        "BBC Match of the Day",
-        "FlashScore App",
-        "BBC Radio Merseyside",
-        "BBC (highlights)",
-        "BBC Sounds APP",
-        "World Feed",
-        "BBC Radio Nottingham",
-        "BBC Sport Online (Audio)",
         "Sky Sport Arena Italia HD",
         "Sky Sports Main Event UHD",
+        "BBC Sounds APP",
+        "BBC Match of the Day",
+        "Sky Sports News / HD",
+        "BBC (highlights)",
+        "FlashScore (audio)",
         "Peacock USA ($/geo/R)",
-        "Sky Sports News / HD and0more channels"
+        "BBC RADIO 5 LIVE",
+        "Sky Sports Main Event HD",
+        "talkSPORT",
+        "FlashScore App",
+        "NBCSN",
+        "World Feed",
+        "BBC Radio Merseyside",
+        "Flashscore UK",
+        "BBC Radio Nottingham",
+        "BBC Sport Online (Audio) and0more channels"
       ],
       "commentators": [
         "Crowe24",
@@ -1227,26 +1313,26 @@
       "time": "14:00",
       "tournament": "English Premier League",
       "channels": [
-        "BBC Sounds APP",
-        "BBC RADIO 5 LIVE",
-        "Flashscore UK",
-        "BBC Sport Online (Audio)",
-        "beIN Sports MENA 1 HD",
-        "BBC Radio 5 Sports Extra 2",
-        "USA Network HD",
+        "Sky Sports (highlights)",
         "BBC (highlights)",
         "Sky Sports Premier League HD",
+        "USA Network HD",
+        "BBC RADIO 5 LIVE",
+        "Sky Sport Italia 4K UHD",
+        "beIN Sports MENA 1 HD",
+        "BBC Sport Online (Audio)",
+        "BBC Match of the Day",
         "FlashScore App",
         "BBC Radio Sussex",
-        "FlashScore (audio)",
-        "World Feed",
+        "USA Network App (USA)",
         "Sky Sports News / HD",
-        "BBC Match of the Day",
-        "BBC Radio Surrey",
-        "talkSPORT",
-        "Sky Sport Italia 4K UHD",
+        "Flashscore UK",
         "Sky Sport Calcio HD",
-        "Sky Sports (highlights) and1more channels"
+        "talkSPORT",
+        "BBC Sounds APP",
+        "FlashScore (audio)",
+        "BBC Radio 5 Sports Extra 2",
+        "World Feed and1more channels"
       ],
       "commentators": [
         "Crowe24",
@@ -1362,18 +1448,20 @@
       "time": "13:45",
       "tournament": "French Cup (Coupe de France)",
       "channels": [
-        "beIN Sports MENA 6 HD",
-        "beIN Sports France 1 HD",
-        "ST Sports Arena",
-        "World Feed",
         "France 3 HD",
-        "Sporty TV Africa HD"
+        "Megogo Polska ($/geo/R)",
+        "ST Sports Arena",
+        "Sporty TV Africa HD",
+        "World Feed",
+        "beIN Sports France 1 HD",
+        "beIN Sports MENA 6 HD"
       ],
       "commentators": [
         "Guest-SC",
         "HWP",
         "Mikhail17",
         "SYLVESTRE",
+        "ethanh05",
         "ysscores"
       ],
       "match_url": "https://icdb.tv/match/340830-Castanet-v-Marseille"
@@ -1451,6 +1539,23 @@
         "ysscores"
       ],
       "match_url": "https://icdb.tv/match/340460-Feyenoord-v-Twente"
+    },
+    {
+      "title": "RB Leipzig v Hoffenheim",
+      "teams": [
+        "RB Leipzig",
+        "Hoffenheim"
+      ],
+      "date": "20/12/2026",
+      "time": "13:00",
+      "tournament": "German Frauen Bundesliga",
+      "channels": [
+        "MDR Aktuell"
+      ],
+      "commentators": [
+        "ethanh05"
+      ],
+      "match_url": "https://icdb.tv/match/341336-RB-Leipzig-v-Hoffenheim"
     },
     {
       "title": "Albacete v Mallorca",
@@ -1571,6 +1676,24 @@
       "match_url": "https://icdb.tv/match/339965-Standard-Lige-v-Anderlecht"
     },
     {
+      "title": "Stuttgart II v Saarbrücken",
+      "teams": [
+        "Stuttgart II",
+        "Saarbrücken"
+      ],
+      "date": "20/12/2026",
+      "time": "12:30",
+      "tournament": "German 3. Liga",
+      "channels": [
+        "SR (Audio)",
+        "SR 3"
+      ],
+      "commentators": [
+        "ethanh05"
+      ],
+      "match_url": "https://icdb.tv/match/339964-Stuttgart-II-v-Saarbrcken"
+    },
+    {
       "title": "Darmstadt 98 v Greuther Fürth",
       "teams": [
         "Darmstadt 98",
@@ -1580,11 +1703,15 @@
       "time": "12:30",
       "tournament": "German 2. Bundesliga",
       "channels": [
+        "ARD Audiothek",
+        "ARD-Hörfunk",
+        "Sportschau Live (Audio)",
         "World Feed",
         "YouTube: Bundesliga"
       ],
       "commentators": [
-        "HWP"
+        "HWP",
+        "ethanh05"
       ],
       "match_url": "https://icdb.tv/match/339962-Darmstadt-98-v-Greuther-Frth"
     },
@@ -1598,11 +1725,15 @@
       "time": "12:30",
       "tournament": "German 2. Bundesliga",
       "channels": [
+        "ARD Audiothek",
+        "ARD-Hörfunk",
+        "Sportschau Live (Audio)",
         "World Feed",
         "YouTube: Bundesliga"
       ],
       "commentators": [
-        "HWP"
+        "HWP",
+        "ethanh05"
       ],
       "match_url": "https://icdb.tv/match/339961-Heidenheim-v-Braunschweig"
     },
@@ -1616,9 +1747,12 @@
       "time": "12:30",
       "tournament": "German 2. Bundesliga",
       "channels": [
+        "ARD Audiothek",
+        "ARD-Hörfunk",
         "Sky Sport Bundesliga 2 HD",
-        "World Feed",
         "Sky Sport Germany Konferenz",
+        "Sportschau Live (Audio)",
+        "World Feed",
         "YouTube: Bundesliga"
       ],
       "commentators": [
