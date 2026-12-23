@@ -1,8 +1,22 @@
 {
-  "scraped_at": "2026-12-22T17:31:04.252422+00:00",
+  "scraped_at": "2026-12-23T00:09:36.329274+00:00",
   "source": "https://icdb.tv/",
-  "total_matches": 18,
+  "total_matches": 15,
   "matches": [
+    {
+      "title": "BBC 5 Live Sport",
+      "date": "24/12/2026",
+      "time": "19:00",
+      "tournament": "British Football",
+      "channels": [
+        "BBC RADIO 5 LIVE",
+        "BBC Sounds APP"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/338504-BBC-5-Live-Sport"
+    },
     {
       "title": "talkSPORT Kick Off",
       "date": "23/12/2026",
@@ -18,6 +32,20 @@
       "match_url": "https://icdb.tv/match/341851-talkSPORT-Kick-Off"
     },
     {
+      "title": "BBC Euro Leagues",
+      "date": "22/12/2026",
+      "time": "21:00",
+      "tournament": "European Football",
+      "channels": [
+        "BBC RADIO 5 LIVE",
+        "BBC Sounds APP"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/338503-BBC-Euro-Leagues"
+    },
+    {
       "title": "Sporting Lisbon v Estoril",
       "teams": [
         "Sporting Lisbon",
@@ -28,10 +56,15 @@
       "tournament": "Portuguese Liga 1",
       "channels": [
         "DAZN Italia ($/geo/R)",
-        "Shasha"
+        "Eleven Sports 1 Polska HD",
+        "Shasha",
+        "World Feed"
       ],
       "commentators": [
-        "Guest-SC"
+        "Guest-SC",
+        "apltle12",
+        "ethanh05",
+        "ysscores"
       ],
       "match_url": "https://icdb.tv/match/341001-Sporting-Lisbon-v-Estoril"
     },
@@ -45,19 +78,61 @@
       "time": "20:00",
       "tournament": "Italian Super Cup (Supercoppa)",
       "channels": [
-        "World Feed",
-        "MBC 1"
+        "DAZN France ($/geo/R)",
+        "MBC 1",
+        "MBC Action",
+        "Polsat Sport 1 HD",
+        "World Feed"
       ],
       "commentators": [
-        "apltle12"
+        "Cr17",
+        "apltle12",
+        "ethanh05",
+        "ysscores"
       ],
       "match_url": "https://icdb.tv/match/340624-Inter-Milan-v-Lazio"
     },
     {
-      "title": "BBC Euro Leagues",
+      "title": "Mansfield Town v Leyton Orient",
+      "teams": [
+        "Mansfield Town",
+        "Leyton Orient"
+      ],
+      "date": "22/12/2026",
+      "time": "19:45",
+      "tournament": "English League One",
+      "channels": [
+        "BBC Radio Nottingham",
+        "Sky Sports+ [via APP]",
+        "The Commentary Hub",
+        "Turton Talks"
+      ],
+      "commentators": [
+        "M7",
+        "RussVMedia",
+        "liama0704"
+      ],
+      "match_url": "https://icdb.tv/match/326375-Mansfield-Town-v-Leyton-Orient"
+    },
+    {
+      "title": "talkSPORT Kick Off",
       "date": "22/12/2026",
       "time": "19:00",
-      "tournament": "European Football",
+      "tournament": "British Football",
+      "channels": [
+        "talkSPORT",
+        "talkSPORT App"
+      ],
+      "commentators": [
+        "apltle12"
+      ],
+      "match_url": "https://icdb.tv/match/341898-talkSPORT-Kick-Off"
+    },
+    {
+      "title": "BBC 5 Live Sport",
+      "date": "22/12/2026",
+      "time": "19:00",
+      "tournament": "English Womens Super League",
       "channels": [
         "BBC RADIO 5 LIVE",
         "BBC Sounds APP"
@@ -65,325 +140,130 @@
       "commentators": [
         "Crowe24"
       ],
-      "match_url": "https://icdb.tv/match/338503-BBC-Euro-Leagues"
+      "match_url": "https://icdb.tv/match/341897-BBC-5-Live-Sport"
     },
     {
-      "title": "Famalicão v FC Porto",
+      "title": "Barnet v Leicester City",
       "teams": [
-        "Famalicão",
-        "FC Porto"
+        "Barnet",
+        "Leicester City"
       ],
-      "date": "21/12/2026",
-      "time": "20:45",
-      "tournament": "Portuguese Liga 1",
-      "channels": [
-        "DAZN Italia ($/geo/R)",
-        "Eleven Sports 1 Polska HD",
-        "Shasha",
-        "Sporty TV Africa HD",
-        "Vidio",
-        "World Feed",
-        "beIN Connect USA",
-        "beIN Sports US 3",
-        "beIN Sports US HD"
-      ],
-      "commentators": [
-        "Guest-SC",
-        "Mikhail17",
-        "apltle12",
-        "ethanh05",
-        "ysscores"
-      ],
-      "match_url": "https://icdb.tv/match/340987-Famalico-v-FC-Porto"
-    },
-    {
-      "title": "WSL 2 Highlights Show",
-      "date": "21/12/2026",
-      "time": "20:00",
-      "tournament": "English WSL 2",
-      "channels": [
-        "YouTube: Barclays Women's Super League 2"
-      ],
-      "commentators": [
-        "AndyRoo_0860"
-      ],
-      "match_url": "https://icdb.tv/match/341830-WSL-2-Highlights-Show"
-    },
-    {
-      "title": "Athletic Bilbao v Real Betis",
-      "teams": [
-        "Athletic Bilbao",
-        "Real Betis"
-      ],
-      "date": "21/12/2026",
-      "time": "20:00",
-      "tournament": "Spanish La Liga (Primera)",
-      "channels": [
-        "Premier Sports 1 HD",
-        "Premier Sports 1 HD (ROI only)",
-        "World Feed",
-        "beIN Sports MENA 2 HD",
-        "LaLiga TV International HD",
-        "DAZN Italia ($/geo/R)",
-        "Premier Sports Player UK (£/geo/R)",
-        "FlashScore España"
-      ],
-      "commentators": [
-        "Guest-SC",
-        "ImpactPlayaz",
-        "ethanh05",
-        "ysscores"
-      ],
-      "match_url": "https://icdb.tv/match/340234-Athletic-Bilbao-v-Real-Betis"
-    },
-    {
-      "title": "Chelsea v Aston Villa",
-      "teams": [
-        "Chelsea",
-        "Aston Villa"
-      ],
-      "date": "21/12/2026",
-      "time": "20:00",
-      "tournament": "English Premier League",
-      "channels": [
-        "Premier League TV",
-        "Chelsea TV (Radio)",
-        "talkSPORT",
-        "BBC Radio London",
-        "talkSPORT International",
-        "CFC+ ($/geo/R)",
-        "Sky Sports News / HD",
-        "Vidio",
-        "Sky Sports Main Event HD",
-        "USA Network App (USA)",
-        "FlashScore Germany",
-        "talkSPORT App",
-        "Sky Sports Main Event UHD",
-        "Canal+ Foot HD",
-        "SCTV / HD",
-        "beIN 4K",
-        "beIN Sports MENA 1 HD",
-        "Sky Sports Audio Description",
-        "BBC RADIO 5 LIVE",
-        "Sky Sports (highlights) and9more channels"
-      ],
-      "commentators": [
-        "AndyRoo_0860",
-        "AnthonyB94",
-        "Cr17",
-        "Crowe24",
-        "HWP",
-        "Mikhail17",
-        "SonnyCorry",
-        "apltle12",
-        "ethanh05",
-        "ysscores"
-      ],
-      "match_url": "https://icdb.tv/match/340088-Chelsea-v-Aston-Villa"
-    },
-    {
-      "title": "Celta Vigo II v Eldense",
-      "teams": [
-        "Celta Vigo II",
-        "Eldense"
-      ],
-      "date": "21/12/2026",
-      "time": "19:30",
-      "tournament": "Spanish La Liga 2",
-      "channels": [
-        "World Feed"
-      ],
-      "commentators": [
-        "HWP"
-      ],
-      "match_url": "https://icdb.tv/match/340844-Celta-Vigo-II-v-Eldense"
-    },
-    {
-      "title": "BBC Sportscene",
-      "date": "21/12/2026",
-      "time": "19:15",
-      "tournament": "Scottish SWPL 1",
-      "channels": [
-        "BBC Scotland / HD",
-        "BBC Sportscene",
-        "BBC iPlayer (geo/R)"
-      ],
-      "commentators": [
-        "HWP"
-      ],
-      "match_url": "https://icdb.tv/match/341765-BBC-Sportscene"
-    },
-    {
-      "title": "BBC Monday Night Club",
-      "date": "21/12/2026",
+      "date": "22/12/2026",
       "time": "19:00",
-      "tournament": "British Football",
+      "tournament": "English Football League Trophy",
       "channels": [
-        "BBC RADIO 5 LIVE",
-        "BBC Sounds APP",
-        "BBC Sport Online",
-        "BBC iPlayer (geo/R)",
-        "Youtube: BBC Football"
+        "BBC Radio Leicester",
+        "Foxes Hub",
+        "talkSPORT"
+      ],
+      "commentators": [
+        "M7",
+        "Penfold1982"
+      ],
+      "match_url": "https://icdb.tv/match/341896-Barnet-v-Leicester-City"
+    },
+    {
+      "title": "CR Belouizdad v JS Kabylie",
+      "teams": [
+        "CR Belouizdad",
+        "JS Kabylie"
+      ],
+      "date": "22/12/2026",
+      "time": "19:00",
+      "tournament": "Algerian Ligue 1",
+      "channels": [
+        "TV 6 HD Algérie"
+      ],
+      "commentators": [
+        "ysscores"
+      ],
+      "match_url": "https://icdb.tv/match/341850-CR-Belouizdad-v-JS-Kabylie"
+    },
+    {
+      "title": "Wycombe Wanderers v Arsenal U-21",
+      "teams": [
+        "Wycombe Wanderers",
+        "Arsenal U-21"
+      ],
+      "date": "22/12/2026",
+      "time": "19:00",
+      "tournament": "English League Trophy",
+      "channels": [
+        "Sky Sports (highlights)",
+        "Sky Sports+ [via APP]"
       ],
       "commentators": [
         "Crowe24"
       ],
-      "match_url": "https://icdb.tv/match/338502-BBC-Monday-Night-Club"
+      "match_url": "https://icdb.tv/match/339421-Wycombe-Wanderers-v-Arsenal-U21"
     },
     {
-      "title": "Rio Ave v Benfica",
+      "title": "Notts County v Blackpool",
       "teams": [
-        "Rio Ave",
-        "Benfica"
+        "Notts County",
+        "Blackpool"
       ],
-      "date": "21/12/2026",
-      "time": "18:45",
-      "tournament": "Portuguese Liga 1",
+      "date": "22/12/2026",
+      "time": "19:00",
+      "tournament": "English League Trophy",
       "channels": [
-        "DAZN Italia ($/geo/R)",
-        "Eleven Sports 1 Polska HD",
-        "Shasha",
-        "Sporty TV Africa HD",
-        "Vidio",
-        "World Feed",
-        "beIN Connect USA",
-        "beIN Sports US 4"
+        "BBC Radio Nottingham"
       ],
       "commentators": [
-        "Guest-SC",
-        "Mikhail17",
-        "apltle12",
-        "ethanh05",
+        "M7"
+      ],
+      "match_url": "https://icdb.tv/match/339418-Notts-County-v-Blackpool"
+    },
+    {
+      "title": "National Bank v El Qanah",
+      "teams": [
+        "National Bank",
+        "El Qanah"
+      ],
+      "date": "22/12/2026",
+      "time": "18:00",
+      "tournament": "Egyptian Premier League",
+      "channels": [
+        "On Sport Max"
+      ],
+      "commentators": [
         "ysscores"
       ],
-      "match_url": "https://icdb.tv/match/340986-Rio-Ave-v-Benfica"
+      "match_url": "https://icdb.tv/match/341449-National-Bank-v-El-Qanah"
     },
     {
-      "title": "Al Ittihad v Al Shabab",
+      "title": "Ghazl El Mahalla v Al Mokawloon",
       "teams": [
-        "Al Ittihad",
-        "Al Shabab"
+        "Ghazl El Mahalla",
+        "Al Mokawloon"
       ],
-      "date": "21/12/2026",
-      "time": "17:30",
-      "tournament": "Saudi Pro League",
+      "date": "22/12/2026",
+      "time": "18:00",
+      "tournament": "Egyptian Premier League",
       "channels": [
-        "ESPN Africa",
-        "FOX ONE (USA) [$] (geo/R)",
-        "Fox Sports 2 USA HD",
-        "SPOTV Asia HD",
-        "ST Sports Life",
-        "SuperSport ESPN HD",
-        "Thmanyah 1",
-        "Vidio",
-        "Vision+ ($/geo/R)",
-        "World Feed",
-        "YouTube: Saudi Pro League"
+        "ON Sport"
       ],
       "commentators": [
-        "HWP",
-        "Mikhail17",
         "ysscores"
       ],
-      "match_url": "https://icdb.tv/match/330098-Al-Ittihad-v-Al-Shabab"
+      "match_url": "https://icdb.tv/match/341448-Ghazl-El-Mahalla-v-Al-Mokawloon"
     },
     {
-      "title": "Wolfsburg v Union Berlin",
+      "title": "Asyut Petroleum v ENPPI",
       "teams": [
-        "Wolfsburg",
-        "Union Berlin"
+        "Asyut Petroleum",
+        "ENPPI"
       ],
-      "date": "21/12/2026",
-      "time": "17:00",
-      "tournament": "German Frauen Bundesliga",
+      "date": "22/12/2026",
+      "time": "15:00",
+      "tournament": "Egyptian Premier League",
       "channels": [
-        "ARD-Hörfunk",
-        "DAZN 1 Bar Deutsch HD",
-        "DAZN Deutsch ($/geo/R)",
-        "Magenta Deutsch Sport ($/geo/R)",
-        "Sport 1 Germany HD",
-        "World Feed"
+        "On Sport Plus"
       ],
       "commentators": [
-        "HWP",
-        "ethanh05"
-      ],
-      "match_url": "https://icdb.tv/match/340620-Wolfsburg-v-Union-Berlin"
-    },
-    {
-      "title": "Trabzonspor v Kocaelispor",
-      "teams": [
-        "Trabzonspor",
-        "Kocaelispor"
-      ],
-      "date": "21/12/2026",
-      "time": "17:00",
-      "tournament": "Türkiye Süper Lig",
-      "channels": [
-        "beIN Sports US HD",
-        "ESPN 2 Africa",
-        "World Feed",
-        "beIN Sports Australia 3 HD",
-        "beIN Sports US 3",
-        "SuperSport ESPN 2 HD",
-        "beIN Sports MENA 2 HD"
-      ],
-      "commentators": [
-        "HWP",
         "ysscores"
       ],
-      "match_url": "https://icdb.tv/match/340087-Trabzonspor-v-Kocaelispor"
-    },
-    {
-      "title": "Bristol City v Nottingham Forest",
-      "teams": [
-        "Bristol City",
-        "Nottingham Forest"
-      ],
-      "date": "21/12/2026",
-      "time": "17:00",
-      "tournament": "English WSL 2",
-      "channels": [
-        "YouTube: Barclays Women's Super League 2"
-      ],
-      "commentators": [
-        "AndyRoo_0860"
-      ],
-      "match_url": "https://icdb.tv/match/340086-Bristol-City-v-Nottingham-Forest"
-    },
-    {
-      "title": "Al Riyadh v Al Hilal",
-      "teams": [
-        "Al Riyadh",
-        "Al Hilal"
-      ],
-      "date": "21/12/2026",
-      "time": "14:45",
-      "tournament": "Saudi Pro League",
-      "channels": [
-        "World Feed",
-        "Thmanyah 2"
-      ],
-      "commentators": [
-        "HWP",
-        "ysscores"
-      ],
-      "match_url": "https://icdb.tv/match/330087-Al-Riyadh-v-Al-Hilal"
-    },
-    {
-      "title": "Sky Sports Ref Watch",
-      "date": "21/12/2026",
-      "time": "11:00",
-      "tournament": "British Football",
-      "channels": [
-        "Sky Sports News / HD",
-        "Sky Sports Premier League HD",
-        "Sky Sports Ref Watch"
-      ],
-      "commentators": [
-        "AnthonyB94"
-      ],
-      "match_url": "https://icdb.tv/match/341823-Sky-Sports-Ref-Watch"
+      "match_url": "https://icdb.tv/match/341447-Asyut-Petroleum-v-ENPPI"
     }
   ]
 }
