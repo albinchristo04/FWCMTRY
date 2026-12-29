@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-29T13:18:05.104260+00:00",
+  "scraped_at": "2026-12-29T21:45:18.748979+00:00",
   "source": "https://icdb.tv/",
-  "total_matches": 45,
+  "total_matches": 77,
   "matches": [
     {
       "title": "BBC Match of the Day",
@@ -46,6 +46,9 @@
         "SiriusXM FC",
         "Sky Sports News / HD",
         "Sky Sports Premier League HD",
+        "U-Next",
+        "USA Network App (USA)",
+        "USA Network HD",
         "talkSPORT",
         "talkSPORT App",
         "talkSPORT International"
@@ -68,12 +71,16 @@
       "time": "20:15",
       "tournament": "English Premier League",
       "channels": [
+        "NBCSN",
+        "Peacock USA ($/geo/R)",
         "SiriusXM FC Extra",
+        "U-Next",
         "talkSPORT App",
         "talkSPORT International"
       ],
       "commentators": [
         "Crowe24",
+        "apltle12",
         "bigddan11"
       ],
       "match_url": "https://icdb.tv/match/341203-Ipswich-Town-v-Chelsea"
@@ -91,6 +98,24 @@
         "SonnyCorry"
       ],
       "match_url": "https://icdb.tv/match/341718-OPEN-ALL-MICS"
+    },
+    {
+      "title": "St Johnstone v Hearts",
+      "teams": [
+        "St Johnstone",
+        "Hearts"
+      ],
+      "date": "30/12/2026",
+      "time": "19:45",
+      "tournament": "Scottish Premiership",
+      "channels": [
+        "Hearts TV",
+        "SaintsTV (St Johnstone)"
+      ],
+      "commentators": [
+        "SonnyCorry"
+      ],
+      "match_url": "https://icdb.tv/match/341202-St-Johnstone-v-Hearts"
     },
     {
       "title": "Rangers v Dundee",
@@ -113,6 +138,59 @@
       "match_url": "https://icdb.tv/match/341201-Rangers-v-Dundee"
     },
     {
+      "title": "Kilmarnock v Falkirk",
+      "teams": [
+        "Kilmarnock",
+        "Falkirk"
+      ],
+      "date": "30/12/2026",
+      "time": "19:45",
+      "tournament": "Scottish Premiership",
+      "channels": [
+        "Falkirk TV [$]",
+        "KillieTV"
+      ],
+      "commentators": [
+        "HWP",
+        "SonnyCorry"
+      ],
+      "match_url": "https://icdb.tv/match/341200-Kilmarnock-v-Falkirk"
+    },
+    {
+      "title": "Hibernian v St Mirren",
+      "teams": [
+        "Hibernian",
+        "St Mirren"
+      ],
+      "date": "30/12/2026",
+      "time": "19:45",
+      "tournament": "Scottish Premiership",
+      "channels": [
+        "Hibs TV"
+      ],
+      "commentators": [
+        "SonnyCorry"
+      ],
+      "match_url": "https://icdb.tv/match/341199-Hibernian-v-St-Mirren"
+    },
+    {
+      "title": "Aberdeen v Motherwell",
+      "teams": [
+        "Aberdeen",
+        "Motherwell"
+      ],
+      "date": "30/12/2026",
+      "time": "19:45",
+      "tournament": "Scottish Premiership",
+      "channels": [
+        "Red TV ($/geo/R)"
+      ],
+      "commentators": [
+        "SonnyCorry"
+      ],
+      "match_url": "https://icdb.tv/match/341198-Aberdeen-v-Motherwell"
+    },
+    {
       "title": "Dundee United v Celtic",
       "teams": [
         "Dundee United",
@@ -122,13 +200,13 @@
       "time": "19:45",
       "tournament": "Scottish Premiership",
       "channels": [
-        "Premier Sports 1 HD",
-        "World Feed",
-        "BBC Sounds APP",
+        "BBC Radio 5 Sports Extra 2",
         "BBC Radio Scotland (Online)",
+        "BBC Sounds APP",
         "BBC Sport Online (Audio)",
+        "Premier Sports 1 HD",
         "Premier Sports Player UK (£/geo/R)",
-        "BBC Radio 5 Sports Extra 2"
+        "World Feed"
       ],
       "commentators": [
         "HWP",
@@ -147,12 +225,14 @@
       "tournament": "English Premier League",
       "channels": [
         "Sky Sports News / HD",
+        "U-Next",
         "talkSPORT App",
         "talkSPORT International"
       ],
       "commentators": [
         "Crowe24",
         "SonnyCorry",
+        "apltle12",
         "bigddan11"
       ],
       "match_url": "https://icdb.tv/match/341195-Coventry-City-v-Brentford"
@@ -167,10 +247,11 @@
       "time": "19:30",
       "tournament": "English Premier League",
       "channels": [
-        "talkSPORT International",
-        "talkSPORT App",
+        "Sky Sports (highlights)",
         "Sky Sports Golf HD",
-        "Sky Sports (highlights)"
+        "U-Next",
+        "talkSPORT App",
+        "talkSPORT International"
       ],
       "commentators": [
         "Crowe24",
@@ -190,12 +271,18 @@
       "time": "19:30",
       "tournament": "English Premier League",
       "channels": [
+        "Fulham FC TV ($/geo/R)",
+        "NBCSN",
+        "Peacock USA ($/geo/R)",
         "SiriusXM FC Extra",
         "Sky Sports News / HD",
+        "U-Next",
         "talkSPORT International"
       ],
       "commentators": [
+        "Crowe24",
         "SonnyCorry",
+        "apltle12",
         "bigddan11"
       ],
       "match_url": "https://icdb.tv/match/341193-Fulham-v-Arsenal"
@@ -210,18 +297,20 @@
       "time": "19:30",
       "tournament": "English Premier League",
       "channels": [
-        "Sky Sports Main Event HD",
-        "Sky Sports News / HD",
         "BBC Radio Newcastle",
-        "talkSPORT International",
+        "SiriusXM FC Extra",
         "Sky Sports (highlights)",
+        "Sky Sports Main Event HD",
         "Sky Sports Main Event UHD",
-        "SiriusXM FC Extra"
+        "Sky Sports News / HD",
+        "U-Next",
+        "talkSPORT International"
       ],
       "commentators": [
         "Crowe24",
         "HWP",
         "SonnyCorry",
+        "apltle12",
         "bigddan11"
       ],
       "match_url": "https://icdb.tv/match/341192-Manchester-United-v-Sunderland"
@@ -237,11 +326,13 @@
       "tournament": "English Premier League",
       "channels": [
         "BBC Radio Newcastle",
+        "Premier League App",
         "talkSPORT App",
         "talkSPORT International"
       ],
       "commentators": [
         "Crowe24",
+        "Mikhail17",
         "bigddan11"
       ],
       "match_url": "https://icdb.tv/match/341191-Newcastle-United-v-Nottingham-Forest"
@@ -307,21 +398,34 @@
       "time": "20:15",
       "tournament": "English Premier League",
       "channels": [
-        "BBC Radio Merseyside",
-        "City+",
-        "Recast: Manchester City [$]",
-        "SiriusXM FC",
-        "World Feed",
-        "YouTube: Man City",
+        "Sky Sports+ Channel",
+        "BBC Match of the Day",
+        "Telemundo App (USA)",
+        "U-Next",
         "beIN Sports MENA 1 HD",
-        "talkSPORT",
-        "talkSPORT 2",
+        "Flashscore UK",
         "talkSPORT App",
-        "talkSPORT International"
+        "USA Network App (USA)",
+        "Sky Sports News / HD",
+        "BBC RADIO 5 LIVE",
+        "talkSPORT",
+        "talkSPORT International",
+        "BBC (highlights)",
+        "Canal+ Live 1 France HD",
+        "HBO Max Central America [$] (geo/R)",
+        "Telemundo (usa)",
+        "YouTube: Man City",
+        "Sky Sports (highlights)",
+        "TNT (México) / HD",
+        "BBC Radio Merseyside and13more channels"
       ],
       "commentators": [
         "AndyRoo_0860",
+        "AnthonyB94",
         "Crowe24",
+        "HWP",
+        "SYLVESTRE",
+        "SonnyCorry",
         "apltle12",
         "bigddan11",
         "ysscores"
@@ -338,12 +442,139 @@
       "time": "20:15",
       "tournament": "English Championship",
       "channels": [
-        "beIN Sports MENA 5 HD"
+        "BBC RADIO 5 LIVE",
+        "BBC Radio London (DAB)",
+        "ITV English Football League Highlights",
+        "Sky Sports (highlights)",
+        "Sky Sports Football HD",
+        "Sky Sports News / HD",
+        "World Feed",
+        "beIN Sports MENA 5 HD",
+        "talkSPORT"
       ],
       "commentators": [
+        "Crowe24",
+        "HWP",
+        "SonnyCorry",
+        "apltle12",
         "ysscores"
       ],
       "match_url": "https://icdb.tv/match/341130-Southampton-v-West-Ham-United"
+    },
+    {
+      "title": "Reading v Peterborough United",
+      "teams": [
+        "Reading",
+        "Peterborough United"
+      ],
+      "date": "29/12/2026",
+      "time": "20:00",
+      "tournament": "English League One",
+      "channels": [
+        "Royals TV",
+        "Soccer Special"
+      ],
+      "commentators": [
+        "Crowe24",
+        "LukeA206"
+      ],
+      "match_url": "https://icdb.tv/match/341992-Reading-v-Peterborough-United"
+    },
+    {
+      "title": "Birmingham City v Cardiff City",
+      "teams": [
+        "Birmingham City",
+        "Cardiff City"
+      ],
+      "date": "29/12/2026",
+      "time": "20:00",
+      "tournament": "English Championship",
+      "channels": [
+        "BBC RADIO 5 LIVE",
+        "ITV English Football League Highlights",
+        "Sky Sports (highlights)",
+        "Sky Sports+ [via APP]",
+        "Soccer Special"
+      ],
+      "commentators": [
+        "Crowe24",
+        "LukeA206",
+        "apltle12"
+      ],
+      "match_url": "https://icdb.tv/match/341129-Birmingham-City-v-Cardiff-City"
+    },
+    {
+      "title": "York City v Fleetwood Town",
+      "teams": [
+        "York City",
+        "Fleetwood Town"
+      ],
+      "date": "29/12/2026",
+      "time": "19:45",
+      "tournament": "English League Two",
+      "channels": [
+        "BBC Radio Lancashire"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/341991-York-City-v-Fleetwood-Town"
+    },
+    {
+      "title": "Walsall v Chesterfield",
+      "teams": [
+        "Walsall",
+        "Chesterfield"
+      ],
+      "date": "29/12/2026",
+      "time": "19:45",
+      "tournament": "English League Two",
+      "channels": [
+        "BBC Radio Sheffield",
+        "Saddlers+"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/341990-Walsall-v-Chesterfield"
+    },
+    {
+      "title": "Swindon Town v Exeter City",
+      "teams": [
+        "Swindon Town",
+        "Exeter City"
+      ],
+      "date": "29/12/2026",
+      "time": "19:45",
+      "tournament": "English League Two",
+      "channels": [
+        "BBC Radio Wiltshire"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/341989-Swindon-Town-v-Exeter-City"
+    },
+    {
+      "title": "Rochdale v Salford City",
+      "teams": [
+        "Rochdale",
+        "Salford City"
+      ],
+      "date": "29/12/2026",
+      "time": "19:45",
+      "tournament": "English League Two",
+      "channels": [
+        "BBC RADIO 5 LIVE",
+        "BBC Radio Manchester",
+        "ITV English Football League Highlights",
+        "Sky Sports (highlights)",
+        "Sky Sports+ [via APP]"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/341988-Rochdale-v-Salford-City"
     },
     {
       "title": "Port Vale v Bristol Rovers",
@@ -381,6 +612,148 @@
       "match_url": "https://icdb.tv/match/341985-Newport-County-v-Shrewsbury-Town"
     },
     {
+      "title": "Colchester United v Crawley Town",
+      "teams": [
+        "Colchester United",
+        "Crawley Town"
+      ],
+      "date": "29/12/2026",
+      "time": "19:45",
+      "tournament": "English League Two",
+      "channels": [
+        "iFollow (Crawley Town)"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/341983-Colchester-United-v-Crawley-Town"
+    },
+    {
+      "title": "Sheffield Wednesday v Mansfield Town",
+      "teams": [
+        "Sheffield Wednesday",
+        "Mansfield Town"
+      ],
+      "date": "29/12/2026",
+      "time": "19:45",
+      "tournament": "English League One",
+      "channels": [
+        "BBC Radio Sheffield",
+        "iFollow (Mansfield Town)"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/341981-Sheffield-Wednesday-v-Mansfield-Town"
+    },
+    {
+      "title": "Plymouth Argyle v Milton Keynes Dons",
+      "teams": [
+        "Plymouth Argyle",
+        "Milton Keynes Dons"
+      ],
+      "date": "29/12/2026",
+      "time": "19:45",
+      "tournament": "English League One",
+      "channels": [
+        "Argyle TV ($/geo/R)"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/341980-Plymouth-Argyle-v-Milton-Keynes-Dons"
+    },
+    {
+      "title": "Cambridge United v Doncaster Rovers",
+      "teams": [
+        "Cambridge United",
+        "Doncaster Rovers"
+      ],
+      "date": "29/12/2026",
+      "time": "19:45",
+      "tournament": "English League One",
+      "channels": [
+        "BBC Radio Sheffield",
+        "Rovers+"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/341979-Cambridge-United-v-Doncaster-Rovers"
+    },
+    {
+      "title": "Bromley v Oxford United",
+      "teams": [
+        "Bromley",
+        "Oxford United"
+      ],
+      "date": "29/12/2026",
+      "time": "19:45",
+      "tournament": "English League One",
+      "channels": [
+        "BBC RADIO 5 LIVE"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/341978-Bromley-v-Oxford-United"
+    },
+    {
+      "title": "Blackpool v Bradford City",
+      "teams": [
+        "Blackpool",
+        "Bradford City"
+      ],
+      "date": "29/12/2026",
+      "time": "19:45",
+      "tournament": "English League One",
+      "channels": [
+        "BBC Radio Lancashire",
+        "BBC Radio Leeds (DAB Bradford)"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/341977-Blackpool-v-Bradford-City"
+    },
+    {
+      "title": "Barnsley v Burton Albion",
+      "teams": [
+        "Barnsley",
+        "Burton Albion"
+      ],
+      "date": "29/12/2026",
+      "time": "19:45",
+      "tournament": "English League One",
+      "channels": [
+        "BBC Radio Sheffield",
+        "ITV English Football League Highlights",
+        "Sky Sports (highlights)",
+        "Sky Sports+ [via APP]"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/341976-Barnsley-v-Burton-Albion"
+    },
+    {
+      "title": "AFC Wimbledon v Luton Town",
+      "teams": [
+        "AFC Wimbledon",
+        "Luton Town"
+      ],
+      "date": "29/12/2026",
+      "time": "19:45",
+      "tournament": "English League One",
+      "channels": [
+        "BBC Three Counties Radio (DAB)"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/341975-AFC-Wimbledon-v-Luton-Town"
+    },
+    {
       "title": "Grimsby Town v Oldham Athletic",
       "teams": [
         "Grimsby Town",
@@ -398,6 +771,45 @@
       "match_url": "https://icdb.tv/match/341927-Grimsby-Town-v-Oldham-Athletic"
     },
     {
+      "title": "Crewe Alexandra v Tranmere Rovers",
+      "teams": [
+        "Crewe Alexandra",
+        "Tranmere Rovers"
+      ],
+      "date": "29/12/2026",
+      "time": "19:45",
+      "tournament": "English League Two",
+      "channels": [
+        "Sky Sports (highlights)",
+        "ITV English Football League Highlights",
+        "Sky Sports+ [via APP]"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/341900-Crewe-Alexandra-v-Tranmere-Rovers"
+    },
+    {
+      "title": "Stockport County v Huddersfield Town",
+      "teams": [
+        "Stockport County",
+        "Huddersfield Town"
+      ],
+      "date": "29/12/2026",
+      "time": "19:45",
+      "tournament": "English League One",
+      "channels": [
+        "BBC RADIO 5 LIVE",
+        "BBC Radio Leeds",
+        "Soccer Special"
+      ],
+      "commentators": [
+        "Crowe24",
+        "LukeA206"
+      ],
+      "match_url": "https://icdb.tv/match/341899-Stockport-County-v-Huddersfield-Town"
+    },
+    {
       "title": "Swansea City v Queens Park Rangers",
       "teams": [
         "Swansea City",
@@ -407,15 +819,41 @@
       "time": "19:45",
       "tournament": "English Championship",
       "channels": [
-        "Sky Sports (highlights)",
+        "BBC RADIO 5 LIVE",
         "ITV English Football League Highlights",
-        "Sky Sports+ [via APP]"
+        "QPR+",
+        "Sky Sports (highlights)",
+        "Sky Sports+ [via APP]",
+        "Soccer Special"
       ],
       "commentators": [
         "AndyRoo_0860",
-        "Crowe24"
+        "Crowe24",
+        "LukeA206",
+        "apltle12"
       ],
       "match_url": "https://icdb.tv/match/341122-Swansea-City-v-Queens-Park-Rangers"
+    },
+    {
+      "title": "Norwich City v Charlton Athletic",
+      "teams": [
+        "Norwich City",
+        "Charlton Athletic"
+      ],
+      "date": "29/12/2026",
+      "time": "19:45",
+      "tournament": "English Championship",
+      "channels": [
+        "CharltonTV",
+        "ITV English Football League Highlights",
+        "Sky Sports (highlights)",
+        "Sky Sports+ [via APP]",
+        "Soccer Special"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/341121-Norwich-City-v-Charlton-Athletic"
     },
     {
       "title": "Middlesbrough v Bolton Wanderers",
@@ -427,15 +865,66 @@
       "time": "19:45",
       "tournament": "English Championship",
       "channels": [
+        "BBC RADIO 5 LIVE",
         "BBC Radio Manchester",
+        "Bolton FM",
         "ITV English Football League Highlights",
         "Sky Sports (highlights)",
-        "Sky Sports+ [via APP]"
+        "Sky Sports+ [via APP]",
+        "Soccer Special",
+        "Wanderers TV (Bolton Wanderers)",
+        "talkSPORT"
       ],
       "commentators": [
-        "Crowe24"
+        "AnthonyB94",
+        "Crowe24",
+        "M7"
       ],
       "match_url": "https://icdb.tv/match/341120-Middlesbrough-v-Bolton-Wanderers"
+    },
+    {
+      "title": "Derby County v Sheffield United",
+      "teams": [
+        "Derby County",
+        "Sheffield United"
+      ],
+      "date": "29/12/2026",
+      "time": "19:45",
+      "tournament": "English Championship",
+      "channels": [
+        "BBC Radio Derby",
+        "BBC Radio Sheffield",
+        "Soccer Special"
+      ],
+      "commentators": [
+        "Crowe24",
+        "LukeA206",
+        "M7"
+      ],
+      "match_url": "https://icdb.tv/match/341119-Derby-County-v-Sheffield-United"
+    },
+    {
+      "title": "West Bromwich Albion v Preston N.E.",
+      "teams": [
+        "West Bromwich Albion",
+        "Preston N.E."
+      ],
+      "date": "29/12/2026",
+      "time": "19:45",
+      "tournament": "English Championship",
+      "channels": [
+        "BBC RADIO 5 LIVE",
+        "BBC Radio WM (DAB Black Country)",
+        "Soccer Special",
+        "WBA Radio",
+        "WBA TV ($/geo/R)",
+        "talkSPORT"
+      ],
+      "commentators": [
+        "AnthonyB94",
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/341118-West-Bromwich-Albion-v-Preston-NE"
     },
     {
       "title": "Bristol City v Stoke City",
@@ -447,13 +936,87 @@
       "time": "19:45",
       "tournament": "English Championship",
       "channels": [
+        "BBC RADIO 5 LIVE",
         "BBC Radio Bristol (FM)",
-        "BBC Radio Somerset (FM)"
+        "BBC Radio Somerset (FM)",
+        "Soccer Special",
+        "talkSPORT"
       ],
       "commentators": [
-        "Crowe24"
+        "Crowe24",
+        "LukeA206"
       ],
       "match_url": "https://icdb.tv/match/341117-Bristol-City-v-Stoke-City"
+    },
+    {
+      "title": "Watford v Wolves",
+      "teams": [
+        "Watford",
+        "Wolves"
+      ],
+      "date": "29/12/2026",
+      "time": "19:45",
+      "tournament": "English Championship",
+      "channels": [
+        "BBC RADIO 5 LIVE",
+        "ITV English Football League Highlights",
+        "Sky Sports (highlights)",
+        "Sky Sports+ [via APP]",
+        "Soccer Special",
+        "Wolves App (English)",
+        "Wolves TV ($/geo/R)",
+        "talkSPORT"
+      ],
+      "commentators": [
+        "Crowe24",
+        "LukeA206"
+      ],
+      "match_url": "https://icdb.tv/match/341116-Watford-v-Wolves"
+    },
+    {
+      "title": "Millwall v Portsmouth",
+      "teams": [
+        "Millwall",
+        "Portsmouth"
+      ],
+      "date": "29/12/2026",
+      "time": "19:45",
+      "tournament": "English Championship",
+      "channels": [
+        "BBC Radio London",
+        "BBC Radio Solent",
+        "Express FM",
+        "Pompey+",
+        "Soccer Special"
+      ],
+      "commentators": [
+        "Crowe24",
+        "LukeA206"
+      ],
+      "match_url": "https://icdb.tv/match/341115-Millwall-v-Portsmouth"
+    },
+    {
+      "title": "Burnley v Lincoln City",
+      "teams": [
+        "Burnley",
+        "Lincoln City"
+      ],
+      "date": "29/12/2026",
+      "time": "19:45",
+      "tournament": "English Championship",
+      "channels": [
+        "BBC Radio Lancashire (FM)",
+        "ITV English Football League Highlights",
+        "Sky Sports (highlights)",
+        "Sky Sports+ [via APP]",
+        "Soccer Special"
+      ],
+      "commentators": [
+        "Crowe24",
+        "LukeA206",
+        "apltle12"
+      ],
+      "match_url": "https://icdb.tv/match/341114-Burnley-v-Lincoln-City"
     },
     {
       "title": "Wycombe Wanderers v Stevenage",
@@ -465,12 +1028,73 @@
       "time": "19:45",
       "tournament": "English League One",
       "channels": [
-        "Wycombe Sound"
+        "Wycombe Sound",
+        "BBC Three Counties Radio (FM)"
       ],
       "commentators": [
-        "CharlieGoff"
+        "CharlieGoff",
+        "Crowe24"
       ],
       "match_url": "https://icdb.tv/match/341113-Wycombe-Wanderers-v-Stevenage"
+    },
+    {
+      "title": "Leyton Orient v Leicester City",
+      "teams": [
+        "Leyton Orient",
+        "Leicester City"
+      ],
+      "date": "29/12/2026",
+      "time": "19:45",
+      "tournament": "English League One",
+      "channels": [
+        "BBC Radio Leicester",
+        "ITV English Football League Highlights",
+        "Orient Live",
+        "Sky Sports (highlights)",
+        "Sky Sports+ [via APP]"
+      ],
+      "commentators": [
+        "Crowe24",
+        "Penfold1982"
+      ],
+      "match_url": "https://icdb.tv/match/341112-Leyton-Orient-v-Leicester-City"
+    },
+    {
+      "title": "Gillingham v Barnet",
+      "teams": [
+        "Gillingham",
+        "Barnet"
+      ],
+      "date": "29/12/2026",
+      "time": "19:45",
+      "tournament": "English League Two",
+      "channels": [
+        "BBC RADIO 5 LIVE",
+        "Soccer Special"
+      ],
+      "commentators": [
+        "Crowe24",
+        "LukeA206"
+      ],
+      "match_url": "https://icdb.tv/match/341111-Gillingham-v-Barnet"
+    },
+    {
+      "title": "Accrington Stanley v Rotherham United",
+      "teams": [
+        "Accrington Stanley",
+        "Rotherham United"
+      ],
+      "date": "29/12/2026",
+      "time": "19:45",
+      "tournament": "English League Two",
+      "channels": [
+        "BBC Radio Lancashire",
+        "BBC Radio Sheffield (FM)"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/341110-Accrington-Stanley-v-Rotherham-United"
     },
     {
       "title": "Hull City v Leeds United",
@@ -482,13 +1106,31 @@
       "time": "19:30",
       "tournament": "English Premier League",
       "channels": [
+        "BBC RADIO 5 LIVE",
         "BBC Radio Humberside",
         "BBC Radio Leeds (FM)",
+        "FlashScore (audio)",
+        "FlashScore App",
+        "Flashscore UK",
+        "LUTV ($/geo/R)",
+        "Sky Sports (highlights)",
+        "Sky Sports News / HD",
+        "Sky Sports+ Channel",
+        "U-Next",
+        "World Feed",
         "beIN Sports MENA 3 HD",
+        "talkRadio",
+        "talkSPORT",
+        "talkSPORT App",
         "talkSPORT International"
       ],
       "commentators": [
+        "AnthonyB94",
         "Crowe24",
+        "HWP",
+        "RussVMedia",
+        "SonnyCorry",
+        "apltle12",
         "bigddan11",
         "ysscores"
       ],
@@ -504,16 +1146,35 @@
       "time": "19:30",
       "tournament": "English Premier League",
       "channels": [
-        "SiriusXM FC Extra",
-        "Sky Sports News / HD",
-        "beIN Sports MENA 2 HD",
+        "NBCSN",
+        "Flashscore UK",
+        "FlashScore (audio)",
         "talkSPORT",
         "talkSPORT App",
-        "talkSPORT International"
+        "Peacock USA ($/geo/R)",
+        "BBC RADIO 5 LIVE",
+        "BBC Radio Surrey",
+        "Disney+ South America [$]",
+        "Sky Sports (highlights)",
+        "FOX ONE (México) [$] (geo/R)",
+        "World Feed",
+        "U-Next",
+        "FlashScore App",
+        "Sky Sports Main Event HD",
+        "Canal+ Live 2 France HD",
+        "SCTV / HD",
+        "talkSPORT International",
+        "Sky Sports News / HD",
+        "BBC Radio Sussex and7more channels"
       ],
       "commentators": [
+        "AnthonyB94",
         "Crowe24",
+        "HWP",
+        "Mikhail17",
+        "SYLVESTRE",
         "SonnyCorry",
+        "apltle12",
         "bigddan11",
         "ysscores"
       ],
@@ -592,11 +1253,20 @@
       "time": "18:00",
       "tournament": "English Championship",
       "channels": [
+        "Sky Sports Football HD",
+        "Sky Sports Main Event HD",
+        "beIN Sports MENA 5 HD",
+        "World Feed",
+        "Sky Sports News / HD",
         "BBC Radio Lancashire",
-        "beIN Sports MENA 5 HD"
+        "Sky Sports (highlights)",
+        "ITV English Football League Highlights",
+        "Sky Sports Main Event UHD"
       ],
       "commentators": [
+        "AnthonyB94",
         "Crowe24",
+        "SonnyCorry",
         "ysscores"
       ],
       "match_url": "https://icdb.tv/match/341104-Wrexham-v-Blackburn-Rovers"
@@ -634,6 +1304,28 @@
         "ysscores"
       ],
       "match_url": "https://icdb.tv/match/341469-Wadi-Degla-v-Asyut-Petroleum"
+    },
+    {
+      "title": "Melbourne Victory v Wellington Phoenix",
+      "teams": [
+        "Melbourne Victory",
+        "Wellington Phoenix"
+      ],
+      "date": "29/12/2026",
+      "time": "08:45",
+      "tournament": "Australian A League",
+      "channels": [
+        "World Feed",
+        "Paramount+ AUS ($/geo/R)",
+        "TNT Sports 1 HD (UK)",
+        "Sky Sport 2 NZ HD",
+        "YouTube: A-Leagues (geo/R)",
+        "HBO Max (uk only) [$/geo/R]"
+      ],
+      "commentators": [
+        "HWP"
+      ],
+      "match_url": "https://icdb.tv/match/341103-Melbourne-Victory-v-Wellington-Phoenix"
     },
     {
       "title": "FC Porto v Nacional Madeira",
@@ -741,6 +1433,25 @@
       "match_url": "https://icdb.tv/match/341003-Martimo-v-Sporting-Braga"
     },
     {
+      "title": "Scarborough Athletic v Worksop Town",
+      "teams": [
+        "Scarborough Athletic",
+        "Worksop Town"
+      ],
+      "date": "28/12/2026",
+      "time": "15:00",
+      "tournament": "English National League North",
+      "channels": [
+        "BBC Radio York",
+        "BBC Sounds APP",
+        "BBC Sport Online (Audio)"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/342340-Scarborough-Athletic-v-Worksop-Town"
+    },
+    {
       "title": "Torquay United v Salisbury",
       "teams": [
         "Torquay United",
@@ -808,6 +1519,7 @@
       "tournament": "English National League 1",
       "channels": [
         "BBC Radio Cumbria",
+        "BBC Radio Tees",
         "BBC Sounds APP",
         "BBC Sport Online (Audio)"
       ],
@@ -846,6 +1558,28 @@
         "Crowe24"
       ],
       "match_url": "https://icdb.tv/match/342337-Fanzone"
+    },
+    {
+      "title": "Sydney FC v Macarthur FC",
+      "teams": [
+        "Sydney FC",
+        "Macarthur FC"
+      ],
+      "date": "28/12/2026",
+      "time": "08:00",
+      "tournament": "Australian A League",
+      "channels": [
+        "HBO Max (uk only) [$/geo/R]",
+        "Paramount+ AUS ($/geo/R)",
+        "Sky Sport 2 NZ HD",
+        "TNT Sports 1 HD (UK)",
+        "World Feed",
+        "YouTube: A-Leagues (geo/R)"
+      ],
+      "commentators": [
+        "HWP"
+      ],
+      "match_url": "https://icdb.tv/match/341007-Sydney-FC-v-Macarthur-FC"
     }
   ]
 }
