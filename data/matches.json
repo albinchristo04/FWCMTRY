@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-31T12:55:12.591340+00:00",
+  "scraped_at": "2026-12-31T21:11:40.897386+00:00",
   "source": "https://icdb.tv/",
-  "total_matches": 41,
+  "total_matches": 47,
   "matches": [
     {
       "title": "BBC Premier League Kick-Off",
@@ -160,6 +160,20 @@
       "match_url": "https://icdb.tv/match/341818-BBC-Around-the-Grounds"
     },
     {
+      "title": "Sky Soccer Special",
+      "date": "01/01/2027",
+      "time": "14:00",
+      "tournament": "British Football",
+      "channels": [
+        "Sky Sports News / HD",
+        "Soccer Special"
+      ],
+      "commentators": [
+        "SonnyCorry"
+      ],
+      "match_url": "https://icdb.tv/match/342479-Sky-Soccer-Special"
+    },
+    {
       "title": "Millwall v Wolves",
       "teams": [
         "Millwall",
@@ -169,6 +183,9 @@
       "time": "12:30",
       "tournament": "English Championship",
       "channels": [
+        "ITV English Football League Highlights",
+        "Sky Sports (highlights)",
+        "Sky Sports Football HD",
         "World Feed",
         "talkSPORT",
         "talkSPORT App"
@@ -248,6 +265,20 @@
       "match_url": "https://icdb.tv/match/342460-Lehigh-Valley-Spirits-v-Tacoma-Stars"
     },
     {
+      "title": "BBC 5 Live Sport",
+      "date": "31/12/2026",
+      "time": "19:00",
+      "tournament": "British Football",
+      "channels": [
+        "BBC RADIO 5 LIVE",
+        "BBC Sounds APP"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/342481-BBC-5-Live-Sport"
+    },
+    {
       "title": "Al Ittihad v Al Taawoun",
       "teams": [
         "Al Ittihad",
@@ -257,9 +288,12 @@
       "time": "17:00",
       "tournament": "Saudi Pro League",
       "channels": [
-        "Thmanyah 1"
+        "Thmanyah 1",
+        "Thmanyah APP",
+        "World Feed"
       ],
       "commentators": [
+        "apltle12",
         "ysscores"
       ],
       "match_url": "https://icdb.tv/match/341282-Al-Ittihad-v-Al-Taawoun"
@@ -274,12 +308,66 @@
       "time": "15:10",
       "tournament": "Saudi Pro League",
       "channels": [
-        "Thmanyah 2"
+        "Thmanyah 2",
+        "Thmanyah APP"
       ],
       "commentators": [
         "ysscores"
       ],
       "match_url": "https://icdb.tv/match/341281-Al-Kholood-v-Al-Hazem"
+    },
+    {
+      "title": "Ards v Ballinamallard United",
+      "teams": [
+        "Ards",
+        "Ballinamallard United"
+      ],
+      "date": "31/12/2026",
+      "time": "15:00",
+      "tournament": "NIFL Championship",
+      "channels": [
+        "NIFL TV ($/geo/R)"
+      ],
+      "commentators": [
+        "ethanh05"
+      ],
+      "match_url": "https://icdb.tv/match/342477-Ards-v-Ballinamallard-United"
+    },
+    {
+      "title": "Ajman v Baniyas",
+      "teams": [
+        "Ajman",
+        "Baniyas"
+      ],
+      "date": "31/12/2026",
+      "time": "13:10",
+      "tournament": "UAE League Cup",
+      "channels": [
+        "World Feed"
+      ],
+      "commentators": [
+        "HWP"
+      ],
+      "match_url": "https://icdb.tv/match/342472-Ajman-v-Baniyas"
+    },
+    {
+      "title": "Cardiff Met v Barry Town United",
+      "teams": [
+        "Cardiff Met",
+        "Barry Town United"
+      ],
+      "date": "31/12/2026",
+      "time": "12:30",
+      "tournament": "Cymru Premier",
+      "channels": [
+        "BBC iPlayer (geo/R)",
+        "BBC Sport Online",
+        "Cymru Football TV [$]"
+      ],
+      "commentators": [
+        "ethanh05"
+      ],
+      "match_url": "https://icdb.tv/match/341278-Cardiff-Met-v-Barry-Town-United"
     },
     {
       "title": "San Diego Sockers v Empire Strykers",
@@ -371,31 +459,32 @@
       "time": "20:15",
       "tournament": "English Premier League",
       "channels": [
-        "FlashScore (audio)",
-        "Sky Sports (highlights)",
+        "Astro Grandstand HD",
+        "beIN Sports MENA 2 HD",
+        "Sky Sports Main Event HD",
+        "talkSPORT",
+        "Diretta Gol - Sky Sport Calcio",
         "USA Network HD",
+        "FlashScore (audio)",
         "Astro Premier League HD",
         "Flashscore UK",
-        "U-Next",
-        "BBC (highlights)",
-        "Sky Sports Main Event UHD",
-        "Sky Sports News / HD",
-        "VillaTV",
-        "SiriusXM FC",
-        "All Red Video ($/geo/R)",
-        "USA Network App (USA)",
-        "beIN Sports MENA 2 HD",
+        "Sky Sport Arena Italia HD",
+        "Sky Sports (highlights)",
         "Astro Sports UHD",
-        "Sky Sports Audio Description",
+        "LFC TV HD (radio commentary)",
+        "All Red Video ($/geo/R)",
+        "BBC Radio Merseyside",
+        "Sky Sports Main Event UHD",
+        "Soccer Special",
         "Sky Sports Premier League HD",
-        "BBC RADIO 5 LIVE",
-        "talkSPORT International",
-        "Sky Sports Main Event HD and10more channels"
+        "SiriusXM FC",
+        "BBC RADIO 5 LIVE and12more channels"
       ],
       "commentators": [
         "AndyRoo_0860",
         "AnthonyB94",
         "Crowe24",
+        "Guest-SC",
         "HWP",
         "SonnyCorry",
         "apltle12",
@@ -414,31 +503,32 @@
       "time": "20:15",
       "tournament": "English Premier League",
       "channels": [
-        "FlashScore (audio)",
-        "SiriusXM FC Extra",
-        "talkSPORT",
-        "beIN Sports MENA 3 HD",
-        "Sky Sports (highlights)",
-        "Sky Sports Football HD",
-        "Soccer Special",
-        "NBCSN",
-        "talkSPORT App",
+        "BBC RADIO 5 LIVE",
         "World Feed",
-        "Chelsea App",
-        "U-Next",
-        "TownTV",
         "Sky Sports Cricket HD",
-        "Peacock USA ($/geo/R)",
-        "Sky Sports News / HD",
+        "Sky Sport Extra Italia / HD",
+        "talkSPORT International",
         "FlashScore App",
-        "Flashscore UK",
+        "U-Next",
+        "Sky Sport 256 Italia HD",
+        "talkSPORT",
+        "talkSPORT App",
+        "FlashScore (audio)",
+        "BBC Radio Suffolk",
+        "beIN Sports MENA 3 HD",
+        "Sky Sports News / HD",
+        "TownTV",
+        "Sky Sports Football HD",
+        "Diretta Gol - Sky Sport Calcio",
+        "NBCSN",
         "BBC (highlights)",
-        "talkSPORT International and3more channels"
+        "SiriusXM FC Extra and6more channels"
       ],
       "commentators": [
         "AndyRoo_0860",
         "AnthonyB94",
         "Crowe24",
+        "Guest-SC",
         "HWP",
         "SonnyCorry",
         "apltle12",
@@ -504,6 +594,7 @@
         "BBC Sport Online (Audio)",
         "BBC Sportscene",
         "DeeTV (Dundee)",
+        "Radio Clyde 1",
         "Rangers TV [$] (geo/R)",
         "Soccer Special"
       ],
@@ -604,6 +695,7 @@
         "Paramount+ USA ($/geo/R)",
         "Premier Sports 1 HD",
         "Premier Sports Player UK (£/geo/R)",
+        "Radio Clyde 1",
         "Sharjah Sports",
         "Soccer Special",
         "World Feed"
@@ -645,27 +737,31 @@
       "time": "19:30",
       "tournament": "English Premier League",
       "channels": [
-        "beIN Sports MENA 7 HD",
-        "World Feed",
-        "BBC Match of the Day",
-        "talkSPORT",
-        "BBC RADIO 5 LIVE",
-        "Sky Sports News / HD",
-        "Soccer Special",
-        "BBC Radio London",
-        "talkSPORT International",
-        "talkSPORT App",
-        "BBC (highlights)",
-        "FlashScore (audio)",
-        "Sky Sports (highlights)",
-        "Flashscore UK",
+        "Sky Sport 254 Italia HD",
         "U-Next",
+        "Sky Sports (highlights)",
+        "BBC Radio London",
+        "World Feed",
+        "Diretta Gol - Sky Sport Calcio",
+        "beIN Sports MENA 7 HD",
+        "Sky Sport Extra Italia / HD",
+        "BBC (highlights)",
+        "Sky Sports News / HD",
+        "FlashScore (audio)",
         "Sky Sports Tennis HD",
-        "FlashScore App"
+        "talkSPORT International",
+        "FlashScore App",
+        "Soccer Special",
+        "BBC RADIO 5 LIVE",
+        "talkSPORT",
+        "talkSPORT App",
+        "Flashscore UK",
+        "BBC Match of the Day and0more channels"
       ],
       "commentators": [
         "AnthonyB94",
         "Crowe24",
+        "Guest-SC",
         "HWP",
         "SonnyCorry",
         "apltle12",
@@ -684,28 +780,31 @@
       "time": "19:30",
       "tournament": "English Premier League",
       "channels": [
-        "beIN Sports MENA 6 HD",
-        "World Feed",
-        "BBC Match of the Day",
+        "Flashscore UK",
+        "BBC (highlights)",
+        "FlashScore (audio)",
+        "Sky Sport Extra Italia / HD",
+        "talkSPORT App",
+        "Sky Sports (highlights)",
+        "U-Next",
+        "Diretta Gol - Sky Sport Calcio",
+        "talkSPORT International",
         "talkSPORT",
         "BBC RADIO 5 LIVE",
-        "BBC Radio Solent",
-        "Sky Sports News / HD",
-        "Soccer Special",
-        "talkSPORT International",
-        "talkSPORT App",
-        "BBC Radio London (DAB)",
-        "BBC (highlights)",
+        "World Feed",
+        "FlashScore App",
         "Sky Sports Golf HD",
-        "FlashScore (audio)",
-        "Sky Sports (highlights)",
-        "Flashscore UK",
-        "U-Next",
-        "FlashScore App"
+        "Soccer Special",
+        "BBC Radio London (DAB)",
+        "BBC Radio Solent",
+        "BBC Match of the Day",
+        "Sky Sports News / HD",
+        "beIN Sports MENA 6 HD and1more channels"
       ],
       "commentators": [
         "AnthonyB94",
         "Crowe24",
+        "Guest-SC",
         "HWP",
         "SonnyCorry",
         "apltle12",
@@ -724,31 +823,32 @@
       "time": "19:30",
       "tournament": "English Premier League",
       "channels": [
-        "Canal+ Foot HD",
-        "BBC Match of the Day",
-        "Flashscore UK",
-        "BBC RADIO 5 LIVE",
-        "NBCSN",
-        "Soccer Special",
-        "Arsenal.com",
-        "Sky Sports (highlights)",
-        "FlashScore App",
-        "U-Next",
-        "talkSPORT",
-        "talkSPORT International",
-        "FlashScore (audio)",
-        "Fulham FC TV ($/geo/R)",
         "beIN Sports MENA 1 HD",
+        "Canal+ Sport 360 HD",
+        "Diretta Gol - Sky Sport Calcio",
+        "talkRadio",
+        "BBC Match of the Day",
+        "U-Next",
         "talkSPORT App",
+        "World Feed",
+        "FlashScore App",
+        "FlashScore (audio)",
+        "Peacock USA ($/geo/R)",
         "Arsenal App",
+        "talkSPORT International",
+        "Arsenal.com",
+        "Sky Sport Italia 4K UHD",
         "Sky Sports Football HD",
-        "SiriusXM FC Extra",
-        "Peacock USA ($/geo/R) and7more channels"
+        "Soccer Special",
+        "BBC Radio London",
+        "Flashscore UK",
+        "Fulham FC TV ($/geo/R) and10more channels"
       ],
       "commentators": [
         "AnthonyB94",
         "Cr17",
         "Crowe24",
+        "Guest-SC",
         "HWP",
         "SYLVESTRE",
         "SonnyCorry",
@@ -768,30 +868,31 @@
       "time": "19:30",
       "tournament": "English Premier League",
       "channels": [
-        "BBC Radio Manchester",
-        "World Feed",
-        "SiriusXM FC Extra",
         "beIN Sports MENA 4 HD",
-        "Canal+ Live 2 France HD",
-        "talkSPORT 2",
-        "FlashScore (audio)",
-        "talkSPORT International",
-        "Flashscore UK",
-        "BBC (highlights)",
-        "BBC Match of the Day",
-        "BBC RADIO 5 LIVE",
-        "Sky Sports (highlights)",
-        "BBC Radio Newcastle",
         "talkSPORT App",
-        "Canal+ Foot HD",
-        "U-Next",
+        "Soccer Special",
+        "Diretta Gol - Sky Sport Calcio",
         "FlashScore App",
+        "talkSPORT 2",
+        "World Feed",
+        "talkSPORT International",
         "Sky Sports News / HD",
-        "Sky Sports Main Event UHD and3more channels"
+        "Canal+ Live 2 France HD",
+        "BBC Radio Manchester",
+        "Sky Sports Main Event HD",
+        "BBC Radio Newcastle",
+        "BBC RADIO 5 LIVE",
+        "BBC Match of the Day",
+        "BBC (highlights)",
+        "FlashScore (audio)",
+        "Canal+ Foot HD",
+        "Sky Sport 252 Italia HD",
+        "Flashscore UK and6more channels"
       ],
       "commentators": [
         "AnthonyB94",
         "Crowe24",
+        "Guest-SC",
         "HWP",
         "SYLVESTRE",
         "SonnyCorry",
@@ -811,28 +912,31 @@
       "time": "19:30",
       "tournament": "English Premier League",
       "channels": [
-        "beIN Sports MENA 5 HD",
-        "World Feed",
-        "BBC Match of the Day",
-        "talkSPORT",
-        "BBC RADIO 5 LIVE",
-        "Sky Sports News / HD",
-        "BBC Radio Newcastle",
-        "Soccer Special",
         "BBC Radio Nottingham",
+        "Sky Sports News / HD",
+        "Premier League App",
+        "BBC Radio Newcastle",
+        "Sky Sports+ Channel",
+        "Sky Sport 253 Italia HD",
+        "talkSPORT",
+        "World Feed",
         "talkSPORT International",
         "talkSPORT App",
-        "BBC (highlights)",
+        "Diretta Gol - Sky Sport Calcio",
+        "Sky Sport Extra Italia / HD",
         "FlashScore (audio)",
-        "Sky Sports (highlights)",
+        "beIN Sports MENA 5 HD",
+        "Soccer Special",
         "Flashscore UK",
-        "Sky Sports+ Channel",
-        "Premier League App",
-        "FlashScore App"
+        "FlashScore App",
+        "BBC Match of the Day",
+        "BBC RADIO 5 LIVE",
+        "BBC (highlights) and1more channels"
       ],
       "commentators": [
         "AnthonyB94",
         "Crowe24",
+        "Guest-SC",
         "HWP",
         "Mikhail17",
         "SonnyCorry",
@@ -855,6 +959,23 @@
         "Crowe24"
       ],
       "match_url": "https://icdb.tv/match/342405-Goal-Rush"
+    },
+    {
+      "title": "- SKY IT - v - DIRETTA GOL -",
+      "teams": [
+        "- SKY IT -",
+        "- DIRETTA GOL -"
+      ],
+      "date": "30/12/2026",
+      "time": "19:00",
+      "tournament": "English Premier League",
+      "channels": [
+        "Diretta Gol - Sky Sport Calcio"
+      ],
+      "commentators": [
+        "Guest-SC"
+      ],
+      "match_url": "https://icdb.tv/match/342478-SKY-IT-v-DIRETTA-GOL"
     },
     {
       "title": "Sky Soccer Special",
