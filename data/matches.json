@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2027-01-01T05:19:30.612498+00:00",
+  "scraped_at": "2027-01-01T17:56:19.580983+00:00",
   "source": "https://icdb.tv/",
-  "total_matches": 48,
+  "total_matches": 77,
   "matches": [
     {
       "title": "BBC Match of the Day",
@@ -28,12 +28,14 @@
       "time": "20:00",
       "tournament": "Spanish La Liga (Primera)",
       "channels": [
-        "Premier Sports 2 HD",
-        "Premier Sports 2 HD (ROI only)",
+        "Disney+ UK & Ireland (£/€/geo/R)",
         "ESPN+ USA ($/geo/R)",
         "LaLiga TV International HD",
+        "Premier Sports 2 HD",
+        "Premier Sports 2 HD (ROI only)",
         "Premier Sports Player UK (£/geo/R)",
-        "Disney+ UK & Ireland (£/€/geo/R)"
+        "U-Next",
+        "World Feed"
       ],
       "commentators": [
         "ImpactPlayaz",
@@ -67,12 +69,14 @@
       "time": "17:30",
       "tournament": "Spanish La Liga (Primera)",
       "channels": [
+        "Disney+ UK & Ireland (£/€/geo/R)",
         "LaLiga TV International HD",
         "Premier Sports Player UK (£/geo/R)",
-        "Disney+ UK & Ireland (£/€/geo/R)"
+        "U-Next"
       ],
       "commentators": [
-        "ImpactPlayaz"
+        "ImpactPlayaz",
+        "apltle12"
       ],
       "match_url": "https://icdb.tv/match/341654-Real-Sociedad-v-Osasuna"
     },
@@ -86,17 +90,36 @@
       "time": "17:30",
       "tournament": "English Premier League",
       "channels": [
-        "NBC USA HD",
         "BBC RADIO 5 LIVE",
-        "Peacock USA ($/geo/R)",
         "BBC Sounds APP",
         "BBC Sport Online (Audio)",
-        "NBC App (USA)"
+        "NBC App (USA)",
+        "NBC USA HD",
+        "Peacock USA ($/geo/R)",
+        "U-Next"
+      ],
+      "commentators": [
+        "Crowe24",
+        "apltle12"
+      ],
+      "match_url": "https://icdb.tv/match/341653-Bournemouth-v-Aston-Villa"
+    },
+    {
+      "title": "Roma v Frosinone",
+      "teams": [
+        "Roma",
+        "Frosinone"
+      ],
+      "date": "02/01/2027",
+      "time": "17:00",
+      "tournament": "Italian Serie A",
+      "channels": [
+        "World Feed"
       ],
       "commentators": [
         "Crowe24"
       ],
-      "match_url": "https://icdb.tv/match/341653-Bournemouth-v-Aston-Villa"
+      "match_url": "https://icdb.tv/match/341652-Roma-v-Frosinone"
     },
     {
       "title": "Levante v Valencia",
@@ -108,7 +131,8 @@
       "time": "15:15",
       "tournament": "Spanish La Liga (Primera)",
       "channels": [
-        "LaLiga TV International HD"
+        "LaLiga TV International HD",
+        "World Feed"
       ],
       "commentators": [
         "ImpactPlayaz"
@@ -135,6 +159,40 @@
       "match_url": "https://icdb.tv/match/342303-Woking-v-Scunthorpe-United"
     },
     {
+      "title": "Plymouth Argyle v Luton Town",
+      "teams": [
+        "Plymouth Argyle",
+        "Luton Town"
+      ],
+      "date": "02/01/2027",
+      "time": "15:00",
+      "tournament": "English League One",
+      "channels": [
+        "Argyle TV ($/geo/R)"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/341641-Plymouth-Argyle-v-Luton-Town"
+    },
+    {
+      "title": "Cambridge United v Mansfield Town",
+      "teams": [
+        "Cambridge United",
+        "Mansfield Town"
+      ],
+      "date": "02/01/2027",
+      "time": "15:00",
+      "tournament": "English League One",
+      "channels": [
+        "iFollow (Mansfield Town)"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/341640-Cambridge-United-v-Mansfield-Town"
+    },
+    {
       "title": "Sunderland v Hull City",
       "teams": [
         "Sunderland",
@@ -145,10 +203,13 @@
       "tournament": "English Premier League",
       "channels": [
         "BBC Radio Humberside",
-        "BBC Radio Newcastle"
+        "BBC Radio Newcastle",
+        "U-Next",
+        "talkSPORT"
       ],
       "commentators": [
-        "Crowe24"
+        "Crowe24",
+        "apltle12"
       ],
       "match_url": "https://icdb.tv/match/341639-Sunderland-v-Hull-City"
     },
@@ -162,12 +223,16 @@
       "time": "15:00",
       "tournament": "English Premier League",
       "channels": [
+        "BeePlay",
         "Palace TV (highlights)",
         "Palace TV+ ($/geo/R)",
-        "BeePlay"
+        "Sky Sports News / HD",
+        "U-Next"
       ],
       "commentators": [
-        "Mikhail17"
+        "Mikhail17",
+        "SonnyCorry",
+        "apltle12"
       ],
       "match_url": "https://icdb.tv/match/341637-Brentford-v-Crystal-Palace"
     },
@@ -182,13 +247,16 @@
       "tournament": "English Premier League",
       "channels": [
         "BBC RADIO 5 LIVE",
+        "BBC Sounds APP",
+        "BBC Sport Online (Audio)",
+        "BBC World Service",
         "NBCSN",
         "Peacock USA ($/geo/R)",
-        "BBC Sounds APP",
-        "BBC Sport Online (Audio)"
+        "U-Next"
       ],
       "commentators": [
-        "Crowe24"
+        "Crowe24",
+        "apltle12"
       ],
       "match_url": "https://icdb.tv/match/341636-Arsenal-v-Ipswich-Town"
     },
@@ -202,13 +270,32 @@
       "time": "15:00",
       "tournament": "English Premier League",
       "channels": [
-        "USA Network HD",
-        "USA Network App (USA)"
+        "U-Next",
+        "USA Network App (USA)",
+        "USA Network HD"
       ],
       "commentators": [
-        "Crowe24"
+        "Crowe24",
+        "apltle12"
       ],
       "match_url": "https://icdb.tv/match/341635-Liverpool-v-Coventry-City"
+    },
+    {
+      "title": "Hearts v Kilmarnock",
+      "teams": [
+        "Hearts",
+        "Kilmarnock"
+      ],
+      "date": "02/01/2027",
+      "time": "15:00",
+      "tournament": "Scottish Premiership",
+      "channels": [
+        "KillieTV"
+      ],
+      "commentators": [
+        "HWP"
+      ],
+      "match_url": "https://icdb.tv/match/341620-Hearts-v-Kilmarnock"
     },
     {
       "title": "Nottingham Forest v Fulham",
@@ -327,14 +414,15 @@
       "time": "12:30",
       "tournament": "English Premier League",
       "channels": [
-        "talkSPORT",
-        "talkSPORT App",
-        "USA Network HD",
+        "HBO Max (uk only) [$/geo/R]",
         "TNT Sports 1 HD (UK)",
         "TNT Sports Ultimate 4K (UK)",
-        "talkRadio",
+        "U-Next",
         "USA Network App (USA)",
-        "HBO Max (uk only) [$/geo/R]"
+        "USA Network HD",
+        "talkRadio",
+        "talkSPORT",
+        "talkSPORT App"
       ],
       "commentators": [
         "Crowe24",
@@ -381,6 +469,17 @@
       "time": "20:00",
       "tournament": "English Premier League",
       "channels": [
+        "BBC Radio Merseyside",
+        "Disney+ South America [$]",
+        "ESPN (South America)",
+        "LUTV ($/geo/R)",
+        "NBC Universo USA",
+        "Sky Sports Main Event HD",
+        "Sky Sports Main Event UHD",
+        "Sky Sports Premier League HD",
+        "Telemundo (usa)",
+        "Telemundo App (USA)",
+        "U-Next",
         "USA Network App (USA)",
         "USA Network HD",
         "beIN Sports MENA 1 HD",
@@ -389,9 +488,27 @@
       ],
       "commentators": [
         "Crowe24",
+        "apltle12",
         "ysscores"
       ],
       "match_url": "https://icdb.tv/match/341391-Leeds-United-v-Everton"
+    },
+    {
+      "title": "Loughgall v Queen's University",
+      "teams": [
+        "Loughgall",
+        "Queen's University"
+      ],
+      "date": "01/01/2027",
+      "time": "19:45",
+      "tournament": "NIFL Championship",
+      "channels": [
+        "NIFL TV ($/geo/R)"
+      ],
+      "commentators": [
+        "HWP"
+      ],
+      "match_url": "https://icdb.tv/match/342551-Loughgall-v-Queens-University"
     },
     {
       "title": "Burnley v Sheffield United",
@@ -403,12 +520,48 @@
       "time": "17:30",
       "tournament": "English Championship",
       "channels": [
-        "beIN Sports MENA 2 HD"
+        "BBC Radio Lancashire (FM)",
+        "BBC Radio Sheffield",
+        "ITV English Football League Highlights",
+        "Sky Sports (highlights)",
+        "Sky Sports Football HD",
+        "Sky Sports Main Event HD",
+        "Sky Sports Main Event UHD",
+        "Sky Sports News / HD",
+        "World Feed",
+        "beIN Sports MENA 2 HD",
+        "talkSPORT 2",
+        "talkSPORT App"
       ],
       "commentators": [
+        "Crowe24",
+        "HWP",
+        "SonnyCorry",
+        "apltle12",
         "ysscores"
       ],
       "match_url": "https://icdb.tv/match/341389-Burnley-v-Sheffield-United"
+    },
+    {
+      "title": "Colwyn Bay v Caernarfon Town",
+      "teams": [
+        "Colwyn Bay",
+        "Caernarfon Town"
+      ],
+      "date": "01/01/2027",
+      "time": "17:15",
+      "tournament": "Cymru Premier",
+      "channels": [
+        "BBC iPlayer (geo/R)",
+        "S4C *RED button",
+        "S4C / HD (United Kingdom)",
+        "S4C Clic ($/geo/R)",
+        "YouTube: Sgorio"
+      ],
+      "commentators": [
+        "HWP"
+      ],
+      "match_url": "https://icdb.tv/match/341388-Colwyn-Bay-v-Caernarfon-Town"
     },
     {
       "title": "Al Nassr v Al Hilal",
@@ -420,12 +573,186 @@
       "time": "16:30",
       "tournament": "Saudi Pro League",
       "channels": [
-        "Thmanyah 1"
+        "Thmanyah 1",
+        "World Feed"
       ],
       "commentators": [
+        "apltle12",
         "ysscores"
       ],
       "match_url": "https://icdb.tv/match/341390-Al-Nassr-v-Al-Hilal"
+    },
+    {
+      "title": "Newry City v Rathfriland Rangers",
+      "teams": [
+        "Newry City",
+        "Rathfriland Rangers"
+      ],
+      "date": "01/01/2027",
+      "time": "16:00",
+      "tournament": "NIFL Championship",
+      "channels": [
+        "NIFL TV ($/geo/R)"
+      ],
+      "commentators": [
+        "HWP"
+      ],
+      "match_url": "https://icdb.tv/match/342550-Newry-City-v-Rathfriland-Rangers"
+    },
+    {
+      "title": "York City v Salford City",
+      "teams": [
+        "York City",
+        "Salford City"
+      ],
+      "date": "01/01/2027",
+      "time": "15:00",
+      "tournament": "English League Two",
+      "channels": [
+        "BBC RADIO 5 LIVE",
+        "BBC Radio Manchester"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/342564-York-City-v-Salford-City"
+    },
+    {
+      "title": "Port Vale v Fleetwood Town",
+      "teams": [
+        "Port Vale",
+        "Fleetwood Town"
+      ],
+      "date": "01/01/2027",
+      "time": "15:00",
+      "tournament": "English League Two",
+      "channels": [
+        "ITV English Football League Highlights",
+        "Sky Sports (highlights)",
+        "Sky Sports+ [via APP]"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/342562-Port-Vale-v-Fleetwood-Town"
+    },
+    {
+      "title": "Newport County v Barnet",
+      "teams": [
+        "Newport County",
+        "Barnet"
+      ],
+      "date": "01/01/2027",
+      "time": "15:00",
+      "tournament": "English League Two",
+      "channels": [
+        "BBC RADIO 5 LIVE",
+        "BBC Radio Cymru",
+        "BBC Radio Wales (FM Newport)",
+        "ITV English Football League Highlights",
+        "Sky Sports (highlights)",
+        "Sky Sports+ [via APP]",
+        "Soccer Special"
+      ],
+      "commentators": [
+        "Crowe24",
+        "M7",
+        "ethanh05"
+      ],
+      "match_url": "https://icdb.tv/match/342556-Newport-County-v-Barnet"
+    },
+    {
+      "title": "Swindon Town v Crawley Town",
+      "teams": [
+        "Swindon Town",
+        "Crawley Town"
+      ],
+      "date": "01/01/2027",
+      "time": "15:00",
+      "tournament": "English League Two",
+      "channels": [
+        "*POSTPONED*"
+      ],
+      "commentators": [
+        "M7"
+      ],
+      "match_url": "https://icdb.tv/match/342554-Swindon-Town-v-Crawley-Town"
+    },
+    {
+      "title": "Colchester United v Rotherham United",
+      "teams": [
+        "Colchester United",
+        "Rotherham United"
+      ],
+      "date": "01/01/2027",
+      "time": "15:00",
+      "tournament": "English League Two",
+      "channels": [
+        "**POSTPONED**"
+      ],
+      "commentators": [
+        "LukeA206"
+      ],
+      "match_url": "https://icdb.tv/match/342552-Colchester-United-v-Rotherham-United"
+    },
+    {
+      "title": "Wycombe Wanderers v Leicester City",
+      "teams": [
+        "Wycombe Wanderers",
+        "Leicester City"
+      ],
+      "date": "01/01/2027",
+      "time": "15:00",
+      "tournament": "English League One",
+      "channels": [
+        "BBC Radio Leicester",
+        "BBC Three Counties Radio (FM)",
+        "Soccer Special",
+        "Wanderers TV"
+      ],
+      "commentators": [
+        "Crowe24",
+        "HWP",
+        "Penfold1982"
+      ],
+      "match_url": "https://icdb.tv/match/342000-Wycombe-Wanderers-v-Leicester-City"
+    },
+    {
+      "title": "Wigan Athletic v Bradford City",
+      "teams": [
+        "Wigan Athletic",
+        "Bradford City"
+      ],
+      "date": "01/01/2027",
+      "time": "15:00",
+      "tournament": "English League One",
+      "channels": [
+        "Latics TV",
+        "BBC Radio Leeds (FM)"
+      ],
+      "commentators": [
+        "Crowe24",
+        "JACKLUFC"
+      ],
+      "match_url": "https://icdb.tv/match/341999-Wigan-Athletic-v-Bradford-City"
+    },
+    {
+      "title": "Reading v Milton Keynes Dons",
+      "teams": [
+        "Reading",
+        "Milton Keynes Dons"
+      ],
+      "date": "01/01/2027",
+      "time": "15:00",
+      "tournament": "English League One",
+      "channels": [
+        "Royals TV",
+        "BBC Three Counties Radio (FM)"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/341998-Reading-v-Milton-Keynes-Dons"
     },
     {
       "title": "Leyton Orient v Oxford United",
@@ -437,12 +764,90 @@
       "time": "15:00",
       "tournament": "English League One",
       "channels": [
+        "BBC RADIO 5 LIVE",
         "Orient Live"
       ],
       "commentators": [
         "Crowe24"
       ],
       "match_url": "https://icdb.tv/match/341997-Leyton-Orient-v-Oxford-United"
+    },
+    {
+      "title": "Bromley v Stevenage",
+      "teams": [
+        "Bromley",
+        "Stevenage"
+      ],
+      "date": "01/01/2027",
+      "time": "15:00",
+      "tournament": "English League One",
+      "channels": [
+        "BBC Radio London"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/341996-Bromley-v-Stevenage"
+    },
+    {
+      "title": "Blackpool v Doncaster Rovers",
+      "teams": [
+        "Blackpool",
+        "Doncaster Rovers"
+      ],
+      "date": "01/01/2027",
+      "time": "15:00",
+      "tournament": "English League One",
+      "channels": [
+        "BBC Radio Lancashire",
+        "BBC Radio Sheffield",
+        "ITV English Football League Highlights",
+        "Rovers+",
+        "Sky Sports (highlights)",
+        "Sky Sports+ [via APP]"
+      ],
+      "commentators": [
+        "Crowe24",
+        "HWP"
+      ],
+      "match_url": "https://icdb.tv/match/341995-Blackpool-v-Doncaster-Rovers"
+    },
+    {
+      "title": "Barnsley v Notts County",
+      "teams": [
+        "Barnsley",
+        "Notts County"
+      ],
+      "date": "01/01/2027",
+      "time": "15:00",
+      "tournament": "English League One",
+      "channels": [
+        "BBC Radio Sheffield",
+        "Sky Sports (highlights)",
+        "ITV English Football League Highlights",
+        "Sky Sports+ [via APP]"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/341994-Barnsley-v-Notts-County"
+    },
+    {
+      "title": "AFC Wimbledon v Peterborough United",
+      "teams": [
+        "AFC Wimbledon",
+        "Peterborough United"
+      ],
+      "date": "01/01/2027",
+      "time": "15:00",
+      "tournament": "English League One",
+      "channels": [
+        "BBC Radio London"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/341993-AFC-Wimbledon-v-Peterborough-United"
     },
     {
       "title": "Grimsby Town v Tranmere Rovers",
@@ -454,8 +859,11 @@
       "time": "15:00",
       "tournament": "English League Two",
       "channels": [
+        "BBC RADIO 5 LIVE",
         "BBC Radio Humberside",
         "BBC Radio Merseyside",
+        "ITV English Football League Highlights",
+        "Sky Sports (highlights)",
         "Sky Sports+ [via APP]"
       ],
       "commentators": [
@@ -463,6 +871,29 @@
         "Crowe24"
       ],
       "match_url": "https://icdb.tv/match/341928-Grimsby-Town-v-Tranmere-Rovers"
+    },
+    {
+      "title": "Sheffield Wednesday v Huddersfield Town",
+      "teams": [
+        "Sheffield Wednesday",
+        "Huddersfield Town"
+      ],
+      "date": "01/01/2027",
+      "time": "15:00",
+      "tournament": "English League One",
+      "channels": [
+        "BBC RADIO 5 LIVE",
+        "BBC Radio Leeds",
+        "ITV English Football League Highlights",
+        "Sky Sports (highlights)",
+        "Sky Sports+ [via APP]",
+        "Soccer Special"
+      ],
+      "commentators": [
+        "Crowe24",
+        "HWP"
+      ],
+      "match_url": "https://icdb.tv/match/341903-Sheffield-Wednesday-v-Huddersfield-Town"
     },
     {
       "title": "Wrexham v Bolton Wanderers",
@@ -474,12 +905,100 @@
       "time": "15:00",
       "tournament": "English Championship",
       "channels": [
-        "beIN Sports MENA 1 HD"
+        "BBC Radio Cymru",
+        "BBC Radio Manchester",
+        "BBC Radio Wales (N Wales)",
+        "Bolton FM",
+        "ITV English Football League Highlights",
+        "Sky Sports (highlights)",
+        "Sky Sports+ [via APP]",
+        "Soccer Special",
+        "Wanderers TV (Bolton Wanderers)",
+        "World Feed",
+        "beIN Sports MENA 1 HD",
+        "talkSPORT"
       ],
       "commentators": [
+        "AnthonyB94",
+        "Crowe24",
+        "HWP",
+        "ethanh05",
         "ysscores"
       ],
       "match_url": "https://icdb.tv/match/341387-Wrexham-v-Bolton-Wanderers"
+    },
+    {
+      "title": "Swansea City v Charlton Athletic",
+      "teams": [
+        "Swansea City",
+        "Charlton Athletic"
+      ],
+      "date": "01/01/2027",
+      "time": "15:00",
+      "tournament": "English Championship",
+      "channels": [
+        "BBC RADIO 5 LIVE",
+        "BBC Radio Cymru",
+        "BBC Radio Wales (SW Wales)",
+        "CharltonTV",
+        "ITV English Football League Highlights",
+        "Sky Sports (highlights)",
+        "Sky Sports+ [via APP]",
+        "talkSPORT"
+      ],
+      "commentators": [
+        "Crowe24",
+        "HWP",
+        "ethanh05"
+      ],
+      "match_url": "https://icdb.tv/match/341386-Swansea-City-v-Charlton-Athletic"
+    },
+    {
+      "title": "Norwich City v Lincoln City",
+      "teams": [
+        "Norwich City",
+        "Lincoln City"
+      ],
+      "date": "01/01/2027",
+      "time": "15:00",
+      "tournament": "English Championship",
+      "channels": [
+        "ITV English Football League Highlights",
+        "Sky Sports (highlights)",
+        "Sky Sports+ [via APP]",
+        "Soccer Special",
+        "talkSPORT"
+      ],
+      "commentators": [
+        "Crowe24",
+        "HWP"
+      ],
+      "match_url": "https://icdb.tv/match/341385-Norwich-City-v-Lincoln-City"
+    },
+    {
+      "title": "Middlesbrough v Preston N.E.",
+      "teams": [
+        "Middlesbrough",
+        "Preston N.E."
+      ],
+      "date": "01/01/2027",
+      "time": "15:00",
+      "tournament": "English Championship",
+      "channels": [
+        "BBC RADIO 5 LIVE",
+        "BBC Radio Lancashire (FM)",
+        "ITV English Football League Highlights",
+        "Sky Sports (highlights)",
+        "Sky Sports+ [via APP]",
+        "Soccer Special",
+        "talkSPORT"
+      ],
+      "commentators": [
+        "Crowe24",
+        "HWP",
+        "SonnyCorry"
+      ],
+      "match_url": "https://icdb.tv/match/341384-Middlesbrough-v-Preston-NE"
     },
     {
       "title": "Derby County v Blackburn Rovers",
@@ -491,13 +1010,17 @@
       "time": "15:00",
       "tournament": "English Championship",
       "channels": [
-        "Sky Sports (highlights)",
+        "BBC Radio Lancashire (FM)",
         "ITV English Football League Highlights",
-        "Sky Sports+ [via APP]"
+        "Sky Sports (highlights)",
+        "Sky Sports+ [via APP]",
+        "Soccer Special",
+        "talkSPORT"
       ],
       "commentators": [
         "AndyRoo_0860",
-        "Crowe24"
+        "Crowe24",
+        "HWP"
       ],
       "match_url": "https://icdb.tv/match/341383-Derby-County-v-Blackburn-Rovers"
     },
@@ -511,13 +1034,105 @@
       "time": "15:00",
       "tournament": "English Championship",
       "channels": [
+        "BBC RADIO 5 LIVE",
+        "BBC Radio WM (FM)",
+        "ITV English Football League Highlights",
+        "Sky Sports (highlights)",
+        "Sky Sports+ [via APP]",
+        "Soccer Special",
         "WBA Radio",
-        "WBA TV ($/geo/R)"
+        "WBA TV ($/geo/R)",
+        "talkSPORT"
       ],
       "commentators": [
-        "Crowe24"
+        "Crowe24",
+        "HWP",
+        "SonnyCorry"
       ],
       "match_url": "https://icdb.tv/match/341382-West-Bromwich-Albion-v-Stoke-City"
+    },
+    {
+      "title": "Bristol City v West Ham United",
+      "teams": [
+        "Bristol City",
+        "West Ham United"
+      ],
+      "date": "01/01/2027",
+      "time": "15:00",
+      "tournament": "English Championship",
+      "channels": [
+        "talkSPORT",
+        "BBC RADIO 5 LIVE",
+        "Sky Sports News / HD",
+        "BBC Radio Bristol",
+        "Soccer Special",
+        "Sky Sports (highlights)",
+        "BBC Radio Somerset",
+        "ITV English Football League Highlights",
+        "BBC Radio London (FM)",
+        "Sky Sports+ [via APP]"
+      ],
+      "commentators": [
+        "Crowe24",
+        "HWP",
+        "SonnyCorry"
+      ],
+      "match_url": "https://icdb.tv/match/341381-Bristol-City-v-West-Ham-United"
+    },
+    {
+      "title": "Birmingham City v Portsmouth",
+      "teams": [
+        "Birmingham City",
+        "Portsmouth"
+      ],
+      "date": "01/01/2027",
+      "time": "15:00",
+      "tournament": "English Championship",
+      "channels": [
+        "BBC RADIO 5 LIVE",
+        "BBC Radio Solent",
+        "Express FM",
+        "ITV English Football League Highlights",
+        "Pompey+",
+        "Sky Sports (highlights)",
+        "Sky Sports+ [via APP]",
+        "Soccer Special",
+        "talkSPORT"
+      ],
+      "commentators": [
+        "Crowe24",
+        "HWP"
+      ],
+      "match_url": "https://icdb.tv/match/341380-Birmingham-City-v-Portsmouth"
+    },
+    {
+      "title": "Southampton v Cardiff City",
+      "teams": [
+        "Southampton",
+        "Cardiff City"
+      ],
+      "date": "01/01/2027",
+      "time": "15:00",
+      "tournament": "English Championship",
+      "channels": [
+        "BBC RADIO 5 LIVE",
+        "BBC Radio Cymru",
+        "BBC Radio Solent",
+        "BBC Radio Wales (SE Wales)",
+        "ITV English Football League Highlights",
+        "Sky Sports (highlights)",
+        "Sky Sports+ [via APP]",
+        "Soccer Special",
+        "talkSPORT"
+      ],
+      "commentators": [
+        "Crowe24",
+        "HWP",
+        "SonnyCorry",
+        "apltle12",
+        "ethanh05"
+      ],
+      "match_url": "https://icdb.tv/match/341379-Southampton-v-Cardiff-City"
     },
     {
       "title": "Watford v Queens Park Rangers",
@@ -529,14 +1144,44 @@
       "time": "15:00",
       "tournament": "English Championship",
       "channels": [
+        "talkSPORT",
+        "BBC Three Counties Radio",
+        "Soccer Special",
+        "QPR+",
         "Sky Sports (highlights)",
         "ITV English Football League Highlights",
         "Sky Sports+ [via APP]"
       ],
       "commentators": [
-        "Crowe24"
+        "Crowe24",
+        "HWP"
       ],
       "match_url": "https://icdb.tv/match/341378-Watford-v-Queens-Park-Rangers"
+    },
+    {
+      "title": "Accrington Stanley v Shrewsbury Town",
+      "teams": [
+        "Accrington Stanley",
+        "Shrewsbury Town"
+      ],
+      "date": "01/01/2027",
+      "time": "15:00",
+      "tournament": "English League Two",
+      "channels": [
+        "BBC Radio Shropshire",
+        "ITV English Football League Highlights",
+        "Sky Sports (highlights)",
+        "Sky Sports Football HD",
+        "Sky Sports News / HD",
+        "World Feed"
+      ],
+      "commentators": [
+        "Crowe24",
+        "HWP",
+        "M7",
+        "SonnyCorry"
+      ],
+      "match_url": "https://icdb.tv/match/341377-Accrington-Stanley-v-Shrewsbury-Town"
     },
     {
       "title": "talkSPORT GameDay Live",
@@ -608,12 +1253,31 @@
       "time": "14:00",
       "tournament": "Saudi Pro League",
       "channels": [
+        "World Feed",
         "Thmanyah 2"
       ],
       "commentators": [
+        "HWP",
         "ysscores"
       ],
       "match_url": "https://icdb.tv/match/341371-NEOM-SC-v-Al-Ahli"
+    },
+    {
+      "title": "H&W Welders v Glenavon",
+      "teams": [
+        "H&W Welders",
+        "Glenavon"
+      ],
+      "date": "01/01/2027",
+      "time": "13:30",
+      "tournament": "NIFL Championship",
+      "channels": [
+        "NIFL TV ($/geo/R)"
+      ],
+      "commentators": [
+        "HWP"
+      ],
+      "match_url": "https://icdb.tv/match/342549-HW-Welders-v-Glenavon"
     },
     {
       "title": "Abha Club v Al Fateh",
@@ -642,9 +1306,13 @@
       "time": "12:30",
       "tournament": "English Championship",
       "channels": [
+        "BBC Radio London (DAB)",
         "ITV English Football League Highlights",
         "Sky Sports (highlights)",
         "Sky Sports Football HD",
+        "Sky Sports News / HD",
+        "Wolves App (English)",
+        "Wolves TV ($/geo/R)",
         "World Feed",
         "beIN Sports MENA 1 HD",
         "talkSPORT",
@@ -653,9 +1321,25 @@
       "commentators": [
         "Crowe24",
         "HWP",
+        "SonnyCorry",
+        "apltle12",
         "ysscores"
       ],
       "match_url": "https://icdb.tv/match/320961-Millwall-v-Wolves"
+    },
+    {
+      "title": "Welcome to the Weekend",
+      "date": "01/01/2027",
+      "time": "12:00",
+      "tournament": "English Premier League",
+      "channels": [
+        "Premier League TV",
+        "World Feed"
+      ],
+      "commentators": [
+        "Crowe24"
+      ],
+      "match_url": "https://icdb.tv/match/342561-Welcome-to-the-Weekend"
     },
     {
       "title": "Milwaukee Wave v San Diego Sockers",
